@@ -2487,7 +2487,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "b8d9fc3f4e0dde5a63fecb2d1372e3f80396523100ddb336a72b19fb941b7456",
-  "readme_sha": "a4118949a6f9efab68ee436135ca94946ffa599a",
+  "readme_sha": "816ee6e3e0aacec18d105c324046279578b3d2da",
   "desc_hash": "1a88a0bc7354a5eab87b11456f1cf8c3efa320c7cf00a1c5be0bb1160409c606",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-24T09:25:34+08:00",
@@ -2599,51 +2599,51 @@
   "url": "https://github.com/jquery/jquery"
  },
  "kajisho5/ffmpeg-skill": {
-  "one_liner": "给编码 agent 装一个本地视频剪辑器，42 个 FFmpeg 工具，不用云服务也不用 API key。",
-  "summary": "ffmpeg-skill 把 FFmpeg 的常用剪辑动作拆成 42 个带机器可读契约的 Python 工具脚本，再包一层 MCP server，让 Claude Code、Cursor、Codex 这类编码 agent 能直接调用它剪片。它覆盖裁切、字幕、竖屏重构、响度标准化、平台导出等场景，全部在本机跑，README 强调无云、无 API key、只用 Python 标准库。比较特别的是「自检」设计：编辑完成后可以让 agent 生成 review page，用 npx ffmpeg-skill review project.json --result run.json 输出结果供核对，等于给 agent 的剪辑加了验收环节。分发上走 npm（npx ffmpeg-skill），但核心实现是 Python 脚本，本质是给 agent 生态补一个可被结构化调用的视频处理层。",
+  "one_liner": "给编码 agent 一套本地 FFmpeg 剪辑工具，能剪片、加字幕、改画幅并自检输出。",
+  "summary": "ffmpeg-skill 把 42 个 FFmpeg 操作封装成带机器可读契约的 Python 工具，并通过 MCP server 暴露给 Claude Code、Cursor、Codex 等编码 agent 调用。它覆盖剪切、字幕、重构图、响度归一和分平台导出等常见剪辑动作，README 里的 caption.py、fit.py、silence.py、loudness.py 就是这些工具的直接命令行入口。所有处理都在本地跑，不依赖云服务和 API key，且只用 Python 标准库，安装面很薄。相比让 agent 自己拼 ffmpeg 命令，它的新意在于「机器可读契约 + 输出自检」：agent 能按固定接口调用并验证结果，而不是靠猜参数。",
   "audience": [
    "日常用 Claude Code、Cursor 或 Codex 写代码、希望把视频处理也交给 agent 的开发者。",
-   "需要批量产出竖屏短视频、加字幕、统一响度的内容运营或自媒体团队。",
-   "素材涉密或不便上传云端，只能在本机完成剪辑的团队。",
-   "在做 MCP 工具链、想参考「工具契约 + 自检回执」设计方式的工程师。",
-   "评估 agent 能力边界、想知道视频剪辑能否自动化的产品经理。"
+   "需要把一条母版批量切成竖屏短视频并加字幕的内容运营或独立创作者。",
+   "做播客、访谈、课程录制，想把长音频视频转成 audiogram 或切片的内容团队。",
+   "对素材保密有要求、不能把原始视频上传到云端剪辑服务的团队。",
+   "在搭建 agent 工具链、想参考 MCP server 与工具契约设计的平台工程师。"
   ],
   "use_cases": [
-   "把横版素材批量转成竖屏：用 fit.py --aspect 9:16 --fit crop 做裁切重构。",
-   "给口播视频自动加动态字幕：用 caption.py --animate pop --karaoke 生成逐词高亮字幕。",
-   "按平台响度规范统一音量：用 loudness.py -I -14 --tp -1 做响度标准化与真峰值限制。",
-   "剪掉录制中的停顿和空白：用 silence.py --threshold -35 检测并删除静音段。",
-   "让 agent 剪完后自查：跑 review project.json --result run.json 生成 review page 核对输出。"
+   "把横屏素材用 fit.py --aspect 9:16 --fit crop 重构成竖屏，再用 caption.py --animate pop --karaoke 加动态字幕，产出一条可直接发布的短视频。",
+   "用 silence.py --threshold -35 自动去掉长录音里的停顿，把一小时的会议或课程压成更紧凑的版本。",
+   "用 loudness.py -I -14 --tp -1 把不同来源的音频统一到平台响度标准，避免发布后忽大忽小。",
+   "把一条母版按 docs/use-cases/platforms.md 的思路导出成多个平台各自的比例和规格，省掉重复手工导出。",
+   "把播客音频配上波形或封面做成 audiogram，或把双机位访谈按 docs/use-cases/two-cameras.md 合成一条成片。"
   ],
   "adoption_steps": [
-   "先读 SECURITY.md 的「What you install and what it touches」和 README 的 ffmpeg compatibility 章节，确认本机 FFmpeg 版本、Python 环境以及它会读写哪些路径。",
-   "用 npx ffmpeg-skill 拉起工具，拿一条短视频分别试 fit.py --aspect 9:16 --fit crop 和 loudness.py -I -14 --tp -1，确认输出文件符合预期。",
-   "把 MCP server 接到你常用的客户端（Claude Code / Cursor / Codex），让 agent 完整跑一次「裁切 + 字幕 + 导出」，再用 npx ffmpeg-skill review project.json --result run.json 检查回执是否可读、结论是否可信。"
+   "先在本地确认 ffmpeg 可用（执行 ffmpeg -version），再运行 npx ffmpeg-skill 或从 npm 安装 ffmpeg-skill，确认 Python 环境能被正常调用。",
+   "在 Claude Code 或 Cursor 里按 README 的 MCP 章节接上 MCP server，拿一段几十秒的测试素材跑 caption.py 和 fit.py 各一次，确认 agent 能调用并自检输出。",
+   "对照 docs/use-cases 里与你场景最接近的一篇（如 vertical-short.md 或 cut-down.md）复现整条流程，同时读 SECURITY.md 确认它会读写哪些路径，再把验证过的命令固化成脚本或 CI 步骤。"
   ],
   "build_ideas": [
-   "基于这 42 个工具封装一条批量流水线，把一批素材按平台规格自动裁切、加字幕、统一响度后导出。",
-   "把 review page 的产物接进 CI，做成视频输出的质量门禁，不合格的自动打回重跑。",
-   "针对抖音、YouTube Shorts、Reels 等平台各做一套预设参数包，减少每次手写参数。",
-   "在 project.json 之上做一层素材与项目管理层，支持断点续跑和多次编辑的版本对比。",
-   "在 MCP server 上扩展自定义工具，比如品牌水印、片头片尾模板、封面抽帧。"
+   "基于 42 个工具封装一条批量流水线：监听素材目录，自动完成剪切、加字幕、竖屏重构和多平台导出。",
+   "在工具契约之上加一层人工审核工作流，agent 产出候选片段后由人确认再发布，适合对内容准确性要求高的团队。",
+   "扩展字幕与品牌模板能力，把 caption.py 的样式参数沉淀成公司统一的字体、配色和片头片尾规范。",
+   "把本地 CLI 包成异步渲染服务，接入对象存储和任务队列，让多人共享同一套剪辑能力而不必各自装环境。",
+   "利用机器可读契约写回归测试层，对每次 ffmpeg 或工具升级后的输出做时长、响度、分辨率等指标校验。"
   ],
   "risks": [
-   "材料里只给了 LICENSE 链接、没有给出具体许可条款，商用或二次分发前必须自己打开确认。",
-   "分发方式是 npx 但核心是 Python 脚本，实际落地要同时具备 Node 和 Python 环境，并依赖本机已安装且版本兼容的 FFmpeg。",
-   "本期新增 3748 star、总量接近一万，热度上升很快，但材料没有体现测试覆盖、发版节奏和维护者数量，成熟度需自行验证。",
-   "42 个工具的实际能力边界和稳定性在材料中只有 4 个命令示例，其余工具需要自己逐个试。",
-   "官方 showcase 的 12 条片子里有 9 条是 Google Veo 生成的素材，真实手机拍摄或专业素材上的效果需要自测。"
+   "README 节选中看不到 LICENSE 的具体类型，商用或闭源分发前必须先去仓库确认许可证条款。",
+   "它依赖本地已安装的 FFmpeg，README 设有 ffmpeg-compatibility 章节，说明不同 FFmpeg 版本行为可能有差异，上线前需锁定并测试版本。",
+   "npm 包只是分发入口，实际执行的是 Python 代码，目标机器仍需可用的 Python 环境，纯 Node 环境不一定开箱即用。",
+   "star 在单期内增长 3748，属于短期爆发式关注，仓库署名单一作者且材料中未见多人维护或发布节奏的证据，长期维护稳定性无法从现有信息判断。",
+   "agent 会自动执行 ffmpeg 命令并读写本地文件，权限边界取决于 MCP 客户端配置，采用前应读完 SECURITY.md 中「装了什么、会碰什么」一节再决定授权范围。"
   ],
   "tokens": {
-   "prompt_tokens": 1530,
-   "completion_tokens": 1838
+   "prompt_tokens": 1575,
+   "completion_tokens": 1903
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "2ab9d7078ad78f58687977b574e3ed4afe68f7601ae71e770aae5605200ed6a8",
-  "readme_sha": "e29b2c00559358ba73d0c21d93e282a8d3171c89",
+  "hash": "aefd3986574998c01f2c4066bed7b18dc99e96b8bc746dea512f60046ec23e0a",
+  "readme_sha": "30de2f3e7ed05e5d130af2833d9f8f6afdcf2f91",
   "desc_hash": "4c40d1a999ee704009c182f2fc06546446c6bb9c02c5352f16c442115c31fa1f",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-28T08:01:13+08:00",
+  "generated_at": "2026-11-29T08:01:17+08:00",
   "readme_used": true,
   "source_description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python",
@@ -2745,7 +2745,7 @@
   "source_description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
   "language": "Rust",
   "url": "https://github.com/max-sixty/worktrunk",
-  "readme_sha": "3fda58e1267e3ae844b0ba2940a914085c5ff89b",
+  "readme_sha": "fa9e2ed0ef4066b4dd2a62d02e7d40c5292b73b2",
   "desc_hash": "e1de757ef191d72aa4b978cf041028c9c3d6daad47d9db99d4275adb938da1bc"
  },
  "meta/astryx": {
@@ -2851,54 +2851,54 @@
   "url": "https://github.com/milind-soni/OpenMausBot"
  },
  "mjmirza/app-store-compliance": {
-  "one_liner": "提交前扫出 App Store 与 Google Play 的常见拒审原因，少被驳回一次。",
-  "summary": "这是一个面向 iOS 与 Android 上架合规的开源手册加预提交检查脚本：手册整理了 117 条有记录的拒审模式及对应修法，脚本则在你提交前扫描工程目录，按严重程度打印问题所在文件和行号，并给出 BLOCKED 之类的结论行。它同时覆盖隐私清单（Privacy Manifest）与 Google Play Data safety 表单的检查，还维护了 95 条监管截止日期（EU AI Act、DSA、COPPA、年龄相关法律），并提供给 AI 编码工具使用的 skill，让 Claude Code、Cursor、Copilot 等在每次提交时带上这套规则。相比常见的「上架检查清单」文章，它的新意在于把清单变成了可执行的本地扫描命令，并且明确说明扫描能证明什么、哪些仍需人工判断，不承诺一定过审。使用方式极轻：git clone 后跑一条 bash 脚本，不安装任何东西，也不修改你的工程。",
+  "one_liner": "提交前扫出 App Store 与 Google Play 的常见拒审原因",
+  "summary": "这是一个面向 iOS/Android 上架合规的开源资料库加预提交检查脚本：一边是文档化的拒审模式库（128 条拒审模式与修法）、预提交清单、申诉手册，另一边是一个 bash 脚本，直接扫描你的 Xcode 或 Android 工程目录，按严重程度打印问题并给出 BLOCKED 之类的结论。它还把隐私清单（Privacy Manifest）与 Google Play Data safety 的检查、以及 117 条监管截止日期（EU AI Act、DSA、COPPA、年龄相关法律）整理成可查的条目。新意主要在两点：一是明确说明「扫描能证明什么、什么仍需人来判断」，不承诺过审；二是提供可装进 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等 AI 编码工具的 skill，让合规检查前移到写代码阶段。使用门槛很低，git clone 后跑一条命令，不安装任何东西、不改动你的工程。",
   "audience": [
-   "准备首次提交 App Store 或 Google Play、担心因隐私清单或元数据问题被拒的独立开发者。",
-   "负责移动端发版流程、需要在提审前加一道自动检查的客户端或 QA 工程师。",
-   "用 Claude Code、Cursor、Copilot 等 AI 编码工具写 App、希望把合规规则固化进工具链的开发者。",
-   "不写代码但要对上架合规负责的产品经理或合规负责人，可直接用其中的检查清单逐项核对。",
-   "做海外市场、需要跟踪 EU AI Act、DSA、COPPA 等地区性法规时间点的出海团队。"
+   "准备首次提审或刚被 App Store / Google Play 拒过的独立 iOS、Android 开发者。",
+   "负责发版流程的移动端 QA 与发布负责人，需要在提审前加一道自动检查。",
+   "日常用 Claude Code、Cursor、Copilot 等 AI 编码工具写客户端代码、希望生成阶段就避开合规坑的工程师。",
+   "需要核对隐私清单、Data safety 表单和年龄相关法规的产品经理或合规对接人。",
+   "做应用出海、需要跟踪 EU AI Act、DSA、COPPA 等监管时间点的团队。"
   ],
   "use_cases": [
-   "在打包提审前，对 Xcode 工程或 Android 工程目录跑一次 guard 脚本，先修掉输出里所有 [CRITICAL] 行再提交。",
-   "已经被拒时，打开 docs/MISTAKE-PATTERNS.md 的申诉 playbook，对照自己收到的拒审理由找对应模式和处理方式。",
-   "非技术角色按 docs/PRE-SUBMISSION-CHECKLIST.md 做前两项检查，作为提审前的固定动作。",
-   "专门核对隐私清单与 Data safety 表单的填写项，避免因声明缺失或不一致被驳回。",
-   "把 guard 脚本挂进 CI，在每次发版 PR 上自动跑一遍，让合规检查变成流水线的一环。",
-   "用 95 条截止日期清单排查自己产品涉及的法规生效时间点，倒推改造排期。"
+   "在打包提审前，对工程目录跑一次 guard 脚本，按输出的 [CRITICAL] 行逐条修掉高风险项。",
+   "应用已被拒时，打开 docs/MISTAKE-PATTERNS.md 的申诉手册章节，对照拒审原因找对应的模式与修法。",
+   "非开发角色按 docs/PRE-SUBMISSION-CHECKLIST.md 逐项核对，先完成清单里的前两项检查。",
+   "把 skill 装进团队的 AI 编码工具，让 AI 生成或修改客户端代码时就带上合规约束。",
+   "在规划版本节奏时，查 117 条截止日期条目，确认 EU AI Act、DSA、COPPA 等时间点是否影响本次发版。"
   ],
   "adoption_steps": [
-   "先执行 git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-store-compliance，把手册和脚本拉到本地（需要 git 与 bash）。",
-   "运行 bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-guard.sh \"/path/to/your/app\"，把路径换成放 Xcode 工程或 Android 应用的文件夹，保留引号，先看结论行是 BLOCKED 还是通过。",
-   "按输出逐条修掉 [CRITICAL] 项，再打开 docs/PRE-SUBMISSION-CHECKLIST.md 人工过一遍脚本无法判断的项；如果团队用 AI 编码工具，按 README 的 install 一节把 skill 装进工具，让每次提交都自动带上这套规则。"
+   "先执行 git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-store-compliance，把 playbook 拉到本地（只需 git 和 bash）。",
+   "对现有工程跑 bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-guard.sh \"/path/to/your/app\"，路径指向含 Xcode 工程或 Android 应用的文件夹并保留引号，先看结论行是 BLOCKED 还是通过。",
+   "按输出从上到下修 [CRITICAL] 项，修完重跑确认结论变化，再把这条命令接进提审前的固定流程（如 CI 或发版 checklist）。",
+   "如果团队用 AI 编码工具，按 README 的 install 章节把 skill 装进 Claude Code / Cursor / Copilot 等，让检查前移到编码阶段。"
   ],
   "build_ideas": [
-   "把 guard 脚本封装成 GitHub Action 或 fastlane 插件，让提审前的扫描在 CI 里自动触发并把结果贴到 PR 评论。",
-   "把 117 条拒审模式转成 IDE 或 lint 规则（如针对 Swift、Kotlin、Info.plist、AndroidManifest 的检查器），在写代码时就提示而不是提审前才发现。",
-   "基于 95 条法规截止日期做一个订阅式提醒服务，按产品上架地区推送即将生效的合规节点。",
-   "在 AI 编码工具的 skill 之上扩展自动修复能力，让扫描出的问题直接生成补丁而不是只报错。",
-   "做一个团队面板，汇总多次扫描结果与历史拒审记录，形成自己产品的合规趋势视图。"
+   "把 guard 脚本封装成 GitHub Actions 或 Fastlane 的一个 lane，在 PR 和发版分支上自动跑并阻断高风险合并。",
+   "让脚本输出 SARIF 等标准格式，接入 GitHub Code Scanning 或 IDE 插件，把拒审风险直接标在代码行上。",
+   "基于 117 条监管截止日期数据做一个订阅式提醒服务或看板，按团队所在市场和业务类型推送到期项。",
+   "把 128 条拒审模式扩展成可查询的规则库，补充自家历史拒审案例，形成团队内部的合规知识库。",
+   "把 playbook 与 guard 打包成 MCP server 或 AI 编码工具的插件，让 AI 在生成隐私清单、Data safety 描述时直接引用规则。"
   ],
   "risks": [
-   "许可证是 Open Roots License（ORA）2.3 而非 MIT、Apache 这类常见开源许可，商用、再分发或闭源集成前必须自己读一遍条款确认允许范围。",
-   "README 明确写了扫描不保证过审、也说明了哪些结论仍需人工判断，因此不能把它当作合规的唯一依据，静态扫描覆盖不到运行时行为和人工审核的判断项。",
-   "脚本依赖 git 和 bash，Windows 原生环境需要 WSL 或 Git Bash 才能跑，团队环境不统一时会增加接入成本。",
-   "117 条拒审模式和 95 条法规截止日期都是人工维护的快照，苹果与谷歌的政策更新频繁，数据可能滞后，需要自己核对官方指南原文。",
-   "项目由单一作者维护（README 中大量个人社交链接），本期 star 增长 869 带有榜单热度成分，长期维护节奏和法规数据的持续更新能力尚无法从材料中确认。"
+   "许可证是 Open Roots License（ORA 2.3）而非 MIT/Apache 等常见 OSI 许可证，商用或二次分发前必须自行阅读条款确认允许范围。",
+   "README 明确写了不保证过审，静态扫描只能覆盖可被文本匹配的问题，运行时行为、审核员主观判断等无法被脚本证明，存在漏报与误报。",
+   "脚本依赖 git 和 bash，材料未说明 Windows 原生环境的支持情况，跨平台团队需要额外验证。",
+   "117 条监管截止日期和平台政策会持续变化，材料未体现更新机制与更新频率，条目可能过期。",
+   "项目由个人维护（mjmirza），当前热度高但长期维护与响应政策变更的能力无法从材料中确认。"
   ],
   "tokens": {
    "prompt_tokens": 1306,
-   "completion_tokens": 1930
+   "completion_tokens": 1754
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "e0195cac31e15f0a7b36371c6d76e85342ffc6272e43be3697dbb51efab896a3",
-  "readme_sha": "d35d62a49db3b3755ba22c53a60817e87f2452db",
-  "desc_hash": "0ce4f8b430ca3ff16fc093d9174166b82f67d23571513587718dc196b2395514",
+  "hash": "49afb42ec628dfb0124ac5265fa3936a6cd14649f960f31914aae2aa7f35672e",
+  "readme_sha": "48f71a76cdfbf820516f0304b3ceeebfe63bb5b5",
+  "desc_hash": "91622e23b7a6bf62b5b5b92c95b99ee04e269b723652ab79be57b5af94bf5ab3",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-24T09:33:18+08:00",
+  "generated_at": "2026-11-29T08:01:16+08:00",
   "readme_used": true,
-  "source_description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "source_description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "language": "Shell",
   "url": "https://github.com/mjmirza/app-store-compliance"
  },
@@ -2995,7 +2995,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "e0eadb6b5198a3deed1c4d0e1b74265b2abfc5f03efb63c41ca664f59d8922a6",
-  "readme_sha": "aa8f48f89de2787778df09ac48b792f1dd4e169d",
+  "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
   "desc_hash": "83ec92c4a2b4fed86c986bf0af3ebfad2b30491746cc50e1ff348d8c38085f07",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:00:56+08:00",
@@ -3307,7 +3307,7 @@
   "source_description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "language": "TypeScript",
   "url": "https://github.com/openai/codex-security",
-  "readme_sha": "7eb20e27d7a1fc48bc188cf4a4536c37563966c4",
+  "readme_sha": "a8a74b97b964dff0057eadad0004140f581eca21",
   "desc_hash": "d068a7cc88c245053f95a9ca6a73f7e531bc9541adf535a63f574ec08f0014ed"
  },
  "openvinotoolkit/openvino": {
@@ -4071,7 +4071,7 @@
   "source_description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
   "language": "Python",
   "url": "https://github.com/tradermonty/claude-trading-skills",
-  "readme_sha": "f27d11ceef114b21386b333622572513ac42e04c",
+  "readme_sha": "197542cc6997989e9cb46292af1f0e4b61235379",
   "desc_hash": "8a235d57665cac673b73b04ec2a0c246c4a0e43ba346d23a8565d8c266d1b26b"
  },
  "vercel-labs/agent-browser": {
@@ -4126,54 +4126,54 @@
  },
  "vercel-labs/agent-desktop": {
   "one_liner": "让 AI agent 通过系统无障碍树读写桌面应用，不靠截图和像素匹配。",
-  "summary": "agent-desktop 是 Vercel Labs 出的命令行工具，把桌面应用的可访问性树（accessibility tree）读成 JSON，给每个可操作元素一个 ref，agent 按 ref 点击或输入，再重新读一次 UI 校验结果。它本身不含任何模型，观察—行动—再观察的循环完全跑在你自己的 agent 里，因此它只负责「看」和「动」这两件事。相比靠截图加视觉定位的 computer use 方案，走无障碍树省掉了图像识别环节，返回的是结构化数据而不是像素坐标。它同时提供 CLI 和 C 库，安装走 npm 全局包或 Homebrew，底层是 Rust 写的原生二进制，覆盖 macOS、Windows、Linux 的 x64 与 ARM64。",
+  "summary": "agent-desktop 是 vercel-labs 出的命令行工具，把 macOS、Windows、Linux 上桌面应用的无障碍树读成 JSON，并给每个可操作元素分配一个 ref，agent 用 ref 去点击或输入，再重新读一次 UI 验证结果。它内部不含模型，循环逻辑留在你自己的 agent 里，只负责「看」和「操作」这两件事，同时提供 CLI 和 C 库两种形态。相比基于截图加视觉定位的 computer use 方案，它绕开了像素匹配，输出的是结构化、可寻址的元素树。代价是能力上限取决于目标应用的无障碍树质量，UI 一变 ref 就失效，需要重新快照。",
   "audience": [
-   "正在做 computer-use / 桌面操作 agent 的工程师，希望用结构化 UI 数据替代截图识别的。",
-   "做 RPA 或桌面流程自动化的团队，想用无障碍树替换固定坐标点击的。",
-   "需要驱动桌面客户端做端到端测试的测试工程师，尤其是被测应用没有开放 API 的场景。",
-   "做技术选型的产品经理或架构师，需要判断无障碍树路线与视觉路线各自能覆盖什么。",
-   "要把桌面操作能力嵌进非 Node 宿主程序（通过 C 库）的开发者。"
+   "正在做 computer-use 或桌面操作类 agent 的工程师，希望用结构化接口替代截图加视觉定位。",
+   "RPA 与桌面自动化团队，需要跨 macOS、Windows、Linux 统一一套操作接口。",
+   "桌面客户端的产品经理，评估把自己的应用接入 agent 生态的可行性。",
+   "做桌面端 UI 自动化测试的开发者，想用快照做状态断言而不是图像比对。",
+   "需要在已有 agent 框架里补上「操作本机应用」能力的平台工程师。"
   ],
   "use_cases": [
-   "让 agent 打开 Finder 或文件管理器，先 snapshot 拿到带 ref 的元素列表，再按 ref 点击进入指定目录并回读确认。",
-   "在 Slack 这类元素密集的应用里，先用 snapshot --skeleton --compact 拿到整体骨架，再按区域下钻到具体面板操作。",
-   "多窗口应用场景下，通过 --window-id 指定目标窗口执行点击和输入，避开 AMBIGUOUS_TARGET 报错。",
-   "把 snapshot→click→再 snapshot 的三步循环封装成 agent 的校验式操作，用于表单填写、菜单导航这类需要确认结果的流程。",
-   "在 CI 或内网自动化环境中驱动桌面客户端跑回归流程，依赖每次命令输出的统一 JSON envelope 做断言。"
+   "让 agent 用 snapshot --app Finder -i 拿到带 ref 的元素列表，再 click @快照id:e8 完成文件整理类操作。",
+   "在 Slack 这类元素密集的应用里，先用 snapshot --skeleton --app Slack -i --compact 拿到骨架，再对单个区域下钻快照。",
+   "把 snapshot、click、再 snapshot 的三步循环嵌进 agent，用第二次快照校验上一步操作是否生效。",
+   "遇到多窗口时用 --window-id 指定目标窗口，避免 AMBIGUOUS_TARGET 导致操作落空。",
+   "在桌面客户端回归测试里，用快照 JSON 的 role、name、available_actions 做结构化断言。"
   ],
   "adoption_steps": [
-   "先在目标机器上执行 npm install -g agent-desktop（macOS/Linux 也可 brew install agent-desktop），然后运行 agent-desktop status 确认平台、权限和可用界面是否就绪。",
-   "macOS 上执行 agent-desktop permissions --guide 按引导授予辅助功能（Accessibility）权限，否则读不到无障碍树。",
-   "用 agent-desktop snapshot --app Finder -i 拿一份最小快照，照着返回的 ref 执行一次 agent-desktop click @<snapshot_id>:<ref>，再 snapshot 一次验证闭环是否走通，然后再决定是否接入自己的 agent。"
+   "先执行 npm install -g agent-desktop（或 brew install agent-desktop），然后跑 agent-desktop status 确认平台、权限和可用操作面。",
+   "在 macOS 上执行 agent-desktop permissions --guide 走完辅助功能授权，再跑一次 status 确认权限已生效。",
+   "用 agent-desktop snapshot --app Finder -i 拿快照，照着返回的 ref 执行一次 click，再快照一次验证闭环，确认无误后再接进自己的 agent 循环。"
   ],
   "build_ideas": [
-   "基于 CLI 封装一个带重试与 STALE_REF / AMBIGUOUS_TARGET 自动恢复的 agent 操作循环库，把这些错误码变成可复用策略。",
-   "做一个快照脱敏中间层，在 JSON 出口过滤窗口标题、剪贴板、命令输出等敏感字段，满足内网合规要求。",
-   "针对特定垂直应用（如 IDE、IM、财务客户端）预先沉淀 skeleton 区域映射模板，减少每次全量快照的开销。",
-   "利用它提供的 C 库把桌面操作能力嵌进 Python、Go 或 C++ 的宿主程序，绕开 Node 启动器。",
-   "在它之上搭一层录制回放工具，把人工操作的 ref 序列记录成可重放的自动化脚本，用于回归测试。"
+   "基于它提供的 C 库封装 Python 或 Node SDK，让非 Rust 技术栈的 agent 直接调用。",
+   "在 ref 之上做录制回放层，把人工操作序列转成可重放的脚本，并自动处理 STALE_REF 后的重拍。",
+   "做一个快照脱敏网关，在把 tree、剪贴板、截图喂给模型前过滤敏感字段，降低隐私外泄面。",
+   "做多应用、多窗口的编排调度层，把单应用的 snapshot 与 click 组合成跨应用的业务流程。",
+   "把它接进 CI，做成桌面 UI 冒烟测试框架，用快照差异而不是截图比对来判定回归。"
   ],
   "risks": [
-   "它明确不含模型，观察—决策—校验的 agent 循环、错误重试和状态管理都要你自己实现，接入成本主要在你这侧。",
-   "macOS 强依赖辅助功能授权，拿不到该权限就完全不可用，部署前需要确认目标机器的权限授予流程是否可批量完成。",
-   "无障碍树的质量取决于被测应用本身，README 已给出应对复杂应用要先 skeleton 映射再下钻、多窗口要指定 --window-id，说明真实场景需要额外处理逻辑。",
-   "快照、剪贴板、截图、命令输出和调试产物都可能包含私密桌面内容，README 明确要求不要进入公开日志和上传，需要自建脱敏与保留策略。",
-   "项目挂在 vercel-labs 下，README 未给出稳定性或长期支持承诺；Windows 无官方 Scoop 包、原有自定义 Homebrew tap 与 Scoop bucket 已停止维护，且 LICENSE 只给链接未说明具体许可类型，商用前需自行核实许可条款与维护节奏。"
+   "macOS 必须人工授予辅助功能权限，无头 CI 或受 MDM 管控的机器上这一步可能无法自动化，会直接卡住落地。",
+   "能力上限取决于目标应用的无障碍树质量，README 明确提到密集应用要先 skeleton 再下钻，说明部分应用无法一次拿到完整可操作元素。",
+   "ref 与快照强绑定，UI 变化会返回 STALE_REF 或 AMBIGUOUS_TARGET，调用方必须自己实现重拍与重试逻辑，否则 agent 会频繁失败。",
+   "README 明确警告快照、剪贴板读取、截图、命令输出和调试产物可能包含私密桌面内容，需要自行管控日志与上传。",
+   "材料未给出具体许可证类型，也未说明 API 稳定性承诺（返回体里带 version 字段说明协议会演进），且没有官方 Scoop 包、仓库不再维护自定义 Homebrew tap 与 Scoop bucket，分发渠道和长期维护需先确认。"
   ],
   "tokens": {
    "prompt_tokens": 1260,
-   "completion_tokens": 1943
+   "completion_tokens": 1783
   },
-  "model_resolved": "deepseek-flash",
-  "hash": "5f1abad2c60a2640258222354aa2b081c1e0b8d1b2211c2289a6f90806f82a7e",
-  "model": "deepseek-v4-pro",
-  "generated_at": "2026-11-11T12:19:31+08:00",
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "263c8f9ec46f79ff3e31eaa4dc7e1f90b4fc2ae5d80a9a9143fd1eb323955a5e",
+  "readme_sha": "85cd32431def7e05caf9f0c5fb1b14893a5d8745",
+  "desc_hash": "6f440ac0148ef6f42fd02a4329f7c9a76610a2aace2c3d167b2d5ee056647730",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-11-29T08:01:16+08:00",
   "readme_used": true,
   "source_description": "Computer use CLI for AI agents",
   "language": "Rust",
-  "url": "https://github.com/vercel-labs/agent-desktop",
-  "readme_sha": "7b592641a826b48dc793b3434fcb150dd05e7e45",
-  "desc_hash": "6f440ac0148ef6f42fd02a4329f7c9a76610a2aace2c3d167b2d5ee056647730"
+  "url": "https://github.com/vercel-labs/agent-desktop"
  },
  "we-promise/sure": {
   "one_liner": "自托管的个人财务管理应用，接盘已停更的 Maybe Finance，账目数据留在自己服务器。",
@@ -4228,51 +4228,51 @@
   "desc_hash": "88d75d8d452c89972936c2e775c7fe2c4837a180ac866e5fbda813aa4f983b22"
  },
  "zhouxiaoka/autoclip": {
-  "one_liner": "把播客、访谈、课程等长视频一键剪成带字幕封面的竖屏短视频，全程在本机渲染。",
-  "summary": "AutoClip 是一个开源的 AI 视频剪辑桌面工具，输入一个视频链接或本地长视频，自动挑出高光片段并剪成适合抖音、小红书、TikTok、Reels、YouTube Shorts 的短视频，同时生成字幕、封面、标题和发布文案。它把自己定位成 OpusClip 的开源替代品，主打 local-first：剪辑和渲染在用户自己的机器上完成，不收订阅费，采用 MIT 许可。相比同类云端 SaaS，它的差异点在于零订阅、素材不出本机，并内置 MCP 接口，可以被 AI agent 调用；v1.6 还扩展到了直播回放场景。",
+  "one_liner": "把播客、访谈、课程等长视频一键剪成带字幕、封面和文案的竖屏短视频。",
+  "summary": "AutoClip 是一个 MIT 许可的开源桌面端 AI 剪辑工具，自我定位是 OpusClip 的开源替代：输入视频链接或本地长视频，自动挑出片段、做智能重构图，生成字幕、封面和标题文案，输出适配抖音、小红书、TikTok、Reels 与 YouTube Shorts 的短片。它强调 local-first，剪辑与渲染在本机完成，不收订阅费、不设付费墙。除图形界面外还内置 MCP 服务（io.github.zhouxiaoka/autoclip-mcp），可被 AI agent 直接调用。官网提供 34 个模板和案例展示，v1.6 新增了直播回放（Live Replays）场景。它的新意在于把「长转短」这条原本按订阅收费的流程，做成可本地运行、可被 agent 编排的开源工具。",
   "audience": [
-   "做播客、访谈、知识类长视频，需要批量产出短视频切片的内容创作者。",
-   "运营小红书、抖音、TikTok、YouTube Shorts 账号，日常需要大量竖屏素材的社媒运营。",
-   "需要把课程、讲座、会议录像二次分发的培训或市场团队。",
-   "想把视频剪辑能力接进自己 agent 工作流的 AI 应用开发者（仓库提供 MCP 服务）。",
-   "对云端剪辑 SaaS 订阅费敏感、或素材不便上传第三方平台的小团队与个人工作室。"
+   "做播客、访谈类内容、需要把长音频视频持续切成短片的个人创作者。",
+   "运营抖音、小红书、TikTok、Reels、YouTube Shorts 多平台账号、需要批量出片的内容运营。",
+   "做课程、知识付费、企业内训，需要把录播课拆成知识点片段的团队。",
+   "想用 MCP 把视频剪辑能力接进自己 AI agent 工作流的开发者。",
+   "原本按订阅付费使用 OpusClip 一类工具、希望降低长期成本的中小团队。"
   ],
   "use_cases": [
-   "把一期 1 小时的播客丢进去，自动切出若干条带字幕的竖屏高光片段用于日更。",
-   "把访谈或直播回放转成适配不同平台比例的短视频，省掉手动重构图和加字幕的步骤。",
-   "为每条切片自动生成封面、标题和发布文案，直接进入排期发布流程。",
-   "把课程或讲座录像批量拆条，做成知识点短视频用于社群和课程引流。",
-   "通过 MCP 让 AI agent 调用剪辑能力，把「找素材—切片—出文案」串成自动化流水线。"
+   "把一期 1 小时的播客或访谈丢进去，自动切成多条竖屏短片并配上字幕、封面和标题文案。",
+   "把课程录播按知识点切成片段，批量生成可直接发布的短视频素材。",
+   "把游戏直播回放（v1.6 Live Replays）剪成高光片段，用于二次分发。",
+   "针对抖音、小红书、TikTok、Reels、YouTube Shorts 的不同画幅与文案风格，一次性产出多平台版本。",
+   "通过内置 MCP 让 AI agent 完成「给一个链接 → 拿到成片」的自动化流程。"
   ],
   "adoption_steps": [
-   "先到 GitHub Releases 页面（github.com/zhouxiaoka/autoclip/releases/latest）下载对应系统的桌面安装包，用一条自己的长视频跑通完整流程。",
-   "对照官网的 Quick Start 和功能文档（zhouxiaoka.github.io/autoclip_intro）确认支持的语言、平台比例和输出格式是否覆盖你的发布渠道。",
-   "如果要做自动化，按 README 中的 MCP 名称 io.github.zhouxiaoka/autoclip-mcp 把服务接入你的 agent 客户端，先用小批量素材验证稳定性再扩大规模。"
+   "先从 GitHub Releases（releases/latest）下载桌面客户端，用一段自己已有的播客或访谈视频跑通「导入 → 切片 → 字幕 → 封面 → 导出」全流程，确认成片质量是否达到可发布水平。",
+   "对照官网 Template Gallery 的 34 个模板和 Showcase 案例，挑 2–3 个与自身内容形态最接近的模板做对比测试，记录每条长视频能产出几条可用短片。",
+   "若要自动化，按 README 中的 MCP 名称 io.github.zhouxiaoka/autoclip-mcp 接入自己的 agent 工作流，并先读 docs/i18n/README-ZH.md 中文文档确认调用参数与限制。"
   ],
   "build_ideas": [
-   "基于内置 MCP 服务封装一层批量任务调度，把长视频列表自动排队切片并回传结果到素材库。",
-   "在切片输出后接一道自动发布环节，按平台分别生成标题、话题标签并推送到各渠道。",
-   "针对垂直领域（如法律、医疗、教育）定制高光挑选与文案风格，替换默认的通用剪辑策略。",
-   "把字幕产物接入翻译流程，一次切片同时产出多语种版本用于海外分发。",
-   "为团队场景做一个审核台，把自动切片结果先集中预览打分，再决定哪些进入发布队列。"
+   "基于内置 MCP 搭一条内容流水线：从 RSS 或播客源自动拉取新一期，调用 AutoClip 切片，再推送到发布排期系统。",
+   "针对垂直领域（课程、访谈、法律科普等）做模板包与文案风格预设，弥补通用模板在专业场景的不足。",
+   "在切片结果之上加一层质量筛选：自动给候选片段打分排序，只把高分片段送进人工复核。",
+   "把输出接到自有 CMS 或社媒管理后台，做成「长视频进、多平台排期出」的内部工具。",
+   "利用仓库已有的 20 种语言 README 基础，做多语言字幕与本地化文案的批量处理扩展。"
   ],
   "risks": [
-   "本地渲染意味着剪辑速度取决于你自己的机器，材料中没有给出硬件与系统要求，采用前需实测长视频的处理耗时。",
-   "README 中出现 AI 图像/视频 API 赞助商，若字幕、封面或文案环节依赖云端模型，需确认哪些步骤会联网、素材是否会离开本机，与 local-first 的预期是否一致。",
-   "仓库归属个人账号（zhouxiaoka），版本仍在快速迭代（已到 v1.6），长期维护与问题响应能力需自行评估，不建议在关键生产链路上做单点依赖。",
-   "许可为 MIT，二次开发和商用限制较少，但需自行确认随包分发的第三方模型、字体、素材的授权是否同样宽松。",
-   "材料只覆盖英文 README 与文档站，中文等多语言文档的实际完整度、以及各平台导出规格的准确性，需要下载试用后再判断。"
+   "README 宣称本地渲染，但同时出现 API 服务商（apimart.ai）赞助位，材料未说明 AI 模型是本地推理还是调用外部 API，采用前需确认是否需要 API Key 及额外费用。",
+   "README 节选未包含硬件要求、外部依赖（如 ffmpeg、GPU）和安装步骤，需在 Quick Start 与中文文档中核实自己的机器能否跑动。",
+   "材料只给了 star 数和日榜排名，没有 issue 响应速度、发版节奏、测试覆盖等信息，无法判断长期维护稳定性，建议先看 Issues 与 Releases 历史再决定是否纳入生产流程。",
+   "作为桌面客户端，二次开发和批量自动化的可扩展性主要依赖 MCP 接口，需确认该 MCP 的版本兼容性与能力边界是否覆盖你的场景。",
+   "输出面向抖音、小红书、TikTok 等平台，各平台的画幅、时长与文案规则会变化，模板和适配逻辑可能需要跟随更新，存在持续维护成本。"
   ],
   "tokens": {
-   "prompt_tokens": 1576,
-   "completion_tokens": 1229
+   "prompt_tokens": 1618,
+   "completion_tokens": 2214
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "0343016fe03dfbeb6388a73b1df1e378003ad80e408b337d79d0eb6794297abd",
-  "readme_sha": "0c346c00657e35f5e8db151a448c1ce94ccd0673",
+  "hash": "649e476c9cd9f7ef2f0fc6108ef9dd4b4f2f43c64fd54b64f67b370142ba8a20",
+  "readme_sha": "d3815bb66f8a9be919206e6ad22d75e7c050f59b",
   "desc_hash": "f6a25daa826f9591bb2a328ca6aa60415f667bb99431e78c8a97a9a988fe7bbf",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-27T08:01:02+08:00",
+  "generated_at": "2026-11-29T08:01:18+08:00",
   "readme_used": true,
   "source_description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
   "language": "Python",

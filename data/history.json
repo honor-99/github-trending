@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-28T08:00:36+08:00",
+ "generated_at": "2026-11-29T08:00:37+08:00",
  "basis": "所有日/周/月快照里出现过的项目去重并集，按累计 star 总量降序（取最近一次上榜时的值）",
  "sort_key": "stars_total",
  "project_count": 84,
- "index_rows": 291,
- "snapshot_count": 20,
+ "index_rows": 307,
+ "snapshot_count": 21,
  "first_date": "2026-11-11",
- "latest_date": "2026-11-28",
+ "latest_date": "2026-11-29",
  "period_counts": {
-  "daily": 16,
+  "daily": 17,
   "weekly": 3,
   "monthly": 1
  },
@@ -42,10 +42,10 @@
    "url": "https://github.com/obra/superpowers",
    "description": "An agentic skills framework & software development methodology that works.",
    "language": "Shell",
-   "stars_total": 328291,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 11850,
-   "appearances": 11,
+   "stars_total": 329127,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 12669,
+   "appearances": 12,
    "best_rank": 1,
    "periods": [
     "daily"
@@ -54,10 +54,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 11
+    "daily": 12
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 2
   },
   {
@@ -114,10 +114,10 @@
    "url": "https://github.com/firecrawl/firecrawl",
    "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
    "language": "TypeScript",
-   "stars_total": 211671,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 8905,
-   "appearances": 9,
+   "stars_total": 212305,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 9622,
+   "appearances": 10,
    "best_rank": 2,
    "periods": [
     "daily"
@@ -126,10 +126,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 9
+    "daily": 10
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 5
   },
   {
@@ -517,10 +517,10 @@
    "url": "https://github.com/toeverything/AFFiNE",
    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
    "language": "TypeScript",
-   "stars_total": 79447,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 4726,
-   "appearances": 9,
+   "stars_total": 79899,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 5224,
+   "appearances": 10,
    "best_rank": 9,
    "periods": [
     "daily"
@@ -529,10 +529,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 9
+    "daily": 10
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 22
   },
   {
@@ -540,10 +540,10 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
    "language": "Python",
-   "stars_total": 76353,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 13363,
-   "appearances": 13,
+   "stars_total": 76855,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 13876,
+   "appearances": 14,
    "best_rank": 2,
    "periods": [
     "daily",
@@ -554,7 +554,7 @@
     "周榜"
    ],
    "times_by_period": {
-    "daily": 12,
+    "daily": 13,
     "weekly": 1
    },
    "first_seen": "2026-11-17",
@@ -566,10 +566,10 @@
    "url": "https://github.com/cathrynlavery/diagram-design",
    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
    "language": "HTML",
-   "stars_total": 74447,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 6251,
-   "appearances": 9,
+   "stars_total": 74933,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 6746,
+   "appearances": 10,
    "best_rank": 2,
    "periods": [
     "daily"
@@ -578,11 +578,34 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 9
+    "daily": 10
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 24
+  },
+  {
+   "full_name": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "language": "Python",
+   "stars_total": 72569,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 6376,
+   "appearances": 11,
+   "best_rank": 6,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 11
+   },
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-11-29",
+   "place": 25
   },
   {
    "full_name": "ZhuLinsen/daily_stock_analysis",
@@ -608,29 +631,6 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-16",
-   "place": 25
-  },
-  {
-   "full_name": "jingyaogong/minimind",
-   "url": "https://github.com/jingyaogong/minimind",
-   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-   "language": "Python",
-   "stars_total": 72202,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 5981,
-   "appearances": 10,
-   "best_rank": 6,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 10
-   },
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
    "place": 26
   },
   {
@@ -683,6 +683,29 @@
    "place": 28
   },
   {
+   "full_name": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "language": "Python",
+   "stars_total": 67533,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 8471,
+   "appearances": 11,
+   "best_rank": 3,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 11
+   },
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-29",
+   "place": 29
+  },
+  {
    "full_name": "TheAlgorithms/Java",
    "url": "https://github.com/TheAlgorithms/Java",
    "description": "All Algorithms implemented in Java",
@@ -703,29 +726,6 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "place": 29
-  },
-  {
-   "full_name": "HKUDS/CLI-Anything",
-   "url": "https://github.com/HKUDS/CLI-Anything",
-   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-   "language": "Python",
-   "stars_total": 66990,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 7910,
-   "appearances": 10,
-   "best_rank": 3,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 10
-   },
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
    "place": 30
   },
   {
@@ -1044,10 +1044,10 @@
    "url": "https://github.com/nginx/nginx",
    "description": "The official NGINX Open Source repository.",
    "language": "C",
-   "stars_total": 33662,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 1475,
-   "appearances": 9,
+   "stars_total": 33758,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 1610,
+   "appearances": 10,
    "best_rank": 15,
    "periods": [
     "daily"
@@ -1056,10 +1056,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 9
+    "daily": 10
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 44
   },
   {
@@ -1142,10 +1142,10 @@
    "url": "https://github.com/elementalsouls/Claude-BugHunter",
    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
    "language": "Python",
-   "stars_total": 26051,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 16305,
-   "appearances": 11,
+   "stars_total": 27317,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 17672,
+   "appearances": 12,
    "best_rank": 1,
    "periods": [
     "daily"
@@ -1154,10 +1154,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 11
+    "daily": 12
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 48
   },
   {
@@ -1256,37 +1256,14 @@
    "place": 52
   },
   {
-   "full_name": "cursor/plugins",
-   "url": "https://github.com/cursor/plugins",
-   "description": "Cursor plugin specification and official plugins",
-   "language": "TypeScript",
-   "stars_total": 20010,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 3438,
-   "appearances": 11,
-   "best_rank": 6,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 11
-   },
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
-   "place": 53
-  },
-  {
    "full_name": "XiaoYouChR/Ghost-Downloader-3",
    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
    "description": "The only downloader you need. 下载器的集大成者。",
    "language": "Python",
-   "stars_total": 19834,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 7758,
-   "appearances": 9,
+   "stars_total": 20492,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 8412,
+   "appearances": 10,
    "best_rank": 2,
    "periods": [
     "daily"
@@ -1295,10 +1272,33 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 9
+    "daily": 10
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
+   "place": 53
+  },
+  {
+   "full_name": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "stars_total": 20192,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 3653,
+   "appearances": 12,
+   "best_rank": 6,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 12
+   },
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-11-29",
    "place": 54
   },
   {
@@ -1325,6 +1325,29 @@
    "place": 55
   },
   {
+   "full_name": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "language": "Python",
+   "stars_total": 18126,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 7201,
+   "appearances": 10,
+   "best_rank": 4,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 10
+   },
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
+   "place": 56
+  },
+  {
    "full_name": "google-deepmind/mujoco",
    "url": "https://github.com/google-deepmind/mujoco",
    "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
@@ -1348,29 +1371,6 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-16",
-   "place": 56
-  },
-  {
-   "full_name": "zhouxiaoka/autoclip",
-   "url": "https://github.com/zhouxiaoka/autoclip",
-   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-   "language": "Python",
-   "stars_total": 17578,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 6688,
-   "appearances": 9,
-   "best_rank": 4,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 9
-   },
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
    "place": 57
   },
   {
@@ -1404,10 +1404,10 @@
    "url": "https://github.com/Tracer-Cloud/opensre",
    "description": "The open-source agent for CI/CD reliability.",
    "language": "Python",
-   "stars_total": 16121,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 3190,
-   "appearances": 9,
+   "stars_total": 16411,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 3462,
+   "appearances": 10,
    "best_rank": 12,
    "periods": [
     "daily"
@@ -1416,10 +1416,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 9
+    "daily": 10
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 59
   },
   {
@@ -1499,10 +1499,10 @@
    "url": "https://github.com/google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
-   "stars_total": 13585,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 7411,
-   "appearances": 14,
+   "stars_total": 13902,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 7704,
+   "appearances": 15,
    "best_rank": 8,
    "periods": [
     "daily",
@@ -1513,7 +1513,7 @@
     "周榜"
    ],
    "times_by_period": {
-    "daily": 13,
+    "daily": 14,
     "weekly": 1
    },
    "first_seen": "2026-11-16",
@@ -1525,10 +1525,10 @@
    "url": "https://github.com/openvinotoolkit/openvino",
    "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
    "language": "C++",
-   "stars_total": 12949,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 1732,
-   "appearances": 10,
+   "stars_total": 13036,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 1845,
+   "appearances": 11,
    "best_rank": 11,
    "periods": [
     "daily"
@@ -1537,10 +1537,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 10
+    "daily": 11
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "place": 64
   },
   {
@@ -1734,6 +1734,29 @@
    "place": 72
   },
   {
+   "full_name": "mjmirza/app-store-compliance",
+   "url": "https://github.com/mjmirza/app-store-compliance",
+   "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+   "language": "Shell",
+   "stars_total": 8594,
+   "stars_total_date": "2026-11-29",
+   "stars_period_sum": 7134,
+   "appearances": 10,
+   "best_rank": 2,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 10
+   },
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
+   "place": 73
+  },
+  {
    "full_name": "DeanChensj/jiangshan-map",
    "url": "https://github.com/DeanChensj/jiangshan-map",
    "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
@@ -1754,29 +1777,6 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19",
-   "place": 73
-  },
-  {
-   "full_name": "mjmirza/app-store-compliance",
-   "url": "https://github.com/mjmirza/app-store-compliance",
-   "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-   "language": "Shell",
-   "stars_total": 7889,
-   "stars_total_date": "2026-11-28",
-   "stars_period_sum": 6226,
-   "appearances": 9,
-   "best_rank": 6,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 9
-   },
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
    "place": 74
   },
   {

@@ -300,18 +300,25 @@
     "rank": 8,
     "stars_period": 666,
     "stars_total": 66990
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 561,
+    "stars_total": 67533
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-29",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/HKUDS/CLI-Anything"
  },
  "HKUDS/DeepTutor": {
@@ -627,18 +634,25 @@
     "rank": 12,
     "stars_period": 328,
     "stars_total": 16121
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 272,
+    "stars_total": 16411
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/Tracer-Cloud/opensre"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
@@ -708,18 +722,25 @@
     "rank": 3,
     "stars_period": 836,
     "stars_total": 19834
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 654,
+    "stars_total": 20492
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
  },
  "ZhuLinsen/daily_stock_analysis": {
@@ -1288,18 +1309,25 @@
     "rank": 5,
     "stars_period": 725,
     "stars_total": 74447
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 495,
+    "stars_total": 74933
    }
   ],
   "language": "HTML",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/cathrynlavery/diagram-design"
  },
  "cloudflare/security-audit-skill": {
@@ -1420,18 +1448,25 @@
     "rank": 14,
     "stars_period": 243,
     "stars_total": 20010
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 215,
+    "stars_total": 20192
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 11,
-    "times": 11
+    "last_date": "2026-11-29",
+    "streak": 12,
+    "times": 12
    }
   },
-  "times_on_board": 11,
+  "times_on_board": 12,
   "url": "https://github.com/cursor/plugins"
  },
  "debpalash/VoiceStudio": {
@@ -1591,18 +1626,25 @@
     "rank": 1,
     "stars_period": 1608,
     "stars_total": 26051
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1367,
+    "stars_total": 27317
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 11
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 12
    }
   },
-  "times_on_board": 11,
+  "times_on_board": 12,
   "url": "https://github.com/elementalsouls/Claude-BugHunter"
  },
  "firecrawl/firecrawl": {
@@ -1672,18 +1714,25 @@
     "rank": 4,
     "stars_period": 822,
     "stars_total": 211671
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 717,
+    "stars_total": 212305
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/firecrawl/firecrawl"
  },
  "getarcaneapp/arcane": {
@@ -1909,6 +1958,13 @@
     "stars_total": 13585
    },
    {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 293,
+    "stars_total": 13902
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 9,
@@ -1920,9 +1976,9 @@
   "last_seen": "2026-11-23",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 13,
-    "times": 13
+    "last_date": "2026-11-29",
+    "streak": 14,
+    "times": 14
    },
    "weekly": {
     "last_date": "2026-11-23",
@@ -1930,7 +1986,7 @@
     "times": 1
    }
   },
-  "times_on_board": 14,
+  "times_on_board": 15,
   "url": "https://github.com/google-labs-code/stitch-skills"
  },
  "google-research/paper-orchestra": {
@@ -2128,18 +2184,25 @@
     "rank": 9,
     "stars_period": 660,
     "stars_total": 72202
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 395,
+    "stars_total": 72569
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 10
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/jingyaogong/minimind"
  },
  "jquery/jquery": {
@@ -2357,7 +2420,7 @@
   "url": "https://github.com/milind-soni/OpenMausBot"
  },
  "mjmirza/app-store-compliance": {
-  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "first_seen": "2026-11-20",
   "full_name": "mjmirza/app-store-compliance",
   "history": [
@@ -2423,18 +2486,25 @@
     "rank": 10,
     "stars_period": 530,
     "stars_total": 7889
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 908,
+    "stars_total": 8594
    }
   ],
   "language": "Shell",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/mjmirza/app-store-compliance"
  },
  "morluto/rea": {
@@ -2552,6 +2622,13 @@
     "stars_total": 76353
    },
    {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 513,
+    "stars_total": 76855
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 2,
@@ -2563,9 +2640,9 @@
   "last_seen": "2026-11-23",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 12,
-    "times": 12
+    "last_date": "2026-11-29",
+    "streak": 13,
+    "times": 13
    },
    "weekly": {
     "last_date": "2026-11-23",
@@ -2573,7 +2650,7 @@
     "times": 1
    }
   },
-  "times_on_board": 13,
+  "times_on_board": 14,
   "url": "https://github.com/mvanhorn/last30days-skill"
  },
  "n8n-io/n8n": {
@@ -2668,18 +2745,25 @@
     "rank": 16,
     "stars_period": 146,
     "stars_total": 33662
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 15,
+    "stars_period": 135,
+    "stars_total": 33758
    }
   ],
   "language": "C",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/nginx/nginx"
  },
  "nodejs/node": {
@@ -2820,18 +2904,25 @@
     "rank": 2,
     "stars_period": 922,
     "stars_total": 328291
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 819,
+    "stars_total": 329127
    }
   ],
   "language": "Shell",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 11,
-    "times": 11
+    "last_date": "2026-11-29",
+    "streak": 12,
+    "times": 12
    }
   },
-  "times_on_board": 11,
+  "times_on_board": 12,
   "url": "https://github.com/obra/superpowers"
  },
  "openai/codex-security": {
@@ -2940,18 +3031,25 @@
     "rank": 15,
     "stars_period": 151,
     "stars_total": 12949
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 16,
+    "stars_period": 113,
+    "stars_total": 13036
    }
   ],
   "language": "C++",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-29",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/openvinotoolkit/openvino"
  },
  "pbakaus/impeccable": {
@@ -3370,18 +3468,25 @@
     "rank": 11,
     "stars_period": 474,
     "stars_total": 79447
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 498,
+    "stars_total": 79899
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/toeverything/AFFiNE"
  },
  "tokio-rs/topcoat": {
@@ -3654,18 +3759,25 @@
     "rank": 6,
     "stars_period": 718,
     "stars_total": 17578
+   },
+   {
+    "date": "2026-11-29",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 513,
+    "stars_total": 18126
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "periods": {
    "daily": {
-    "last_date": "2026-11-28",
-    "streak": 9,
-    "times": 9
+    "last_date": "2026-11-29",
+    "streak": 10,
+    "times": 10
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/zhouxiaoka/autoclip"
  }
 }
