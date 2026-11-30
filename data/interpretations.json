@@ -198,7 +198,7 @@
   "source_description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
   "language": "Python",
   "url": "https://github.com/D4Vinci/Scrapling",
-  "readme_sha": "4379ae8ad7c4305f2e2c2182119c86f7c4bd742a",
+  "readme_sha": "5f93dd37d37a73e35ceffa77d66befad2fa078d0",
   "desc_hash": "b79b4fa3f79f1ea9c006705596604601bb29cd8c7f287950cc4bb817677341f6"
  },
  "DeanChensj/jiangshan-map": {
@@ -497,7 +497,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "6122ef67d0b9dfdcebd8b2818fc716f8ddf19b9e39e7016921867bf22fcc0f4e",
-  "readme_sha": "c135430997858eeb293dbe252f233d5ae8f05104",
+  "readme_sha": "d8bb188c8997cd7f1c23c645d86b9263bfcf581d",
   "desc_hash": "21dcc3b3bcc84335308bdd70bdfb7e79ffc71c3e053ddabbfe1889a6bbbcd88d",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-24T09:30:46+08:00",
@@ -954,7 +954,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "79083c41366da5fa36e7741b3aa9f1ce1d3fa82babaff81cbe5659bf2db69227",
-  "readme_sha": "258c8d09a25b20a0dd7862d3c4238b6d8ecb9e66",
+  "readme_sha": "4011df7b08c6c57a9b7ac8838f93536acccb8984",
   "desc_hash": "c960462012b3098983fd00967a2dd63aae1d3c7d63e79aa97909b4419f09436c",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:01:04+08:00",
@@ -1264,7 +1264,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "171dff2fd1fd9587fa9c795149c63d76ec6dc9886abb5cf6e4fe6b1fcc90b99b",
-  "readme_sha": "fcde4af07b65390e0f0ac5eca70db1a17fc36ad8",
+  "readme_sha": "f19b01c304281d6db5557ee86978b4768ae47b6e",
   "desc_hash": "6e0c61432ef25e0c09636e1ff72b829eb127066504f78943ddee2813c551f4de",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:00:54+08:00",
@@ -1531,51 +1531,51 @@
   "url": "https://github.com/appwrite/appwrite"
  },
  "ashhart/TensorFold": {
-  "one_liner": "用 Zig 写的本地 LLM 推理服务，不装 Python 也能在 Mac 和 N 卡上跑模型",
-  "summary": "TensorFold 是一个用 Zig 编写的 LLM 推理引擎，直接读取 checkpoint、对请求做 tokenize，并调用 Metal 或 CUDA kernel 完成推理，对外提供 OpenAI 风格的 HTTP 服务。它的卖点是把 Python、MLX 这类运行时依赖全部去掉，交付物就是一个二进制：Mac 上 brew install 即可，Linux 上解压 release 包加进 PATH 就能 serve。使用路径也很直白：tensorfold pull 拉取指定 revision 的 4-bit 权重，tensorfold serve 起服务，再用 curl 打 /v1/chat/completions；此外还提供 tensorfold chat 单命令终端对话。相比常见的 Python 推理栈，它的新意在于用 Zig 做单二进制分发并同时覆盖 Apple Silicon 与 NVIDIA GPU，但 README 只体现了 Metal 和 CUDA 两条后端，仓库描述里提到的 Vulkan 在节选中没有对应说明。",
+  "one_liner": "用 Zig 写的单二进制 LLM 推理服务，在 Mac 和 N 卡上免 Python 直接跑模型。",
+  "summary": "TensorFold 是一个用 Zig 编写的 LLM 推理引擎，直接读取模型 checkpoint、对请求做 tokenize，并调用 Metal 或 CUDA kernel 完成推理，对外提供 OpenAI 风格的 HTTP 接口。它的卖点是部署形态：一个原生二进制，不需要 Python 环境，也不需要安装 MLX，Apple Silicon 上一条 brew 命令即可启动，Linux + NVIDIA 上解压官方 release 包即可运行。接口层覆盖 chat completions、completions、Responses 和 Anthropic Messages，并带 /v1/models 与 Bearer 鉴权，说明它想直接顶替现有 OpenAI 兼容服务的位置。与常见的 Python 推理栈相比，新意主要在于用 Zig 换取更薄的运行时依赖和更简单的分发，而不是新的推理算法；材料中没有给出性能对比数据，因此无法判断它的吞吐或延迟是否优于同类。",
   "audience": [
-   "想在 Mac 或单卡 N 卡工作站上跑本地模型、又不想维护 Python 虚拟环境和 CUDA 工具链的工程师。",
-   "需要给内部工具接一个 OpenAI 兼容接口、希望部署物只是一个二进制文件的后端开发者。",
-   "在做端侧或私有化推理方案、关注 Zig 这类系统语言如何写推理引擎的技术选型人员。",
-   "需要 Anthropic Messages 或 Responses 兼容层、想把本地模型接到已有客户端里的产品团队。"
+   "在 Apple Silicon  Mac 上想本地跑模型、又不想维护 Python/conda 环境的后端工程师。",
+   "需要在 NVIDIA GPU 服务器上部署一个 OpenAI 兼容推理端点、且希望交付物是单个二进制的运维或平台工程师。",
+   "做本地 AI 应用原型、希望用 curl 或 OpenAI SDK 直接对接自建服务的独立开发者。",
+   "对 Zig 或原生推理实现感兴趣、想读代码或参与贡献的系统程序员。",
+   "需要在离线或受控环境中提供模型服务、对依赖数量敏感的安全或合规场景负责人。"
   ],
   "use_cases": [
-   "在 Apple Silicon 笔记本上用 brew 装好后 serve 一个 4-bit Qwen 小模型，作为日常本地问答和草稿生成服务。",
-   "在装有 R580 以上驱动的 NVIDIA Linux 机器上解压 release 包，起一个 OpenAI 兼容端点供内部应用调用。",
-   "用 tensorfold chat MODEL 在终端里直接和模型对话，做提示词调试或快速验证模型效果。",
-   "把已有调用 OpenAI / Anthropic Messages 接口的代码里的 base_url 指向 127.0.0.1:8080，做零改动的本地替换测试。",
-   "在 CI 或脚本里用 curl 打 /v1/chat/completions 和 /v1/models，对固定 revision 的模型做可复现的输出回归。"
+   "在 Mac 上执行 brew install 后用 tensorfold start --check 跑通一次推理，验证本机能否作为日常本地模型服务。",
+   "在 NVIDIA 服务器上解压 release 包并设置 TENSORFOLD_API_KEY，把 /v1/chat/completions 当作内部 OpenAI 兼容端点接入现有应用。",
+   "用 tensorfold chat MODEL 在终端里直接和模型对话，免去手动起服务、配客户端的步骤。",
+   "把已有调用 OpenAI Chat Completions 或 Anthropic Messages 的代码里的 base_url 指向 127.0.0.1:8080，做本地替换测试。",
+   "在 CI 或脚本中用 --check 模式跑一次单轮推理并退出，作为部署后的冒烟验证。"
   ],
   "adoption_steps": [
-   "先在 Apple Silicon Mac 上执行 brew install ashhart/tensorfold/tensorfold，再按 README 的 pull 命令拉取 Qwen3.5-2B-MLX-4bit 的固定 revision，用 serve 起服务验证链路是否通。",
-   "服务起来后用 README 里的 curl 请求 /v1/chat/completions 发一条消息，并访问 /v1/models 确认服务名，确认返回正常再继续。",
-   "在目标 Linux 机器上先核对 glibc 是否 ≥2.28、NVIDIA 驱动是否 ≥R580（CUDA 13.0），再下载对应架构的 release 包并用附带的 sha256 校验后解压。",
-   "把现有业务代码的 base_url 指向本地端点做一次真实业务请求的连通性验证，同时确认它支持的 completions、Responses、Anthropic Messages 中你实际用到的那一种。"
+   "先在 Apple Silicon Mac 上执行 brew install ashhart/tensorfold/tensorfold && tensorfold start --check，确认能下载 checkpoint 并返回一次回复，以此判断是否满足你的基本需求。",
+   "在目标 NVIDIA 机器上核对前置条件（glibc 2.28+、NVIDIA 驱动 R580+ / CUDA 13.0），按 README 的 Linux 脚本下载 v1.3.7 压缩包、校验 sha256 后解压运行 bin/tensorfold-native start --check。",
+   "跑通后去掉 --check、设置非空的 TENSORFOLD_API_KEY 常驻启动，用 curl 请求 /v1/models 拿到 served-name，再向 /v1/chat/completions 发一条测试请求验证鉴权与接口格式。"
   ],
   "build_ideas": [
-   "在它提供的 OpenAI 兼容端点前面加一层网关，做多模型路由、鉴权和用量统计，把本地模型和云端模型统一成一个入口。",
-   "基于 tensorfold chat 的交互模式封装一个领域专用的终端助手，预置系统提示词和常用命令。",
-   "把 pull 的固定 revision 机制纳入模型分发流程，做一套内部模型版本管理与灰度切换的脚本。",
-   "按 README 提到的 contributor skill 和 CONTRIBUTING.md 参与后端 kernel 或平台适配的二次开发，例如补齐仓库描述里提到但 README 未展开的 Vulkan 路径。",
-   "围绕 /v1/models 和 chat/completions 写一套自动化评测脚本，对不同 4-bit checkpoint 做同题对比。"
+   "在它提供的 OpenAI 兼容接口前面套一层网关，做多模型路由、限流和用量统计，把 TensorFold 当作纯推理后端。",
+   "把 tensorfold chat 的交互封装成编辑器插件或命令行助手，复用其本地服务而不依赖云端 API。",
+   "针对内部模型目录做自动化脚本：拉取 /v1/models、比对 checkpoint 版本、批量做 --check 冒烟测试。",
+   "利用 README 提到的 contributor skill 文档，让编码 agent 参与扩展 kernel 或新增模型支持，形成内部 fork 的贡献流程。",
+   "在离线环境里把二进制 + 固定 checkpoint 打包成容器镜像或安装包，做成可复现的内网推理分发单元。"
   ],
   "risks": [
-   "仓库描述写的是支持 Metal、CUDA 和 Vulkan，但 README 节选只给出 Metal 与 CUDA 的安装和运行说明，Vulkan 的实际可用程度需要自行验证。",
-   "Linux 侧硬性要求 glibc 2.28 以上和 NVIDIA 驱动 R580 以上（CUDA 13.0），老驱动或老发行版的环境可能直接跑不起来。",
-   "材料中没有给出项目的开源许可证信息，商用或再分发前必须自行到仓库确认 license，同时 README 明确提示模型权重有各自的许可。",
-   "项目 star 量约 1900、由单一作者维护并靠个人赞助支持，长期维护节奏和问题响应速度缺乏证据支撑，关键生产路径上要准备退路。",
-   "快速上手依赖 mlx-community 的 4-bit checkpoint，其他模型格式或精度能否直接加载，材料中没有说明，迁移前需要实测。"
+   "GitHub 描述写的是 Metal、CUDA 和 Vulkan，但 README 只给出 Metal 与 CUDA 的构建和运行说明，Vulkan 支持是否可用无法从材料确认，需要自行验证。",
+   "NVIDIA 路径要求驱动 R580 或更新、CUDA 13.0 和 glibc 2.28+，较旧的 GPU 服务器或企业锁定驱动版本的环境可能直接不满足。",
+   "Windows 目前没有预编译包，需要用 Zig 0.17.0 加 CUDA 13.0 从源码 zig build，并按显卡选 -Dsm，落地成本明显高于 Mac 和 Linux。",
+   "材料未提及项目自身的开源许可证，也未说明支持哪些模型架构、是否支持量化或微调权重，选型前必须到仓库确认许可与模型兼容范围。",
+   "项目由个人维护（Ko-fi 赞助、个人 X 账号），star 量约 1900，属于小众项目，长期维护节奏和问题响应速度缺乏证据，关键业务依赖前应评估退出成本。"
   ],
   "tokens": {
-   "prompt_tokens": 1418,
-   "completion_tokens": 1422
+   "prompt_tokens": 1352,
+   "completion_tokens": 1610
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "cb32e7974b094ae09bb834edf407680d95e1cdc1d7d074403bb9c1807fde0680",
-  "readme_sha": "cd10be65ae7d505366bb86376d6809a6f3fbf9b2",
+  "hash": "547a90fbc8af601bdeb1832b4642ab007e73780ccbbd2589dd134527ea6b414b",
+  "readme_sha": "79550d204b4ebd98635341ea841a36458868cb36",
   "desc_hash": "e1da0c1ff0e583cfb21040ae4584dd7447124c5d721ecc1b32bf483cd195023f",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-27T08:00:54+08:00",
+  "generated_at": "2026-11-30T08:01:19+08:00",
   "readme_used": true,
   "source_description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
   "language": "Zig",
@@ -1679,7 +1679,7 @@
   "source_description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
   "language": "TypeScript",
   "url": "https://github.com/backnotprop/plannotator",
-  "readme_sha": "05e2dc5607f7d6e3926c1f3807f928535eac3234",
+  "readme_sha": "37dd08f8338aaae04820f0becda7736884600413",
   "desc_hash": "ac88268daeaec406d97bbf1dd7fc89f93688416455399e9ccca740eae222d54f"
  },
  "cathrynlavery/diagram-design": {
@@ -1938,51 +1938,52 @@
   "desc_hash": "f14497c03d0a7f2ea9f756667b186d340201d3afd811d8da3381f1a8de77b3b8"
  },
  "elementalsouls/Claude-BugHunter": {
-  "one_liner": "给 Claude Code 装一套按漏洞类目自动触发的挖洞技能包。",
-  "summary": "这是一个面向 Claude Code 技能系统的即插即用技能包，安装后 Claude Code 会按你描述的目标类型自动加载对应的漏洞挖掘或红队技能，不需要按名字调用。它把内容分成四层：方法论与红队思维、58 个 hunt-* Web 漏洞技能（从 681 份公开披露报告中提炼检测模式、payload、绕过表和利用链模板）、企业身份与基础设施攻击矩阵（M365/Entra、Okta、vCenter、SSL-VPN、SharePoint、云 IAM 的 2024–2026 CVE 链），以及 triage 定级、报告撰写与证据脱敏。相比零散收藏的 payload 清单，它的新意在于把「报告模式 → 技能 → 自动触发」串成流水线，并接入 Burp MCP 与 HackerOne MCP，还内置了交战范围与 OOS 申诉、PII 脱敏这类工程化规范。作者称其在授权红队与赏金项目以及 DVWA、OWASP Juice Shop、Hacker101、testphp.vulnweb.com 等公开靶场上验证过。",
+  "one_liner": "给 Claude Code 装上一套漏洞挖掘与红队外网作业的技能包，让它按资深研究员的套路干活。",
+  "summary": "这是一个面向 Claude Code skills 系统的即插即用技能包，安装后 Claude Code 会按你描述的目标自动加载对应技能，而不是靠点名调用。它把能力分成四层：方法论与红队思维、58 个 hunt-* Web 漏洞狩猎技能（声称从 681 份公开披露的 HackerOne 报告中提炼出检测模式、payload、绕过表和利用链模板）、企业身份与基础设施攻击矩阵（M365/Entra、Okta、vCenter、SSL-VPN、SharePoint、云 IAM 的 2024–2026 CVE 链），以及分诊验证、报告与证据脱敏的收尾层。工程上还提供 engagement 目录脚手架和 Burp MCP 集成，HackerOne MCP 可选接入以读取私有项目与自己提交的报告。相比零散收集的 prompt 合集，它的新意在于把「技能自动触发 + 报告模式库 + 平台 CVE 链 + 交付物规范」打包成可版本化安装的插件。",
   "audience": [
-   "做 Web 漏洞赏金、需要按漏洞类目快速调出检测思路和绕过表的独立研究者。",
-   "承接外部红队或边界打点项目、需要 M365/Entra、Okta、SSL-VPN 等企业平台 CVE 链参考的安全工程师。",
-   "负责漏洞 triage 与定级、需要 VRT 映射和 OOS 申诉话术的应用安全人员。",
-   "写渗透测试报告和红队交付物、需要证据脱敏与结构化模板的交付岗。",
-   "在 DVWA、Juice Shop 等靶场做教学或内部演练的安全培训负责人。"
+   "做授权渗透测试与红队外网评估的安全工程师，希望把重复的侦察、验证、报告环节交给 Claude Code 提速。",
+   "参与 HackerOne 等众测平台的漏洞赏金猎人，需要按 VRT 分类整理严重性并快速写报告。",
+   "企业安全团队里负责内部靶场与安全培训的人，可用 DVWA、OWASP Juice Shop、Hacker101 等公开靶场验证这套技能的实际效果。",
+   "已经在用 Claude Code 做安全相关开发、想了解 skills 机制能封装到什么程度的工程师。",
+   "需要评估 AI 辅助攻击面工具是否值得引入的安全负责人或技术选型顾问。"
   ],
   "use_cases": [
-   "在授权靶场或客户资产上，用自然语言描述目标（如「测试一个 SharePoint 站点」），让 Claude Code 自动加载对应 hunt-* 技能并给出检测步骤与 payload。",
-   "对已发现的疑似漏洞做 triage：套用 7-Question Gate 判断是否成立，并按 VRT 给出严重级别。",
-   "针对边界资产梳理 2024–2026 的企业平台 CVE 利用链，规划拿到初始凭据后的横向提权路径。",
-   "撰写赏金报告或红队交付物时，用内置模板做证据整理、PII 脱敏和 OOS 反驳说明。",
-   "通过 Burp MCP 把 Burp 的请求响应接入会话，让技能基于真实流量做分析与验证。"
+   "在授权范围内对 Web 应用做漏洞挖掘时，用自然语言描述目标，让 Claude Code 自动加载对应的 hunt-* 技能给出检测思路、payload 与绕过表。",
+   "针对 M365/Entra、Okta、vCenter、SSL-VPN 等边界设备，按技能内置的 2024–2026 CVE 链做外围资产排查与拿到凭据后的横向提权路径梳理。",
+   "把一份待提交的漏洞发现交给 triage-validation 层，用 7-Question Gate 做自检、按 VRT 定级并生成带 PII 脱敏的报告草稿。",
+   "用 engagement-folder 脚手架为一次新委托快速建立目录结构，统一存放证据、报告与范围说明。",
+   "通过 Burp MCP 把 Burp Suite 的流量与重放能力接进 Claude Code 的推理流程，边看请求边验证假设。"
   ],
   "adoption_steps": [
-   "在 Claude Code 内执行 `/plugin marketplace add elementalsouls/Claude-BugHunter`，再执行 `/plugin install claude-bughunter@elementalsouls`，确认 85 个技能与 16 个命令以 `claude-bughunter:` 命名空间加载。",
-   "首次安装时把 HackerOne API username 和 token 留空，先不接私有项目数据；在本机起一个 DVWA 或 OWASP Juice Shop，用一句自然语言描述目标，验证技能是否被正确自动触发。",
-   "确认可用后再补 Burp MCP 与 engagement 目录脚手架，并在真实项目开始前把授权范围、OOS 清单写进交战目录，确保技能输出的动作不越界。"
+   "在 Claude Code 内执行 `/plugin marketplace add elementalsouls/Claude-BugHunter`，再执行 `/plugin install claude-bughunter@elementalsouls`，确认 85 个技能与 16 个命令以 `claude-bughunter:` 命名空间加载成功。",
+   "安装时若不需要读取 HackerOne 私有项目与自己的报告，把 API username 和 token 留空；需要时再单独配置，避免不必要的凭据暴露。",
+   "先在 DVWA、OWASP Juice Shop、Hacker101 或 testphp.vulnweb.com 这类公开靶场上跑一遍完整流程（侦察→验证→报告），确认技能触发是否符合预期，再用于真实授权项目。"
   ],
   "build_ideas": [
-   "把团队自己积累的公开披露报告或内部复盘整理成同格式技能，追加到 `hunt-*` 目录，形成私有漏洞知识库。",
-   "针对自家产品线定制 VRT 映射与 OOS 规则技能，让 triage 输出直接对齐内部定级标准。",
-   "在插件外层包一个范围校验钩子，在技能触发前强制比对授权资产清单，避免误打到范围外目标。",
-   "把 24 个漏洞类目的技能映射到内部靶场关卡，做成可自动出题与判分的 AI 辅助安全培训课程。",
-   "基于 engagement 目录脚手架与报告模板，接一条自动生成交付物并做 PII 脱敏的流水线。"
+   "把团队内部的漏洞分类体系与报告模板写成自定义 skill，与现有 hunt-* 技能并列，让输出直接符合公司交付格式。",
+   "基于 engagement 目录脚手架做一层自动化封装，把证据采集、脱敏、报告生成串成一条可重复执行的流水线。",
+   "接入内部资产清单或 ASM 数据源，让平台 CVE 链技能能自动匹配到自家在册的边界设备型号与版本。",
+   "为 triage-validation 的 7-Question Gate 增加自定义规则集，把团队历史上被判定为误报或重复的案例沉淀成可复用的过滤条件。",
+   "把技能包与 CI 结合，在授权测试环境中对固定靶场做回归，验证升级插件版本后技能行为是否发生漂移。"
   ],
   "risks": [
-   "仓库描述写的是 82 个技能、15 个命令，README 写的是 85 个技能、16 个命令，文档与实际内容存在版本漂移，采用前需以安装后的实际加载结果为准。",
-   "材料中未给出开源许可证信息，商用或二次分发前必须自行到仓库确认 LICENSE，否则存在合规风险。",
-   "这是攻击性安全工具，技能内置真实 CVE 利用链与 payload，只能在明确授权的资产上使用，误用会带来法律与合规责任。",
-   "安装流程会索取 HackerOne API username 与 token，涉及凭据托管，需要确认本地存储方式与团队密钥管理规范后再填写。",
-   "项目由单一作者维护并带赞助商标识，材料未说明测试覆盖与发布节奏，长期维护稳定性和版本兼容性缺乏可验证证据。"
+   "材料中未提及开源许可证，商用或二次分发前必须到仓库确认 LICENSE，否则存在合规不确定性。",
+   "README 写的是 85 个技能、16 个命令，而 GitHub 仓库描述写的是 82 个技能、15 个命令，文档与内容存在版本不一致，说明更新同步并不严格。",
+   "项目由单一作者维护，且依赖 Claude Code 的 skills 与 plugin marketplace 机制，上游接口或格式变动会直接影响可用性，迁移成本集中在技能文件的重写上。",
+   "「681 份披露报告模式、608 条逐条引用」这类效果声明无法从材料中独立验证，实际命中率需要在自有靶场或授权项目中自行测试。",
+   "接入 HackerOne API token 与 Burp MCP 意味着把凭据和流量交给第三方 MCP 服务处理，需先确认数据流向与企业安全策略是否允许。",
+   "这类工具天然带有攻击能力，只能在明确授权的范围内使用，越界使用会带来法律与合规风险。"
   ],
   "tokens": {
    "prompt_tokens": 1283,
-   "completion_tokens": 1852
+   "completion_tokens": 1469
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "ac8105f5e34dd03cf7af11a6a75aca07665a01fea998b9b6cd3c2857e59a1d20",
-  "readme_sha": "ea486ccf7a43c897f2724b835cb1e2d8b6d72c97",
+  "hash": "0a2913458e87a3d067b6bb849163a80b0ab7ac19ddd63d209a0284f7c7d3258e",
+  "readme_sha": "57ccdf3b764bf9978e32563aaf777e946073e007",
   "desc_hash": "c819ed58f6475e5e8ebb96475f3e90c3bf39d85ba246a0a96c1fd061d6bae10c",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-26T08:01:13+08:00",
+  "generated_at": "2026-11-30T08:01:19+08:00",
   "readme_used": true,
   "source_description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "language": "Python",
@@ -2437,7 +2438,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "4f4c34c12c106d86a5da6f0fed8b28cc064f9cd2d905c730680cb0406dc85a7b",
-  "readme_sha": "f56f244cda088cac4a3a9d7888ceb893ffe443e2",
+  "readme_sha": "77016d98e924d47eb1e34e2faf75b25647da8d4c",
   "desc_hash": "7f544d7f6ef5cf24fc9b488e07c1affa5da8770e5ea25c36ae409a523e1dec91",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-26T08:01:03+08:00",
@@ -2640,7 +2641,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "aefd3986574998c01f2c4066bed7b18dc99e96b8bc746dea512f60046ec23e0a",
-  "readme_sha": "30de2f3e7ed05e5d130af2833d9f8f6afdcf2f91",
+  "readme_sha": "6a03313685f9d43e7c56ee9a4d5df0432a003b04",
   "desc_hash": "4c40d1a999ee704009c182f2fc06546446c6bb9c02c5352f16c442115c31fa1f",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-29T08:01:17+08:00",
@@ -2893,7 +2894,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "49afb42ec628dfb0124ac5265fa3936a6cd14649f960f31914aae2aa7f35672e",
-  "readme_sha": "48f71a76cdfbf820516f0304b3ceeebfe63bb5b5",
+  "readme_sha": "7f9ae41164c46c68dc8a5a7b3de9c9b1affa6092",
   "desc_hash": "91622e23b7a6bf62b5b5b92c95b99ee04e269b723652ab79be57b5af94bf5ab3",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-29T08:01:16+08:00",
@@ -3158,53 +3159,55 @@
   "desc_hash": "738541eb213eb5764502ba89f280d6c1b392a7c2f8af590af26d3e742b7581eb"
  },
  "nvm-sh/nvm": {
-  "one_liner": "一条 bash 脚本，让你在同一台机器上装、切、管多个 Node.js 版本。",
-  "summary": "nvm 是一个 POSIX 兼容的 bash 脚本实现的 Node.js 版本管理器，把一个用户目录下的多个 node 版本装好并按需切换。它通过向 shell 环境注入函数并改写 PATH 来生效，所以用 `nvm use` 切换的只是当前 shell 会话，不用碰系统级安装。README 覆盖了安装/升级脚本、Docker 与 CI 场景、.nvmrc 目录级自动切换、镜像源与离线安装、全局包迁移、Alpine Linux 特殊步骤等，说明它把日常版本切换的边角情况都考虑进去了。它解决的问题很老旧但一直没消失：不同项目依赖不同 node 版本，而系统包管理器通常只能给一个。",
+  "one_liner": "在同一个 shell 里安装并切换多个 Node.js 版本，避免版本冲突。",
+  "summary": "nvm 是一个用 POSIX 兼容 bash 脚本实现的 Node.js 版本管理器，通过 shell 函数修改 PATH 来切换当前生效的 node 版本。它支持按 LTS 或版本号安装、列出、删除版本，支持用 .nvmrc 固定项目版本，也支持在安装时迁移全局包、使用镜像源和离线安装。相比直接使用系统包管理器或手工下载二进制，它不需要 root 权限，也不依赖 Node 本身，纯 Shell 实现使其在 Linux、macOS 和 WSL 上通用。README 还覆盖了 Docker、CI/CD、Alpine Linux 和 Ansible 等场景，说明它已被广泛用于工程化环境。",
   "audience": [
-   "同时维护多个前端/Node 服务项目、需要在不同 node 版本间反复切换的工程师。",
-   "要为新成员或 CI 机器准备统一 Node 环境的开发体验/平台工程师。",
-   "需要验证某个依赖在多个 Node 大版本下兼容性的库作者。",
-   "在 Docker 镜像或 CI job 里需要固定 node 版本的可构建流水线维护者。",
-   "使用 macOS 或 Linux 做开发、不想依赖系统包管理器装 node 的后端/全栈开发者。"
+   "需要在同一台机器上维护多个 Node.js 版本的前端或 Node 后端工程师。",
+   "负责 CI/CD 流水线、需要在构建脚本里固定 Node 版本的 DevOps 工程师。",
+   "要为新项目锁定运行时版本、避免「我这能跑」问题的项目负责人。",
+   "在 macOS、Linux 或 WSL 上做开发、不想用 root 安装 Node 的开发者。",
+   "需要为团队编写开发环境初始化脚本或 Ansible 配置的运维人员。"
   ],
   "use_cases": [
-   "在项目根目录放一个 .nvmrc，进入目录后执行 `nvm use` 自动切到项目约定的 node 版本。",
-   "用 `nvm install --lts` 装长期支持版本，并在多个 LTS 版本间切换以复现线上环境。",
-   "安装新版本时用 `--reinstall-packages-from` 把旧版本下的全局 CLI 包一并迁移过去。",
-   "在 CI 的 Docker 镜像里按 README 的 Docker 安装章节装好 nvm，再固定版本执行构建。",
-   "通过 `NVM_NODEJS_ORG_MIRROR` 之类的环境变量切换到内网镜像，做受限网络下的安装。"
+   "在本地用 nvm install --lts 安装长期支持版本，再用 nvm use 切换到旧项目所需的旧版本进行调试。",
+   "在项目根目录放置 .nvmrc，配合 shell 钩子在进入目录时自动执行 nvm use 切换版本。",
+   "在 Dockerfile 或 CI 脚本中调用安装脚本，为构建任务固定一个 Node 版本。",
+   "用 nvm install --reinstall-packages-from=old 在升级 Node 时迁移已安装的全局命令行工具。",
+   "通过设置 NVM_NODEJS_ORG_MIRROR 使用内网镜像，在受限网络环境中安装 Node 二进制。"
   ],
   "adoption_steps": [
-   "先用 README 的 Install & Update Script 在个人开发机上执行安装脚本，然后重开终端或用 README 的 Verify Installation 步骤确认 `nvm` 命令可用。",
-   "执行 `nvm install --lts` 与 `nvm use --lts` 跑通一次版本安装和切换，再执行 `nvm ls` 确认版本列表与当前指向。",
-   "在主力项目根目录写一个 .nvmrc，按 README 的 Deeper Shell Integration 章节为 bash/zsh/fish 配置进入目录自动 `nvm use`，最后在 CI 镜像里按同一流程固化版本。"
+   "先执行 README 提供的 curl 安装脚本或 git clone 到 ~/.nvm，然后在 shell 配置文件中 source nvm.sh 并重开终端。",
+   "运行 command -v nvm 验证安装成功，再用 nvm install --lts 与 nvm use --lts 完成一次安装和切换。",
+   "在目标项目根目录写入 .nvmrc 固定版本号，并在 CI 或 Docker 配置中按 README 的对应章节接入同一版本。"
   ],
   "build_ideas": [
-   "封装一层项目脚手架命令，读取 .nvmrc 自动校验并补齐缺失的 node 版本，减少新人上手的手工步骤。",
-   "做一个 CI 复用镜像，把 nvm 与常用全局 CLI 预装进去，配合镜像源变量支持内网构建。",
-   "写一个版本体检脚本，扫描本地所有仓库的 .nvmrc 与 engines 字段，输出统一的版本矩阵并批量安装。",
-   "为多版本兼容性测试做一个矩阵运行器，用 nvm 在不同 node 版本下循环跑同一套测试命令。"
+   "封装一层团队内部 CLI，把 .nvmrc 校验、版本安装和全局包迁移合并成一条初始化命令。",
+   "为 monorepo 编写脚本，按各子包声明的 Node 版本自动生成 .nvmrc 并批量切换。",
+   "基于 nvm 的镜像变量和离线安装能力，搭建企业内网的 Node 二进制分发与缓存服务。",
+   "在 CI 模板中预置 nvm 安装与缓存逻辑，做成可复用的流水线步骤或 GitHub Action。",
+   "开发 shell 插件，在进入目录时读取 .nvmrc 并提示或自动安装缺失的 Node 版本。"
   ],
   "risks": [
-   "它靠修改 shell 启动文件并通过函数改写 PATH 生效，若机器上已有系统级或其他方式安装的 node，需要按 README 的 Restoring PATH / System Version of Node 章节确认优先级冲突。",
-   "README 专门列了 Alpine Linux 的额外安装步骤，说明在非 glibc 或没有官方二进制的平台上不是开箱即用，需按平台章节单独处理。",
-   "安装依赖执行远程安装脚本（curl/wget 拉取），在受限网络或离线环境需要预先按 README 的 Offline Install 与镜像源章节准备。",
-   "它是 shell 函数而非独立二进制，对 fish 等非 bash/zsh 场景需要额外的集成配置，切换只对当前 shell 会话有效，脚本与 IDE 里可能读不到同一版本。"
+   "nvm 是 shell 函数而非独立可执行文件，在非交互 shell、sudo 环境或部分 CI 镜像中可能不生效，需要按 README 的 Docker 和故障排查章节处理。",
+   "它只管理 Node 版本，不管理包管理器版本，npm、yarn、pnpm 的版本仍需另行约束。",
+   "切换版本后全局安装的包不会自动跟随，需要显式使用迁移参数或重新安装。",
+   "Windows 原生环境不受支持，只能通过 WSL 或替代方案使用，README 的兼容性章节有相关说明。",
+   "安装脚本从网络拉取二进制，在受限网络或镜像配置错误时会失败，需要提前确认镜像源与代理设置。"
   ],
   "tokens": {
-   "prompt_tokens": 1310,
-   "completion_tokens": 1254
+   "prompt_tokens": 1309,
+   "completion_tokens": 904
   },
-  "model_resolved": "deepseek-v4.1-flash-1017",
-  "hash": "c54dc0d26c9e9e4a6441a921c9f0d7edc0b5b04480e47362c3bdf2c91f3f55fe",
-  "model": "deepseek-v4-pro",
-  "generated_at": "2026-11-13T08:01:02+08:00",
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "979873711b5fa64f722435f480785827604e881ad440f81377578e1a78c6b1b1",
+  "readme_sha": "d9b29ced3f9d8f9668b9fda5673d3add0f4e4038",
+  "desc_hash": "edaa8a6597a23cd011821d9aa3487baa580bb03d7a0b5984349a27b91092453c",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-11-30T08:01:17+08:00",
   "readme_used": true,
   "source_description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
   "language": "Shell",
-  "url": "https://github.com/nvm-sh/nvm",
-  "readme_sha": "4e96b713eb2087b3f93ca913818a67ec7e388853",
-  "desc_hash": "edaa8a6597a23cd011821d9aa3487baa580bb03d7a0b5984349a27b91092453c"
+  "url": "https://github.com/nvm-sh/nvm"
  },
  "obra/superpowers": {
   "one_liner": "给编码 agent 装上一套先问清需求、再出计划、再分工实现的开发方法论。",
@@ -3504,7 +3507,7 @@
   },
   "model_resolved": "deepseek-flash",
   "hash": "fe3f33b7cd4f933804fff953acbfee9a30d06d5bb5c6038c7d1c153aa24d66a0",
-  "readme_sha": "a19dddcc32054de2d64b64801b14eec72b2e8300",
+  "readme_sha": "5843ed9ff34956a0e3d173352e4382698c0bf4c2",
   "desc_hash": "8599746c23958ad15fcbb11361812036756d71f7d80ecb73281c7bf93d60c759",
   "model": "deepseek-v4-pro",
   "generated_at": "2026-11-19T08:00:58+08:00",
@@ -3555,7 +3558,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "808d936d18aca5ef69d48a35e5e8cc3fac23ae585d21f7d569db84529262af33",
-  "readme_sha": "ad2f779dcf6d32bf6b13a65a31a53b08cfab3aeb",
+  "readme_sha": "3ef9ad33975329e69ced74e8d803127772c424b7",
   "desc_hash": "4318e635c80d41596d6764aa386e89f29be115a64e317aceab35846dc8458203",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-24T09:31:53+08:00",
@@ -3913,7 +3916,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "c175e6f8831e3893d6483670917e98d5ed48bbb17b36ed4c4e96cbdc3d5e8c37",
-  "readme_sha": "97cd98a0f3a20e1b4cf5da0d57cc28a7c03fb5fa",
+  "readme_sha": "9bbb498a63e4c496839144cfb6d013bae25b3e95",
   "desc_hash": "8e71d54bc44f2a50fa7a71dbc1d45de687258297c4384b412a3445c2e01aeafa",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:00:55+08:00",
@@ -4228,51 +4231,51 @@
   "desc_hash": "88d75d8d452c89972936c2e775c7fe2c4837a180ac866e5fbda813aa4f983b22"
  },
  "zhouxiaoka/autoclip": {
-  "one_liner": "把播客、访谈、课程等长视频一键剪成带字幕、封面和文案的竖屏短视频。",
-  "summary": "AutoClip 是一个 MIT 许可的开源桌面端 AI 剪辑工具，自我定位是 OpusClip 的开源替代：输入视频链接或本地长视频，自动挑出片段、做智能重构图，生成字幕、封面和标题文案，输出适配抖音、小红书、TikTok、Reels 与 YouTube Shorts 的短片。它强调 local-first，剪辑与渲染在本机完成，不收订阅费、不设付费墙。除图形界面外还内置 MCP 服务（io.github.zhouxiaoka/autoclip-mcp），可被 AI agent 直接调用。官网提供 34 个模板和案例展示，v1.6 新增了直播回放（Live Replays）场景。它的新意在于把「长转短」这条原本按订阅收费的流程，做成可本地运行、可被 agent 编排的开源工具。",
+  "one_liner": "把播客、访谈、直播等长视频一键剪成带字幕封面的竖屏短视频。",
+  "summary": "AutoClip 是一款开源的 AI 视频剪辑桌面工具，输入一个视频链接或本地长视频，自动挑出高光片段并重构成适配抖音、小红书、TikTok、Reels、YouTube Shorts 的竖屏短片，同时生成字幕、封面、标题和发布文案。它把自己定位成 OpusClip 的开源替代品，主打 local-first：剪辑与渲染都在本机完成，采用 MIT 许可，不收订阅费。相比纯云端剪辑服务，它额外提供了面向 AI agent 的 MCP 接口，以及 AI Style Cloner 和 36 套模板这类风格化能力，v1.6 还扩展到了游戏直播回放场景。",
   "audience": [
-   "做播客、访谈类内容、需要把长音频视频持续切成短片的个人创作者。",
-   "运营抖音、小红书、TikTok、Reels、YouTube Shorts 多平台账号、需要批量出片的内容运营。",
-   "做课程、知识付费、企业内训，需要把录播课拆成知识点片段的团队。",
-   "想用 MCP 把视频剪辑能力接进自己 AI agent 工作流的开发者。",
-   "原本按订阅付费使用 OpusClip 一类工具、希望降低长期成本的中小团队。"
+   "做播客、访谈、课程内容，需要把长视频拆成短视频分发的个人创作者。",
+   "负责抖音、小红书、TikTok、YouTube Shorts 多平台内容分发的短视频运营。",
+   "想把视频切片能力接进自有 agent 或自动化流水线的开发者。",
+   "有大量直播回放素材、需要批量产出切片的游戏主播或直播运营团队。",
+   "关注开源替代商业 SaaS、需要评估本地化部署可行性的技术选型负责人。"
   ],
   "use_cases": [
-   "把一期 1 小时的播客或访谈丢进去，自动切成多条竖屏短片并配上字幕、封面和标题文案。",
-   "把课程录播按知识点切成片段，批量生成可直接发布的短视频素材。",
-   "把游戏直播回放（v1.6 Live Replays）剪成高光片段，用于二次分发。",
-   "针对抖音、小红书、TikTok、Reels、YouTube Shorts 的不同画幅与文案风格，一次性产出多平台版本。",
-   "通过内置 MCP 让 AI agent 完成「给一个链接 → 拿到成片」的自动化流程。"
+   "把一期 1 小时的播客访谈丢进去，自动切出若干条竖屏高光片段并配上字幕。",
+   "给切好的片段批量生成封面、标题和发布文案，直接用于小红书或抖音发布。",
+   "用 AI Style Cloner 和模板库把同一批素材套成统一视觉风格，保持账号调性一致。",
+   "把游戏直播回放导入，剪成适合 Reels 或 Shorts 的短片段。",
+   "通过内置 MCP 让 AI agent 调用剪辑能力，把「选题→切片→出文案」串成自动流程。"
   ],
   "adoption_steps": [
-   "先从 GitHub Releases（releases/latest）下载桌面客户端，用一段自己已有的播客或访谈视频跑通「导入 → 切片 → 字幕 → 封面 → 导出」全流程，确认成片质量是否达到可发布水平。",
-   "对照官网 Template Gallery 的 34 个模板和 Showcase 案例，挑 2–3 个与自身内容形态最接近的模板做对比测试，记录每条长视频能产出几条可用短片。",
-   "若要自动化，按 README 中的 MCP 名称 io.github.zhouxiaoka/autoclip-mcp 接入自己的 agent 工作流，并先读 docs/i18n/README-ZH.md 中文文档确认调用参数与限制。"
+   "先到 GitHub releases 页面（github.com/zhouxiaoka/autoclip/releases/latest）下载对应系统的安装包，装在本机跑通一次完整流程。",
+   "拿一条自己真实的长视频（播客或访谈）做端到端试用，重点看切片选取质量、字幕准确度和竖屏重构效果是否达到可发布水平。",
+   "确认效果后，再评估 MCP 接口和模板能力，决定是单人使用还是接入团队现有的内容生产流水线。"
   ],
   "build_ideas": [
-   "基于内置 MCP 搭一条内容流水线：从 RSS 或播客源自动拉取新一期，调用 AutoClip 切片，再推送到发布排期系统。",
-   "针对垂直领域（课程、访谈、法律科普等）做模板包与文案风格预设，弥补通用模板在专业场景的不足。",
-   "在切片结果之上加一层质量筛选：自动给候选片段打分排序，只把高分片段送进人工复核。",
-   "把输出接到自有 CMS 或社媒管理后台，做成「长视频进、多平台排期出」的内部工具。",
-   "利用仓库已有的 20 种语言 README 基础，做多语言字幕与本地化文案的批量处理扩展。"
+   "基于内置 MCP 接口封装一层服务，把 AutoClip 的切片能力接进自己的内容管理或排期系统。",
+   "在模板库基础上做行业专属模板（如课程、访谈、带货），沉淀成团队内部的风格资产。",
+   "把切片输出对接自有 ASR 或翻译流程，做多语种版本的短视频批量分发。",
+   "为直播场景做自动化守护进程：检测到新回放即触发切片并推送到审核队列。",
+   "结合自有数据做切片质量打分或二次筛选，弥补自动高光选取在垂直领域的偏差。"
   ],
   "risks": [
-   "README 宣称本地渲染，但同时出现 API 服务商（apimart.ai）赞助位，材料未说明 AI 模型是本地推理还是调用外部 API，采用前需确认是否需要 API Key 及额外费用。",
-   "README 节选未包含硬件要求、外部依赖（如 ffmpeg、GPU）和安装步骤，需在 Quick Start 与中文文档中核实自己的机器能否跑动。",
-   "材料只给了 star 数和日榜排名，没有 issue 响应速度、发版节奏、测试覆盖等信息，无法判断长期维护稳定性，建议先看 Issues 与 Releases 历史再决定是否纳入生产流程。",
-   "作为桌面客户端，二次开发和批量自动化的可扩展性主要依赖 MCP 接口，需确认该 MCP 的版本兼容性与能力边界是否覆盖你的场景。",
-   "输出面向抖音、小红书、TikTok 等平台，各平台的画幅、时长与文案规则会变化，模板和适配逻辑可能需要跟随更新，存在持续维护成本。"
+   "README 强调剪辑与渲染都在本机完成，长视频的实际耗时和硬件门槛材料里没有给出，需要自己实测再决定能否批量使用。",
+   "项目本期新增 979 star、热度上升快，但材料未体现 issue 响应速度和版本维护节奏，采用前应查看 releases 与 issue 的实际活跃情况。",
+   "MIT 许可写在 README 中，商用前仍应核对仓库 LICENSE 文件的具体条款与第三方依赖的许可兼容性。",
+   "材料只说明生成字幕、封面和发布文案，未提及自动发布到抖音、小红书等平台的能力，多平台投放环节大概率仍需人工操作。",
+   "MCP 接口、AI Style Cloner、v1.6 直播回放均为较新特性，稳定性和边界场景表现缺少材料佐证，不建议一开始就作为生产链路的关键依赖。"
   ],
   "tokens": {
-   "prompt_tokens": 1618,
-   "completion_tokens": 2214
+   "prompt_tokens": 1615,
+   "completion_tokens": 1402
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "649e476c9cd9f7ef2f0fc6108ef9dd4b4f2f43c64fd54b64f67b370142ba8a20",
-  "readme_sha": "d3815bb66f8a9be919206e6ad22d75e7c050f59b",
+  "hash": "a251320b0a6167849a8e1ed3bba4e1c0640a9fdf03814414679d58e3b1c197ce",
+  "readme_sha": "07e550401aae5caec99dbab974f29c275bac692c",
   "desc_hash": "f6a25daa826f9591bb2a328ca6aa60415f667bb99431e78c8a97a9a988fe7bbf",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-29T08:01:18+08:00",
+  "generated_at": "2026-11-30T08:01:19+08:00",
   "readme_used": true,
   "source_description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
   "language": "Python",

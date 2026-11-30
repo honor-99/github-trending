@@ -307,18 +307,25 @@
     "rank": 6,
     "stars_period": 561,
     "stars_total": 67533
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 622,
+    "stars_total": 68155
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 11,
-    "times": 11
+    "last_date": "2026-11-30",
+    "streak": 12,
+    "times": 12
    }
   },
-  "times_on_board": 11,
+  "times_on_board": 12,
   "url": "https://github.com/HKUDS/CLI-Anything"
  },
  "HKUDS/DeepTutor": {
@@ -641,18 +648,25 @@
     "rank": 13,
     "stars_period": 272,
     "stars_total": 16411
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 309,
+    "stars_total": 16705
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/Tracer-Cloud/opensre"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
@@ -729,18 +743,25 @@
     "rank": 5,
     "stars_period": 654,
     "stars_total": 20492
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 614,
+    "stars_total": 21098
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
  },
  "ZhuLinsen/daily_stock_analysis": {
@@ -1316,18 +1337,25 @@
     "rank": 10,
     "stars_period": 495,
     "stars_total": 74933
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 530,
+    "stars_total": 75470
    }
   ],
   "language": "HTML",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/cathrynlavery/diagram-design"
  },
  "cloudflare/security-audit-skill": {
@@ -1455,18 +1483,25 @@
     "rank": 14,
     "stars_period": 215,
     "stars_total": 20192
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 175,
+    "stars_total": 20378
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 12,
-    "times": 12
+    "last_date": "2026-11-30",
+    "streak": 13,
+    "times": 13
    }
   },
-  "times_on_board": 12,
+  "times_on_board": 13,
   "url": "https://github.com/cursor/plugins"
  },
  "debpalash/VoiceStudio": {
@@ -1633,18 +1668,25 @@
     "rank": 1,
     "stars_period": 1367,
     "stars_total": 27317
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1221,
+    "stars_total": 28553
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 12
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 13
    }
   },
-  "times_on_board": 12,
+  "times_on_board": 13,
   "url": "https://github.com/elementalsouls/Claude-BugHunter"
  },
  "firecrawl/firecrawl": {
@@ -1721,18 +1763,25 @@
     "rank": 4,
     "stars_period": 717,
     "stars_total": 212305
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 655,
+    "stars_total": 212950
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/firecrawl/firecrawl"
  },
  "getarcaneapp/arcane": {
@@ -1965,6 +2014,13 @@
     "stars_total": 13902
    },
    {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 332,
+    "stars_total": 14278
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 9,
@@ -1976,9 +2032,9 @@
   "last_seen": "2026-11-23",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 14,
-    "times": 14
+    "last_date": "2026-11-30",
+    "streak": 15,
+    "times": 15
    },
    "weekly": {
     "last_date": "2026-11-23",
@@ -1986,7 +2042,7 @@
     "times": 1
    }
   },
-  "times_on_board": 15,
+  "times_on_board": 16,
   "url": "https://github.com/google-labs-code/stitch-skills"
  },
  "google-research/paper-orchestra": {
@@ -2191,18 +2247,25 @@
     "rank": 11,
     "stars_period": 395,
     "stars_total": 72569
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 353,
+    "stars_total": 72962
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 11
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 12
    }
   },
-  "times_on_board": 11,
+  "times_on_board": 12,
   "url": "https://github.com/jingyaogong/minimind"
  },
  "jquery/jquery": {
@@ -2493,18 +2556,25 @@
     "rank": 2,
     "stars_period": 908,
     "stars_total": 8594
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 715,
+    "stars_total": 9174
    }
   ],
   "language": "Shell",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/mjmirza/app-store-compliance"
  },
  "morluto/rea": {
@@ -2629,6 +2699,13 @@
     "stars_total": 76855
    },
    {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 552,
+    "stars_total": 77464
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 2,
@@ -2640,9 +2717,9 @@
   "last_seen": "2026-11-23",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 13,
-    "times": 13
+    "last_date": "2026-11-30",
+    "streak": 14,
+    "times": 14
    },
    "weekly": {
     "last_date": "2026-11-23",
@@ -2650,7 +2727,7 @@
     "times": 1
    }
   },
-  "times_on_board": 14,
+  "times_on_board": 15,
   "url": "https://github.com/mvanhorn/last30days-skill"
  },
  "n8n-io/n8n": {
@@ -2752,18 +2829,25 @@
     "rank": 15,
     "stars_period": 135,
     "stars_total": 33758
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 16,
+    "stars_period": 94,
+    "stars_total": 33869
    }
   ],
   "language": "C",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/nginx/nginx"
  },
  "nodejs/node": {
@@ -2911,18 +2995,25 @@
     "rank": 3,
     "stars_period": 819,
     "stars_total": 329127
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 826,
+    "stars_total": 329874
    }
   ],
   "language": "Shell",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 12,
-    "times": 12
+    "last_date": "2026-11-30",
+    "streak": 13,
+    "times": 13
    }
   },
-  "times_on_board": 12,
+  "times_on_board": 13,
   "url": "https://github.com/obra/superpowers"
  },
  "openai/codex-security": {
@@ -3038,18 +3129,25 @@
     "rank": 16,
     "stars_period": 113,
     "stars_total": 13036
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 15,
+    "stars_period": 101,
+    "stars_total": 13160
    }
   ],
   "language": "C++",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 11,
-    "times": 11
+    "last_date": "2026-11-30",
+    "streak": 12,
+    "times": 12
    }
   },
-  "times_on_board": 11,
+  "times_on_board": 12,
   "url": "https://github.com/openvinotoolkit/openvino"
  },
  "pbakaus/impeccable": {
@@ -3475,18 +3573,25 @@
     "rank": 9,
     "stars_period": 498,
     "stars_total": 79899
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 458,
+    "stars_total": 80346
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/toeverything/AFFiNE"
  },
  "tokio-rs/topcoat": {
@@ -3766,18 +3871,25 @@
     "rank": 8,
     "stars_period": 513,
     "stars_total": 18126
+   },
+   {
+    "date": "2026-11-30",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 557,
+    "stars_total": 18630
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-29",
-    "streak": 10,
-    "times": 10
+    "last_date": "2026-11-30",
+    "streak": 11,
+    "times": 11
    }
   },
-  "times_on_board": 10,
+  "times_on_board": 11,
   "url": "https://github.com/zhouxiaoka/autoclip"
  }
 }
