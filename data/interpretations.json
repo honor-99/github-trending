@@ -3056,6 +3056,58 @@
   "language": "TypeScript",
   "url": "https://github.com/n8n-io/n8n"
  },
+ "n8n-io/nod": {
+  "one_liner": "本地运行的私人 AI 代理，替你追发票、备会议、退订阅，动手前先征求同意",
+  "summary": "Nod 是 n8n 团队开源的桌面端个人代理，装在自己机器上，用你自选的模型（ChatGPT Plus/Pro 订阅或自己的 AI key）驱动。它通过 Gmail、Calendar、Slack、Notion 和真实网页操作来干活，例如每天早上读邮件线程、日历和客户新闻，为每场通话写一页简报；按你的报价单起草回复，只有你点头后才发出；按计划盯某个网页，只在有变化时通知你。和多数只做聊天或只做工作流编排的工具不同，它把「读你的上下文」和「在真实网站上执行动作」放在一起，并用审批环节卡住对外发言这一步。产品以桌面安装包形式分发，macOS 14+ 为主，Windows 11 和 Linux x64 目前标注为 preview。",
+  "audience": [
+   "每天被会议和客户邮件淹没、需要会前简报的销售、客户成功和咨询顾问。",
+   "想用 AI 代理但不愿把邮件、日历、Slack 内容交给云端 SaaS 的隐私敏感型工程师或团队。",
+   "已经在用 n8n 做自动化、想进一步尝试「带审批的自主代理」形态的自动化开发者。",
+   "需要处理订阅试用到期、发票催收这类琐碎但必须上真实网站点击的运营或财务人员。",
+   "评估个人代理产品形态、想找一个可本地部署参考实现的产品经理。"
+  ],
+  "use_cases": [
+   "每天早上自动汇总当天的会议，结合邮件线程和客户近期新闻，为每场通话生成一页纸简报。",
+   "根据你维护的报价单起草客户回复邮件，生成草稿后等你确认再发送。",
+   "定时检查某个网页（如价格页、政策页、库存页），只在内容发生变化时提醒你。",
+   "在真实网站上代为取消已到期的试用订阅，操作前先向你确认。",
+   "跨 Gmail、Calendar、Slack、Notion 拉取上下文，回答「这个客户上次说了什么、下一步该做什么」。"
+  ],
+  "adoption_steps": [
+   "从 GitHub Releases 下载对应安装包（macOS 用 nod-arm64.dmg 或 nod-x64.dmg，Windows 用 nod-Setup-x64.exe），或按 nod.n8n.io/docs/get-started/install-desktop 的说明安装，注意 Windows 11 与 Linux x64 目前是 preview。",
+   "首次启动后接入模型：用已有的 ChatGPT Plus/Pro 账号，或填入自己的 AI key，确认代理能正常推理。",
+   "先只授权一个低风险场景试跑，例如连接日历生成每日会议简报，观察输出质量后再逐步接入 Gmail、Slack、Notion 等写权限。",
+   "在开启任何对外发送或网页操作前，先读 nod.n8n.io/docs/trust/approvals 的审批机制说明，确认每一步都需要你点确认。"
+  ],
+  "build_ideas": [
+   "把内部 CRM、工单系统或数据仓库接成它的上下文来源，让会前简报包含自家系统的客户健康度数据。",
+   "把审批请求转发到企业 IM（如 Slack 或飞书），让不在电脑前的成员也能一键批准或驳回代理动作。",
+   "针对垂直场景做预设模板，例如「SaaS 订阅到期清理」「供应商发票催收」「竞品价格页监控」，降低非技术用户的上手成本。",
+   "替换或对比不同模型后端，在同一批任务上跑自建评测，验证 README 中 benchmarks 一节的说法在你自己场景下是否成立。",
+   "把每日简报、变更提醒的输出接到 Notion 或知识库，形成可检索的客户沟通历史。"
+  ],
+  "risks": [
+   "Windows 11 和 Linux x64 明确标注为 preview，macOS 也要求 14+，跨平台生产可用性尚未验证。",
+   "必须自备 ChatGPT Plus/Pro 订阅或 AI key，代理的持续使用成本与模型调用配额由外部服务决定，不在项目控制范围内。",
+   "它需要 Gmail、Calendar、Slack、Notion 的读写权限并在真实网站上执行操作，一旦审批环节被绕过或误判，影响是真实的账号与订阅状态。",
+   "项目处于早期且一周内新增 2065 star，热度增长快但长期维护节奏、版本稳定性未知；README 中「Measured」基准的具体数据在节选中未给出，无法核实。",
+   "材料中只提到存在 LICENSE 文件，未说明具体许可证类型，商用或二次分发前必须自行确认授权条款。"
+  ],
+  "tokens": {
+   "prompt_tokens": 1466,
+   "completion_tokens": 1611
+  },
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "1f46432c65852e7f776529f80e9f8ce8fd6fa78320aef3f9befeb12d72539dfb",
+  "readme_sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+  "desc_hash": "11e86d1f564bfc6ca3f7beddbd4e093eecb0ac3bdb9a68d496d08e4b301b1e5a",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-11-30T08:06:23+08:00",
+  "readme_used": true,
+  "source_description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+  "language": "TypeScript",
+  "url": "https://github.com/n8n-io/nod"
+ },
  "nginx/nginx": {
   "one_liner": "用 C 写的高性能 Web 服务器、反向代理与负载均衡器，替你在入口处接流量。",
   "summary": "NGINX 是 F5 旗下官方维护的开源 Web 服务器，同时承担反向代理、负载均衡、API 网关和内容缓存四类角色，采用简化版 2-clause BSD 类许可证分发。它通过模块化架构和配置文件中的指令体系组织功能，README 把模块、配置、运行时拆开讲解，并给出 SSL/TLS、负载均衡、限流、内容缓存四类入门示例。工程上提供 stable 与 mainline 两条二进制发布线，覆盖 Linux、FreeBSD、Windows，并支持动态模块按需加载。相比同类，它的差异点不在新概念，而在于二十年级别的生产验证、极低的单机资源占用，以及官方直接维护源码仓库这一事实。",
@@ -3260,6 +3312,57 @@
   "url": "https://github.com/obra/superpowers",
   "readme_sha": "c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
   "desc_hash": "934ded3f82006d88fbabfb9f775db79c5aba943a64129f85b5016e633fb71622"
+ },
+ "obsidianmd/obsidian-skills": {
+  "one_liner": "让 AI agent 会用 Obsidian 与 Markdown、Bases、JSON Canvas 等开放格式。",
+  "summary": "这是一套按 Agent Skills 规范编写的技能包，教 AI agent 读写 Obsidian 笔记以及 Markdown、Bases、JSON Canvas 这些开放格式。它本身不是插件或应用，而是可被 Claude Code、ChatGPT、Cursor、GitHub Copilot、Kiro、OpenCode 等多种 agent 加载的技能目录，安装方式以各家插件市场为主，也支持 npx skills 或手工复制 plugins/obsidian/skills/ 到 agent 的技能目录。新意在于把「笔记工具的操作知识」做成跨 agent 可移植的技能，而不是绑定单一助手；同时仓库里带了 scripts/bump.sh 与发布工作流，说明它按版本化插件的方式维护。",
+  "audience": [
+   "Obsidian 重度用户，希望让 Claude Code 或 Cursor 直接读写自己 vault 里的笔记。",
+   "使用多个 AI 客户端的工程师，想用一套技能同时覆盖 Claude、ChatGPT、Copilot 等入口。",
+   "需要维护团队知识库、文档库的研发或技术写作者。",
+   "在评估 Agent Skills 规范落地方式、想参考官方技能包结构的技术选型人员。",
+   "使用 Bases 或 JSON Canvas 做结构化笔记与白板、希望 agent 参与生成的产品经理。"
+  ],
+  "use_cases": [
+   "让 agent 在本地 vault 中批量整理、重命名、补充 Markdown 笔记的元数据与链接。",
+   "让 agent 读取或更新 Bases 表格视图，把结构化记录同步进笔记体系。",
+   "让 agent 生成或修改 JSON Canvas 白板文件，把讨论内容落成节点与连线。",
+   "在 Claude Code 会话里直接让 agent 按 Obsidian 的格式约定写文档，省去手工整理格式。",
+   "把同一套技能装到多个 agent 上，保持不同客户端里笔记操作行为一致。"
+  ],
+  "adoption_steps": [
+   "在 Claude Code 中执行 claude plugin marketplace add obsidianmd/obsidian-skills，再执行 claude plugin install obsidian@obsidian-skills，随后用 claude plugin update obsidian@obsidian-skills 保持更新。",
+   "非 Claude 环境先试 npx skills add https://github.com/obsidianmd/obsidian-skills，由它选择要装入的 agent；或手工把 plugins/obsidian/skills/ 下的目录复制到对应技能目录，例如 GitHub Copilot 的 ~/.copilot/skills/。",
+   "先在一个测试用 vault 上验证 obsidian-cli 相关技能是否可用（Muse 运行在 Meta 云端，该技能在那里不可用），确认本地环境与权限后再对正式 vault 开放。"
+  ],
+  "build_ideas": [
+   "参照 plugins/obsidian/skills/ 的目录结构，编写团队自己的技能包，把内部文档规范与模板固化成技能。",
+   "把 Bases 与 JSON Canvas 技能接入内部数据管道，让 agent 定期把结构化数据写成笔记或白板。",
+   "基于 scripts/bump.sh 和各 manifest 的版本字段，搭建自己的技能版本发布流水线，兼容从最新 GitHub release 安装的客户端。",
+   "为 Logseq 等其他开放格式笔记工具编写同构技能，复用同一套技能分发方式。",
+   "做一个技能兼容性测试矩阵，验证同一技能在不同 agent 上的实际行为差异。"
+  ],
+  "risks": [
+   "README 节选中没有出现许可证信息，采用前必须在仓库中确认 LICENSE，尤其是要二次分发或商用的情况。",
+   "技能的实际效果取决于宿主 agent 对 Agent Skills 规范的实现程度，不同客户端的支持度可能不一致，需要逐个验证。",
+   "obsidian-cli 技能依赖本地 Obsidian 环境，Muse 这类云端运行的 agent 明确不可用，云端场景要另做设计。",
+   "Gemini CLI 从最新 GitHub release 安装，若不按版本号发布 release，该渠道会停留在旧版本。",
+   "手工复制方式安装的技能不会自动跟随上游更新，升级时需要重新同步目录，存在版本漂移成本。"
+  ],
+  "tokens": {
+   "prompt_tokens": 1287,
+   "completion_tokens": 1716
+  },
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "67c9e588a40589f447c372fa578bd239aa2838b05cf36f47054dd28f78e55b51",
+  "readme_sha": "975a73aed2995ceb80d4fa9509a41694124e9792",
+  "desc_hash": "4fc23a26047e1911e32312e39d8bf5b93fa15ed4805a4ca84542472e0227e88e",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-11-30T08:06:22+08:00",
+  "readme_used": true,
+  "source_description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+  "language": "Shell",
+  "url": "https://github.com/obsidianmd/obsidian-skills"
  },
  "openai/codex-security": {
   "one_liner": "给仓库做安全扫描，并验证、生成补丁修复漏洞的 CLI 与 SDK",

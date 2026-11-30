@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-30T08:00:37+08:00",
+ "generated_at": "2026-11-30T08:05:56+08:00",
  "basis": "所有日/周/月快照里出现过的项目去重并集，按累计 star 总量降序（取最近一次上榜时的值）",
  "sort_key": "stars_total",
- "project_count": 84,
- "index_rows": 323,
- "snapshot_count": 22,
+ "project_count": 86,
+ "index_rows": 338,
+ "snapshot_count": 23,
  "first_date": "2026-11-11",
  "latest_date": "2026-11-30",
  "period_counts": {
   "daily": 18,
-  "weekly": 3,
+  "weekly": 4,
   "monthly": 1
  },
  "cross_board_count": 24,
@@ -542,9 +542,9 @@
    "language": "Python",
    "stars_total": 77464,
    "stars_total_date": "2026-11-30",
-   "stars_period_sum": 14428,
-   "appearances": 15,
-   "best_rank": 2,
+   "stars_period_sum": 19326,
+   "appearances": 16,
+   "best_rank": 1,
    "periods": [
     "daily",
     "weekly"
@@ -555,10 +555,10 @@
    ],
    "times_by_period": {
     "daily": 14,
-    "weekly": 1
+    "weekly": 2
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "place": 23
   },
   {
@@ -756,10 +756,10 @@
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "description": "Chrome DevTools for coding agents",
    "language": "TypeScript",
-   "stars_total": 58919,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 3826,
-   "appearances": 3,
+   "stars_total": 59826,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 4887,
+   "appearances": 4,
    "best_rank": 4,
    "periods": [
     "daily",
@@ -771,10 +771,10 @@
    ],
    "times_by_period": {
     "daily": 2,
-    "weekly": 1
+    "weekly": 2
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "place": 32
   },
   {
@@ -824,6 +824,32 @@
    "place": 34
   },
   {
+   "full_name": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "language": "Go",
+   "stars_total": 57235,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 8063,
+   "appearances": 5,
+   "best_rank": 2,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 3,
+    "weekly": 2
+   },
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-30",
+   "place": 35
+  },
+  {
    "full_name": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
    "description": "",
@@ -847,33 +873,30 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 35
+   "place": 36
   },
   {
-   "full_name": "alibaba/open-code-review",
-   "url": "https://github.com/alibaba/open-code-review",
-   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-   "language": "Go",
-   "stars_total": 55523,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 6105,
-   "appearances": 4,
-   "best_rank": 2,
+   "full_name": "obsidianmd/obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+   "language": "Shell",
+   "stars_total": 55030,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 1465,
+   "appearances": 1,
+   "best_rank": 8,
    "periods": [
-    "daily",
     "weekly"
    ],
    "period_labels": [
-    "日榜",
     "周榜"
    ],
    "times_by_period": {
-    "daily": 3,
     "weekly": 1
    },
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "place": 36
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "place": 37
   },
   {
    "full_name": "Nutlope/hallmark",
@@ -896,7 +919,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 37
+   "place": 38
   },
   {
    "full_name": "vercel-labs/agent-browser",
@@ -922,7 +945,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-16",
-   "place": 38
+   "place": 39
   },
   {
    "full_name": "tashfeenahmed/freellmapi",
@@ -945,7 +968,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 39
+   "place": 40
   },
   {
    "full_name": "anthropics/claude-plugins-official",
@@ -968,7 +991,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 40
+   "place": 41
   },
   {
    "full_name": "Donchitos/Claude-Code-Game-Studios",
@@ -991,7 +1014,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 41
+   "place": 42
   },
   {
    "full_name": "solidjs/solid",
@@ -1014,7 +1037,7 @@
    },
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
-   "place": 42
+   "place": 43
   },
   {
    "full_name": "anthropics/knowledge-work-plugins",
@@ -1037,7 +1060,33 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 43
+   "place": 44
+  },
+  {
+   "full_name": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "description": "An open source design system that's fully customizable and agent ready",
+   "language": "TypeScript",
+   "stars_total": 33870,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 26644,
+   "appearances": 6,
+   "best_rank": 1,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 3,
+    "weekly": 3
+   },
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-30",
+   "place": 45
   },
   {
    "full_name": "nginx/nginx",
@@ -1060,16 +1109,16 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
-   "place": 44
+   "place": 46
   },
   {
-   "full_name": "meta/astryx",
-   "url": "https://github.com/meta/astryx",
-   "description": "An open source design system that's fully customizable and agent ready",
+   "full_name": "dream-num/univer",
+   "url": "https://github.com/dream-num/univer",
+   "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
    "language": "TypeScript",
-   "stars_total": 32351,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 24841,
+   "stars_total": 32144,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 12094,
    "appearances": 5,
    "best_rank": 1,
    "periods": [
@@ -1084,35 +1133,9 @@
     "daily": 3,
     "weekly": 2
    },
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-23",
-   "place": 45
-  },
-  {
-   "full_name": "dream-num/univer",
-   "url": "https://github.com/dream-num/univer",
-   "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-   "language": "TypeScript",
-   "stars_total": 31355,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 11026,
-   "appearances": 4,
-   "best_rank": 1,
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "period_labels": [
-    "日榜",
-    "周榜"
-   ],
-   "times_by_period": {
-    "daily": 3,
-    "weekly": 1
-   },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "place": 46
+   "last_seen": "2026-11-30",
+   "place": 47
   },
   {
    "full_name": "QwenLM/qwen-code",
@@ -1135,7 +1158,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
-   "place": 47
+   "place": 48
   },
   {
    "full_name": "elementalsouls/Claude-BugHunter",
@@ -1158,7 +1181,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "place": 48
+   "place": 49
   },
   {
    "full_name": "milind-soni/OpenMausBot",
@@ -1181,7 +1204,33 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-16",
-   "place": 49
+   "place": 50
+  },
+  {
+   "full_name": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "language": "TypeScript",
+   "stars_total": 22164,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 7246,
+   "appearances": 5,
+   "best_rank": 3,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 3,
+    "weekly": 2
+   },
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-30",
+   "place": 51
   },
   {
    "full_name": "vercel-labs/agent-desktop",
@@ -1204,33 +1253,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 50
-  },
-  {
-   "full_name": "ag-ui-protocol/ag-ui",
-   "url": "https://github.com/ag-ui-protocol/ag-ui",
-   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-   "language": "TypeScript",
-   "stars_total": 21271,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 6211,
-   "appearances": 4,
-   "best_rank": 3,
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "period_labels": [
-    "日榜",
-    "周榜"
-   ],
-   "times_by_period": {
-    "daily": 3,
-    "weekly": 1
-   },
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "place": 51
+   "place": 52
   },
   {
    "full_name": "XiaoYouChR/Ghost-Downloader-3",
@@ -1253,7 +1276,7 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
-   "place": 52
+   "place": 53
   },
   {
    "full_name": "anthropics/claude-quickstarts",
@@ -1276,7 +1299,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 53
+   "place": 54
   },
   {
    "full_name": "cursor/plugins",
@@ -1299,7 +1322,7 @@
    },
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-30",
-   "place": 54
+   "place": 55
   },
   {
    "full_name": "google/elephant-goldfish-model",
@@ -1322,7 +1345,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
-   "place": 55
+   "place": 56
   },
   {
    "full_name": "zhouxiaoka/autoclip",
@@ -1345,7 +1368,33 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
-   "place": 56
+   "place": 57
+  },
+  {
+   "full_name": "we-promise/sure",
+   "url": "https://github.com/we-promise/sure",
+   "description": "The personal finance app for everyone (by everyone)",
+   "language": "Ruby",
+   "stars_total": 18449,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 9721,
+   "appearances": 6,
+   "best_rank": 2,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 3,
+    "weekly": 3
+   },
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-30",
+   "place": 58
   },
   {
    "full_name": "google-deepmind/mujoco",
@@ -1371,33 +1420,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-16",
-   "place": 57
-  },
-  {
-   "full_name": "we-promise/sure",
-   "url": "https://github.com/we-promise/sure",
-   "description": "The personal finance app for everyone (by everyone)",
-   "language": "Ruby",
-   "stars_total": 17415,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 8531,
-   "appearances": 5,
-   "best_rank": 2,
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "period_labels": [
-    "日榜",
-    "周榜"
-   ],
-   "times_by_period": {
-    "daily": 3,
-    "weekly": 2
-   },
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-23",
-   "place": 58
+   "place": 59
   },
   {
    "full_name": "Tracer-Cloud/opensre",
@@ -1420,7 +1443,7 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
-   "place": 59
+   "place": 60
   },
   {
    "full_name": "ggml-org/ggml",
@@ -1443,7 +1466,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
-   "place": 60
+   "place": 61
   },
   {
    "full_name": "The-PR-Agent/pr-agent",
@@ -1466,17 +1489,17 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 61
+   "place": 62
   },
   {
    "full_name": "backnotprop/plannotator",
    "url": "https://github.com/backnotprop/plannotator",
    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
    "language": "TypeScript",
-   "stars_total": 14532,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 6787,
-   "appearances": 5,
+   "stars_total": 15695,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 8157,
+   "appearances": 6,
    "best_rank": 3,
    "periods": [
     "daily",
@@ -1488,22 +1511,22 @@
    ],
    "times_by_period": {
     "daily": 3,
-    "weekly": 2
+    "weekly": 3
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "place": 62
+   "last_seen": "2026-11-30",
+   "place": 63
   },
   {
    "full_name": "google-labs-code/stitch-skills",
    "url": "https://github.com/google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
-   "stars_total": 14278,
+   "stars_total": 14279,
    "stars_total_date": "2026-11-30",
-   "stars_period_sum": 8036,
-   "appearances": 16,
-   "best_rank": 8,
+   "stars_period_sum": 10423,
+   "appearances": 17,
+   "best_rank": 3,
    "periods": [
     "daily",
     "weekly"
@@ -1514,11 +1537,11 @@
    ],
    "times_by_period": {
     "daily": 15,
-    "weekly": 1
+    "weekly": 2
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "place": 63
+   "last_seen": "2026-11-30",
+   "place": 64
   },
   {
    "full_name": "openvinotoolkit/openvino",
@@ -1541,7 +1564,33 @@
    },
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-30",
-   "place": 64
+   "place": 65
+  },
+  {
+   "full_name": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "language": "Python",
+   "stars_total": 12645,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 7131,
+   "appearances": 3,
+   "best_rank": 2,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 1,
+    "weekly": 2
+   },
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-11-30",
+   "place": 66
   },
   {
    "full_name": "max-sixty/worktrunk",
@@ -1564,7 +1613,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 65
+   "place": 67
   },
   {
    "full_name": "openai/codex-security",
@@ -1587,7 +1636,33 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-13",
-   "place": 66
+   "place": 68
+  },
+  {
+   "full_name": "GoogleChrome/modern-web-guidance-src",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+   "description": "Keep your coding agent up to date with the latest web best practices",
+   "language": "TypeScript",
+   "stars_total": 11765,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 7354,
+   "appearances": 5,
+   "best_rank": 1,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 3,
+    "weekly": 2
+   },
+   "first_seen": "2026-11-12",
+   "last_seen": "2026-11-30",
+   "place": 69
   },
   {
    "full_name": "CopilotKit/OpenBot",
@@ -1610,7 +1685,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
-   "place": 67
+   "place": 70
   },
   {
    "full_name": "NVIDIA/auto-ontology",
@@ -1633,7 +1708,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 68
+   "place": 71
   },
   {
    "full_name": "shadcn/improve",
@@ -1656,33 +1731,7 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "place": 69
-  },
-  {
-   "full_name": "GoogleChrome/modern-web-guidance-src",
-   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-   "description": "Keep your coding agent up to date with the latest web best practices",
-   "language": "TypeScript",
-   "stars_total": 10320,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 5692,
-   "appearances": 4,
-   "best_rank": 1,
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "period_labels": [
-    "日榜",
-    "周榜"
-   ],
-   "times_by_period": {
-    "daily": 3,
-    "weekly": 1
-   },
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-23",
-   "place": 70
+   "place": 72
   },
   {
    "full_name": "getarcaneapp/arcane",
@@ -1705,33 +1754,7 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19",
-   "place": 71
-  },
-  {
-   "full_name": "kajisho5/ffmpeg-skill",
-   "url": "https://github.com/kajisho5/ffmpeg-skill",
-   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-   "language": "Python",
-   "stars_total": 9927,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 4115,
-   "appearances": 2,
-   "best_rank": 3,
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "period_labels": [
-    "日榜",
-    "周榜"
-   ],
-   "times_by_period": {
-    "daily": 1,
-    "weekly": 1
-   },
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-11-23",
-   "place": 72
+   "place": 73
   },
   {
    "full_name": "mjmirza/app-store-compliance",
@@ -1754,7 +1777,33 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
-   "place": 73
+   "place": 74
+  },
+  {
+   "full_name": "tradermonty/claude-trading-skills",
+   "url": "https://github.com/tradermonty/claude-trading-skills",
+   "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+   "language": "Python",
+   "stars_total": 9047,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 5379,
+   "appearances": 4,
+   "best_rank": 5,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 2,
+    "weekly": 2
+   },
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-30",
+   "place": 75
   },
   {
    "full_name": "DeanChensj/jiangshan-map",
@@ -1777,33 +1826,7 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19",
-   "place": 74
-  },
-  {
-   "full_name": "tradermonty/claude-trading-skills",
-   "url": "https://github.com/tradermonty/claude-trading-skills",
-   "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-   "language": "Python",
-   "stars_total": 7851,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 4159,
-   "appearances": 3,
-   "best_rank": 5,
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "period_labels": [
-    "日榜",
-    "周榜"
-   ],
-   "times_by_period": {
-    "daily": 2,
-    "weekly": 1
-   },
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "place": 75
+   "place": 76
   },
   {
    "full_name": "homeassistant-ai/ha-mcp",
@@ -1826,7 +1849,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-12",
-   "place": 76
+   "place": 77
   },
   {
    "full_name": "tokio-rs/topcoat",
@@ -1849,7 +1872,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 77
+   "place": 78
   },
   {
    "full_name": "ranxianglei/billion-context",
@@ -1875,7 +1898,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 78
+   "place": 79
   },
   {
    "full_name": "anomalyco/hex",
@@ -1898,7 +1921,30 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 79
+   "place": 80
+  },
+  {
+   "full_name": "n8n-io/nod",
+   "url": "https://github.com/n8n-io/nod",
+   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+   "language": "TypeScript",
+   "stars_total": 5240,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 2065,
+   "appearances": 1,
+   "best_rank": 4,
+   "periods": [
+    "weekly"
+   ],
+   "period_labels": [
+    "周榜"
+   ],
+   "times_by_period": {
+    "weekly": 1
+   },
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "place": 81
   },
   {
    "full_name": "google-research/paper-orchestra",
@@ -1921,7 +1967,7 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19",
-   "place": 80
+   "place": 82
   },
   {
    "full_name": "NVIDIA/SkillEvaluator",
@@ -1944,7 +1990,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-19",
-   "place": 81
+   "place": 83
   },
   {
    "full_name": "Tencent/LoopForge",
@@ -1967,17 +2013,17 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-18",
-   "place": 82
+   "place": 84
   },
   {
    "full_name": "pookjw/HermesEnabler",
    "url": "https://github.com/pookjw/HermesEnabler",
    "description": "Enable Hermès Watch Faces on any Apple Watch devices",
    "language": "Objective-C",
-   "stars_total": 2416,
-   "stars_total_date": "2026-11-23",
-   "stars_period_sum": 679,
-   "appearances": 2,
+   "stars_total": 2638,
+   "stars_total_date": "2026-11-30",
+   "stars_period_sum": 930,
+   "appearances": 3,
    "best_rank": 8,
    "periods": [
     "daily",
@@ -1989,11 +2035,11 @@
    ],
    "times_by_period": {
     "daily": 1,
-    "weekly": 1
+    "weekly": 2
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-23",
-   "place": 83
+   "last_seen": "2026-11-30",
+   "place": 85
   },
   {
    "full_name": "ashhart/TensorFold",
@@ -2016,7 +2062,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
-   "place": 84
+   "place": 86
   }
  ]
 }

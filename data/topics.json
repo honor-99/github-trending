@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T08:01:26+08:00",
+ "generated_at": "2026-11-30T08:06:29+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 41,
+ "project_count": 43,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 28,
-   "share": 0.683,
-   "stars_period_total": 584086,
-   "avg_stars_period": 20860,
+   "repo_count": 30,
+   "share": 0.698,
+   "stars_period_total": 569276,
+   "avg_stars_period": 18976,
    "languages": [
     "CSS",
     "Go",
@@ -99,19 +99,9 @@
      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork"
     },
     {
-     "full_name": "dream-num/univer",
-     "stars_period": 6436,
-     "stars_total": 31355,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Buil"
-    },
-    {
      "full_name": "mvanhorn/last30days-skill",
-     "stars_period": 4731,
-     "stars_total": 73010,
+     "stars_period": 4898,
+     "stars_total": 77464,
      "language": "Python",
      "periods": [
       "daily",
@@ -121,8 +111,8 @@
     },
     {
      "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 3748,
-     "stars_total": 9927,
+     "stars_period": 3016,
+     "stars_total": 12645,
      "language": "Python",
      "periods": [
       "weekly"
@@ -130,59 +120,9 @@
      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
     },
     {
-     "full_name": "alibaba/open-code-review",
-     "stars_period": 3700,
-     "stars_total": 55523,
-     "language": "Go",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
-    },
-    {
-     "full_name": "meta/astryx",
-     "stars_period": 3626,
-     "stars_total": 32351,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "An open source design system that's fully customizable and agent ready"
-    },
-    {
-     "full_name": "ag-ui-protocol/ag-ui",
-     "stars_period": 3620,
-     "stars_total": 21271,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
-    },
-    {
-     "full_name": "GoogleChrome/modern-web-guidance-src",
-     "stars_period": 3575,
-     "stars_total": 10320,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Keep your coding agent up to date with the latest web best practices"
-    },
-    {
-     "full_name": "backnotprop/plannotator",
-     "stars_period": 2815,
-     "stars_total": 14532,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
-    },
-    {
      "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 2683,
-     "stars_total": 12059,
+     "stars_period": 2387,
+     "stars_total": 14279,
      "language": "TypeScript",
      "periods": [
       "daily",
@@ -191,24 +131,64 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
-     "full_name": "tradermonty/claude-trading-skills",
-     "stars_period": 2616,
-     "stars_total": 7851,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
-    },
-    {
-     "full_name": "ChromeDevTools/chrome-devtools-mcp",
-     "stars_period": 2268,
-     "stars_total": 58919,
+     "full_name": "n8n-io/nod",
+     "stars_period": 2065,
+     "stars_total": 5240,
      "language": "TypeScript",
      "periods": [
       "weekly"
      ],
-     "description": "Chrome DevTools for coding agents"
+     "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on you"
+    },
+    {
+     "full_name": "alibaba/open-code-review",
+     "stars_period": 1958,
+     "stars_total": 57235,
+     "language": "Go",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
+    },
+    {
+     "full_name": "meta/astryx",
+     "stars_period": 1803,
+     "stars_total": 33870,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "An open source design system that's fully customizable and agent ready"
+    },
+    {
+     "full_name": "GoogleChrome/modern-web-guidance-src",
+     "stars_period": 1662,
+     "stars_total": 11765,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Keep your coding agent up to date with the latest web best practices"
+    },
+    {
+     "full_name": "obsidianmd/obsidian-skills",
+     "stars_period": 1465,
+     "stars_total": 55030,
+     "language": "Shell",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+    },
+    {
+     "full_name": "backnotprop/plannotator",
+     "stars_period": 1370,
+     "stars_total": 15695,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
     },
     {
      "full_name": "elementalsouls/Claude-BugHunter",
@@ -219,6 +199,46 @@
       "daily"
      ],
      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+    },
+    {
+     "full_name": "tradermonty/claude-trading-skills",
+     "stars_period": 1220,
+     "stars_total": 9047,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+    },
+    {
+     "full_name": "dream-num/univer",
+     "stars_period": 1068,
+     "stars_total": 32144,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Buil"
+    },
+    {
+     "full_name": "ChromeDevTools/chrome-devtools-mcp",
+     "stars_period": 1061,
+     "stars_total": 59826,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Chrome DevTools for coding agents"
+    },
+    {
+     "full_name": "ag-ui-protocol/ag-ui",
+     "stars_period": 1035,
+     "stars_total": 22164,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
     },
     {
      "full_name": "obra/superpowers",
@@ -305,7 +325,7 @@
   {
    "name": "安全 / 逆向",
    "repo_count": 8,
-   "share": 0.195,
+   "share": 0.186,
    "stars_period_total": 497332,
    "avg_stars_period": 62166,
    "languages": [
@@ -402,9 +422,9 @@
   {
    "name": "CLI / 开发者工具",
    "repo_count": 7,
-   "share": 0.171,
-   "stars_period_total": 13223,
-   "avg_stars_period": 1889,
+   "share": 0.163,
+   "stars_period_total": 9543,
+   "avg_stars_period": 1363,
    "languages": [
     "HTML",
     "Python",
@@ -413,8 +433,8 @@
    "repos": [
     {
      "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 3748,
-     "stars_total": 9927,
+     "stars_period": 3016,
+     "stars_total": 12645,
      "language": "Python",
      "periods": [
       "weekly"
@@ -422,19 +442,9 @@
      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
     },
     {
-     "full_name": "backnotprop/plannotator",
-     "stars_period": 2815,
-     "stars_total": 14532,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
-    },
-    {
      "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 2683,
-     "stars_total": 12059,
+     "stars_period": 2387,
+     "stars_total": 14279,
      "language": "TypeScript",
      "periods": [
       "daily",
@@ -443,9 +453,19 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
+     "full_name": "backnotprop/plannotator",
+     "stars_period": 1370,
+     "stars_total": 15695,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
+    },
+    {
      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-     "stars_period": 2268,
-     "stars_total": 58919,
+     "stars_period": 1061,
+     "stars_total": 59826,
      "language": "TypeScript",
      "periods": [
       "weekly"
@@ -487,9 +507,9 @@
   {
    "name": "其他 / 未归类",
    "repo_count": 5,
-   "share": 0.122,
-   "stars_period_total": 31549,
-   "avg_stars_period": 6310,
+   "share": 0.116,
+   "stars_period_total": 30758,
+   "avg_stars_period": 6152,
    "languages": [
     "C",
     "Objective-C",
@@ -510,8 +530,8 @@
     },
     {
      "full_name": "we-promise/sure",
-     "stars_period": 1771,
-     "stars_total": 17415,
+     "stars_period": 1190,
+     "stars_total": 18449,
      "language": "Ruby",
      "periods": [
       "weekly"
@@ -530,8 +550,8 @@
     },
     {
      "full_name": "pookjw/HermesEnabler",
-     "stars_period": 461,
-     "stars_total": 2416,
+     "stars_period": 251,
+     "stars_total": 2638,
      "language": "Objective-C",
      "periods": [
       "weekly"
@@ -553,9 +573,9 @@
   {
    "name": "学习 / 知识管理",
    "repo_count": 5,
-   "share": 0.122,
-   "stars_period_total": 29795,
-   "avg_stars_period": 5959,
+   "share": 0.116,
+   "stars_period_total": 29962,
+   "avg_stars_period": 5992,
    "languages": [
     "Python",
     "TypeScript"
@@ -583,8 +603,8 @@
     },
     {
      "full_name": "mvanhorn/last30days-skill",
-     "stars_period": 4731,
-     "stars_total": 73010,
+     "stars_period": 4898,
+     "stars_total": 77464,
      "language": "Python",
      "periods": [
       "daily",
@@ -617,9 +637,9 @@
   {
    "name": "LLM / 模型与推理",
    "repo_count": 5,
-   "share": 0.122,
-   "stars_period_total": 27045,
-   "avg_stars_period": 5409,
+   "share": 0.116,
+   "stars_period_total": 25303,
+   "avg_stars_period": 5061,
    "languages": [
     "C++",
     "Go",
@@ -649,8 +669,8 @@
     },
     {
      "full_name": "alibaba/open-code-review",
-     "stars_period": 3700,
-     "stars_total": 55523,
+     "stars_period": 1958,
+     "stars_total": 57235,
      "language": "Go",
      "periods": [
       "weekly"
@@ -682,9 +702,9 @@
   {
    "name": "后端 / 基础设施",
    "repo_count": 3,
-   "share": 0.073,
-   "stars_period_total": 6988,
-   "avg_stars_period": 2329,
+   "share": 0.07,
+   "stars_period_total": 5960,
+   "avg_stars_period": 1987,
    "languages": [
     "Python",
     "TypeScript"
@@ -692,8 +712,8 @@
    "repos": [
     {
      "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 3748,
-     "stars_total": 9927,
+     "stars_period": 3016,
+     "stars_total": 12645,
      "language": "Python",
      "periods": [
       "weekly"
@@ -702,8 +722,8 @@
     },
     {
      "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 2683,
-     "stars_total": 12059,
+     "stars_period": 2387,
+     "stars_total": 14279,
      "language": "TypeScript",
      "periods": [
       "daily",
@@ -726,7 +746,7 @@
   {
    "name": "音视频 / 多模态",
    "repo_count": 2,
-   "share": 0.049,
+   "share": 0.047,
    "stars_period_total": 73133,
    "avg_stars_period": 36566,
    "languages": [
@@ -759,9 +779,9 @@
   {
    "name": "自动化 / 效率",
    "repo_count": 2,
-   "share": 0.049,
-   "stars_period_total": 20207,
-   "avg_stars_period": 10104,
+   "share": 0.047,
+   "stars_period_total": 18811,
+   "avg_stars_period": 9406,
    "languages": [
     "Python",
     "TypeScript"
@@ -779,8 +799,8 @@
     },
     {
      "full_name": "tradermonty/claude-trading-skills",
-     "stars_period": 2616,
-     "stars_total": 7851,
+     "stars_period": 1220,
+     "stars_total": 9047,
      "language": "Python",
      "periods": [
       "weekly"
@@ -792,17 +812,17 @@
   {
    "name": "前端 / 设计系统",
    "repo_count": 2,
-   "share": 0.049,
-   "stars_period_total": 7246,
-   "avg_stars_period": 3623,
+   "share": 0.047,
+   "stars_period_total": 2838,
+   "avg_stars_period": 1419,
    "languages": [
     "TypeScript"
    ],
    "repos": [
     {
      "full_name": "meta/astryx",
-     "stars_period": 3626,
-     "stars_total": 32351,
+     "stars_period": 1803,
+     "stars_total": 33870,
      "language": "TypeScript",
      "periods": [
       "weekly"
@@ -811,8 +831,8 @@
     },
     {
      "full_name": "ag-ui-protocol/ag-ui",
-     "stars_period": 3620,
-     "stars_total": 21271,
+     "stars_period": 1035,
+     "stars_total": 22164,
      "language": "TypeScript",
      "periods": [
       "weekly"
@@ -824,9 +844,9 @@
   {
    "name": "数据 / 爬虫",
    "repo_count": 2,
-   "share": 0.049,
-   "stars_period_total": 4355,
-   "avg_stars_period": 2178,
+   "share": 0.047,
+   "stars_period_total": 2613,
+   "avg_stars_period": 1306,
    "languages": [
     "Go",
     "TypeScript"
@@ -834,8 +854,8 @@
    "repos": [
     {
      "full_name": "alibaba/open-code-review",
-     "stars_period": 3700,
-     "stars_total": 55523,
+     "stars_period": 1958,
+     "stars_total": 57235,
      "language": "Go",
      "periods": [
       "weekly"

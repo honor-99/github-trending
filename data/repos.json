@@ -49,10 +49,17 @@
     "rank": 11,
     "stars_period": 2268,
     "stars_total": 58919
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 13,
+    "stars_period": 1061,
+    "stars_total": 59826
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-17",
@@ -60,12 +67,12 @@
     "times": 2
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
  },
  "CopilotKit/OpenBot": {
@@ -207,10 +214,17 @@
     "rank": 7,
     "stars_period": 3575,
     "stars_total": 10320
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 7,
+    "stars_period": 1662,
+    "stars_total": 11765
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-16",
@@ -218,12 +232,12 @@
     "times": 3
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
  },
  "HKUDS/CLI-Anything": {
@@ -916,10 +930,17 @@
     "rank": 6,
     "stars_period": 3620,
     "stars_total": 21271
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 14,
+    "stars_period": 1035,
+    "stars_total": 22164
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-18",
@@ -927,12 +948,12 @@
     "times": 3
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/ag-ui-protocol/ag-ui"
  },
  "alibaba/open-code-review": {
@@ -967,10 +988,17 @@
     "rank": 4,
     "stars_period": 3700,
     "stars_total": 55523
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 5,
+    "stars_period": 1958,
+    "stars_total": 57235
    }
   ],
   "language": "Go",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-18",
@@ -978,12 +1006,12 @@
     "times": 3
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/alibaba/open-code-review"
  },
  "anomalyco/hex": {
@@ -1244,10 +1272,17 @@
     "rank": 8,
     "stars_period": 2815,
     "stars_total": 14532
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 9,
+    "stars_period": 1370,
+    "stars_total": 15695
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-18",
@@ -1255,12 +1290,12 @@
     "times": 3
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-11-30",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/backnotprop/plannotator"
  },
  "cathrynlavery/diagram-design": {
@@ -1561,10 +1596,17 @@
     "rank": 1,
     "stars_period": 6436,
     "stars_total": 31355
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 12,
+    "stars_period": 1068,
+    "stars_total": 32144
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-18",
@@ -1572,12 +1614,12 @@
     "times": 3
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/dream-num/univer"
  },
  "elementalsouls/Claude-BugHunter": {
@@ -2026,10 +2068,17 @@
     "rank": 9,
     "stars_period": 2683,
     "stars_total": 12059
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 3,
+    "stars_period": 2387,
+    "stars_total": 14279
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-30",
@@ -2037,12 +2086,12 @@
     "times": 15
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 16,
+  "times_on_board": 17,
   "url": "https://github.com/google-labs-code/stitch-skills"
  },
  "google-research/paper-orchestra": {
@@ -2311,10 +2360,17 @@
     "rank": 3,
     "stars_period": 3748,
     "stars_total": 9927
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 2,
+    "stars_period": 3016,
+    "stars_total": 12645
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-17",
@@ -2322,12 +2378,12 @@
     "times": 1
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/kajisho5/ffmpeg-skill"
  },
  "mattpocock/skills": {
@@ -2431,10 +2487,17 @@
     "rank": 5,
     "stars_period": 3626,
     "stars_total": 32351
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 6,
+    "stars_period": 1803,
+    "stars_total": 33870
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-13",
@@ -2442,12 +2505,12 @@
     "times": 3
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-11-30",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/meta/astryx"
  },
  "milind-soni/OpenMausBot": {
@@ -2711,10 +2774,17 @@
     "rank": 2,
     "stars_period": 4731,
     "stars_total": 73010
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 1,
+    "stars_period": 4898,
+    "stars_total": 77464
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-30",
@@ -2722,12 +2792,12 @@
     "times": 14
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 15,
+  "times_on_board": 16,
   "url": "https://github.com/mvanhorn/last30days-skill"
  },
  "n8n-io/n8n": {
@@ -2754,6 +2824,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/n8n-io/n8n"
+ },
+ "n8n-io/nod": {
+  "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+  "first_seen": "2026-11-30",
+  "full_name": "n8n-io/nod",
+  "history": [
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 4,
+    "stars_period": 2065,
+    "stars_total": 5240
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-11-30",
+  "periods": {
+   "weekly": {
+    "last_date": "2026-11-30",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/n8n-io/nod"
  },
  "nginx/nginx": {
   "description": "The official NGINX Open Source repository.",
@@ -3016,6 +3111,31 @@
   "times_on_board": 13,
   "url": "https://github.com/obra/superpowers"
  },
+ "obsidianmd/obsidian-skills": {
+  "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+  "first_seen": "2026-11-30",
+  "full_name": "obsidianmd/obsidian-skills",
+  "history": [
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 8,
+    "stars_period": 1465,
+    "stars_total": 55030
+   }
+  ],
+  "language": "Shell",
+  "last_seen": "2026-11-30",
+  "periods": {
+   "weekly": {
+    "last_date": "2026-11-30",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/obsidianmd/obsidian-skills"
+ },
  "openai/codex-security": {
   "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "first_seen": "2026-11-12",
@@ -3230,10 +3350,17 @@
     "rank": 13,
     "stars_period": 461,
     "stars_total": 2416
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 15,
+    "stars_period": 251,
+    "stars_total": 2638
    }
   ],
   "language": "Objective-C",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-13",
@@ -3241,12 +3368,12 @@
     "times": 1
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/pookjw/HermesEnabler"
  },
  "punkpeye/awesome-mcp-servers": {
@@ -3644,10 +3771,17 @@
     "rank": 10,
     "stars_period": 2616,
     "stars_total": 7851
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 10,
+    "stars_period": 1220,
+    "stars_total": 9047
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-17",
@@ -3655,12 +3789,12 @@
     "times": 2
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-11-30",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/tradermonty/claude-trading-skills"
  },
  "vercel-labs/agent-browser": {
@@ -3778,10 +3912,17 @@
     "rank": 12,
     "stars_period": 1771,
     "stars_total": 17415
+   },
+   {
+    "date": "2026-11-30",
+    "period": "weekly",
+    "rank": 11,
+    "stars_period": 1190,
+    "stars_total": 18449
    }
   ],
   "language": "Ruby",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-30",
   "periods": {
    "daily": {
     "last_date": "2026-11-13",
@@ -3789,12 +3930,12 @@
     "times": 3
    },
    "weekly": {
-    "last_date": "2026-11-23",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-11-30",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/we-promise/sure"
  },
  "zhouxiaoka/autoclip": {
