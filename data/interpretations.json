@@ -148,7 +148,7 @@
   "source_description": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
   "language": "TypeScript",
   "url": "https://github.com/CopilotKit/OpenBot",
-  "readme_sha": "683102f17b57604573f9a9a70884fc86373c1004",
+  "readme_sha": "3afc96bf1370e021ab4d58a1e983001466c0adeb",
   "desc_hash": "04f74bb3242c6dc60cdf10f2974f246afbd4a57027defb9838b674389da8cb37"
  },
  "D4Vinci/Scrapling": {
@@ -198,7 +198,7 @@
   "source_description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
   "language": "Python",
   "url": "https://github.com/D4Vinci/Scrapling",
-  "readme_sha": "5f93dd37d37a73e35ceffa77d66befad2fa078d0",
+  "readme_sha": "09726b4af393af9d0e7c5e01ac3fe805ba72cafb",
   "desc_hash": "b79b4fa3f79f1ea9c006705596604601bb29cd8c7f287950cc4bb817677341f6"
  },
  "DeanChensj/jiangshan-map": {
@@ -345,7 +345,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "94c00b330ac7bc2d56a535e38cc385a0b979ad4db76886feec9d3283a1e2dead",
-  "readme_sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+  "readme_sha": "fac15b2eac82db81b0d29c374e8040ea9eafea40",
   "desc_hash": "8a58a37afb2959cf68de5d1a26c80d54174e2c75efb2e2b73a92d801a7c199af",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-24T09:29:58+08:00",
@@ -497,7 +497,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "6122ef67d0b9dfdcebd8b2818fc716f8ddf19b9e39e7016921867bf22fcc0f4e",
-  "readme_sha": "d8bb188c8997cd7f1c23c645d86b9263bfcf581d",
+  "readme_sha": "341337a5d62aad755c8a95c1026f888f47e50823",
   "desc_hash": "21dcc3b3bcc84335308bdd70bdfb7e79ffc71c3e053ddabbfe1889a6bbbcd88d",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-24T09:30:46+08:00",
@@ -507,51 +507,52 @@
   "url": "https://github.com/NVIDIA/SkillEvaluator"
  },
  "NVIDIA/auto-ontology": {
-  "one_liner": "从企业元数据自动生成本体，让 Agent 查数时用对业务口径",
-  "summary": "Auto Ontology 是 NVIDIA 开源的 Python 框架，目标是在企业数据之上自动构建一层语义本体：把「人问的业务概念」映射到「背后的表和计算方式」，并把这些定义以图的形式治理起来。它从现有元数据生成本体、跨系统对账冲突定义，再通过 MCP、CLI 和 API 暴露给任意 Agent 框架，让 text-to-SQL 的查询生成更确定、上下文检索更准、答案能带上 SQL 和推理步骤。README 声称在 BIRD-Interact 和 BEAVER 两个交互式、脏库场景的 text-to-SQL 基准上领先。新意在于把「本体」当成 Agent 的可治理上下文层来做工程化，而不是让模型硬啃文档，同时强调与客户已有语义模型互补、靠 Apache Ossie 保持可移植。README 也明确划了边界：只有一个建模良好的数据源、问题集固定时，直接写 SQL 可能就够了。",
+  "one_liner": "把库表元数据自动草拟成业务本体，让 agent 写 SQL 更准、更可解释。",
+  "summary": "Auto Ontology 是 NVIDIA 开源的 Python 库，目标是在数据之上搭一层语义化的图结构推理层，把「业务概念是什么意思、存在哪、怎么算、能不能信」这类上下文固化下来。它的做法是从已有的 schema、元数据和查询历史里自动草拟出一份本体，再跨系统对齐冲突的定义，最后通过 MCP、CLI 和 API 把这份上下文提供给任意 agent harness。第一个落地场景是结构化数据的 text-to-SQL，README 明确说后续会扩展到非结构化数据。和常见做法相比，它的新意在于把「本体」当成可评测、可迭代的产物：用真实问题先验证草稿再交专家认证，每次回答都带 SQL 和推理步骤，并把认证后的修正回流进本体。README 自称在 BIRD-Interact 和 BEAVER 两个交互式 text-to-SQL 基准上领先，但这是项目自述，材料里没有给出具体分数。",
   "audience": [
-   "正在做 text-to-SQL 或数据分析 Agent、被「数字算错」卡住的算法与后端工程师。",
-   "数据平台或指标中台团队，需要处理同一指标在多个系统里定义冲突的人。",
-   "要给 LLM/Agent 提供受治理上下文、又不想把全部文档塞进 prompt 的 AI 平台架构师。",
-   "负责评估 Agent 分析准确率、需要可解释答案与 SQL 溯源的产品经理。",
-   "已有语义层（如 dbt metrics、LookML 类资产）并想复用到 Agent 场景的数据工程团队。"
+   "正在做 text-to-SQL 或 NL2SQL 的 AI 工程师，苦于模型不理解业务口径、生成的 SQL 经常算错指标。",
+   "数据平台/数仓工程师，手里有一堆 schema 和查询历史，想把它们变成 agent 可用的上下文。",
+   "指标治理或数据治理负责人，需要对齐多个系统里互相冲突的指标定义。",
+   "要把分析型 agent 交付给业务方、必须能解释「这个数字怎么来的」的团队。",
+   "评估 agentic analytics 方案是否值得投入的产品经理和技术选型者。"
   ],
   "use_cases": [
-   "从数仓元数据自动生成本体，再通过 MCP 把指标、实体和关系暴露给现有 Agent 作为查询工具。",
-   "对同一业务指标在不同系统中的定义做对账，输出一份可评审的口径差异清单。",
-   "在专家认证本体之前，用一批真实业务问题跑草稿版本，并校验生成的 SQL 是否命中正确的表和口径。",
-   "把专家对错误答案的修正回写进本体，让后续团队和 Agent 复用同一份已认证上下文。",
-   "在 BIRD-Interact、BEAVER 这类交互式、脏库基准上做横向评测，判断本体层相对直接 SQL 的收益。"
+   "把现有数仓的 schema、表注释和查询历史喂进去，自动生成第一版本体草稿，省掉手工梳理概念地图的时间。",
+   "对同一指标在不同系统里的定义做对齐，找出并合并冲突口径，例如「活跃客户」到底怎么算。",
+   "在专家认证之前，用用户真实问过的问题对草稿本体做回归测试，看准确率、工具调用次数和 token 消耗有没有下降。",
+   "通过 MCP 或 API 把本体接进已有的 agent harness，让 agent 在生成 SQL 前先检索业务含义和计算方式。",
+   "要求每次回答都返回 SQL 和执行步骤，用于审计和向业务方解释数字来源。"
   ],
   "adoption_steps": [
-   "先按 README 的 Quickstart 跑通样例：准备 Docker Compose v2、uv 和 build.nvidia.com 申请的 nvapi- 密钥，执行 git clone https://github.com/NVIDIA/auto-ontology.git 后 cp .env.example .env 并填好变量，用 Wide World Importers 样例库验证整条链路能起来。",
-   "用自家一小块元数据替换样例，挑 3-5 个核心指标和对应表，通过 CLI 或 API 生成本体，人工检查生成的指标定义、实体关系和 join 路径是否符合预期。",
-   "准备 20-50 个真实业务问题做回归，对比「直接 SQL」与「走本体」的答案准确率和可解释性，再决定是否把 MCP 接口接进现有 Agent 或 BI 助手。"
+   "先到 GitHub 仓库 NVIDIA/auto-ontology 读 README 和示例，确认当前版本的安装方式与依赖；材料里没有给出具体包名和安装命令，不要凭猜测执行 pip install。",
+   "挑一个边界清晰、表数量可控的业务域（比如单一收入指标相关的几张表），用它的 schema 和查询历史跑一次本体草拟，观察生成结果的质量。",
+   "准备 20 到 50 条业务方真实问过、且答案已被专家确认的问题，做一次带本体和不带本体的对比评测，用准确率、工具调用次数和 token 三个指标判断是否值得继续投入。"
   ],
   "build_ideas": [
-   "基于它的 MCP/API 接口写适配层，把本体接进自研 Agent 框架或内部 BI 助手，做成统一的「业务口径查询工具」。",
-   "在本体之上做一个指标口径冲突检测与审批工作流，把跨系统定义差异变成可指派、可签核的工单。",
-   "围绕 Learn 环节做人工审核队列和本体版本管理，让每次修正都可追溯、可回滚、可对比。",
-   "利用 Apache Ossie 的可移植性做本体导出/迁移工具，在自建平台与第三方语义层之间同步定义。",
-   "把 Validate 能力封装成 CI 里的 text-to-SQL 回归测试套件，本体或数据模型变更时自动跑一批基准问题。"
+   "基于它的 MCP 接口封装一个内部指标问答服务，把公司自己的本体挂上去，前端只暴露自然语言提问和带 SQL 的答案。",
+   "做一个反馈闭环工具，把专家在评审中改过的定义和修正过的 SQL 自动回流进本体，形成版本化 diff 和认证记录。",
+   "针对垂直行业预置本体模板，例如财务收入确认、客户活跃度判定这类 schema 和元数据表达不出来的业务逻辑。",
+   "围绕「本体带来的提升」做一套评测框架，把 BIRD-Interact、BEAVER 之外的私有问题集纳入，持续监控本体迭代的效果。",
+   "把本体接到已有的 BI 工具或数据目录上，让报表字段和本体概念双向映射，减少口径解释的沟通成本。"
   ],
   "risks": [
-   "Quickstart 依赖 NVIDIA API key（nvapi-）和云端模型，材料里没有说明离线或完全私有化部署的路径，对数据不能出内网的团队是硬约束。",
-   "README 节选被截断，.env 需要设置的具体变量没有给全，首次跑通可能得翻仓库其他文档或示例，实际试用成本高于文档呈现的观感。",
-   "BIRD-Interact 与 BEAVER 的领先是项目方自述，链接指向的是自家 leaderboard 页面，材料中没有第三方复现或独立评测数据。",
-   "本期新增 9621 star、累计 11491，一周内近乎从零起量，材料未体现版本发布节奏、issue 响应和长期维护承诺，生产采用前需自行核实仓库活跃度与 release 情况。",
-   "真正的落地成本在元数据质量和口径治理，而不在代码：需要打通企业元数据源并与既有语义模型对齐，这部分工作量材料未给出评估。"
+   "材料里没有给出安装命令、包名、版本号和发布节奏，能否顺利跑通第一个示例需要自己去仓库确认。",
+   "README 声称在 BIRD-Interact 和 BEAVER 上领先，但材料未提供具体分数和复现方式，选型前应自行复现或查看榜单原始数据。",
+   "当前明确落地的只有结构化数据 text-to-SQL，非结构化数据支持只是路线图上的计划，不要按已具备的能力做规划。",
+   "自动草拟只是第一版，业务逻辑（如收入确认规则、活跃客户定义）仍必须由专家编辑和认证，这部分人力成本不会因为用了工具而消失。",
+   "项目依赖 Apache Ossie 做本体可移植、依赖 MCP 做对外暴露，这两个外部组件的成熟度和长期维护状态在材料中没有说明。",
+   "累计 star 11491、本期新增 9621，说明热度集中在最近一周，社区规模和维护者响应速度尚未经过时间验证，建议查看 release 记录和 issue 处理情况。"
   ],
   "tokens": {
-   "prompt_tokens": 1162,
-   "completion_tokens": 2294
+   "prompt_tokens": 1125,
+   "completion_tokens": 1781
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "4f2f8e8394cddaac5e62261aa6b282eca1112456fa5cdf59b264e8038a01ac66",
-  "readme_sha": "3991560bf96c32b8bcf3e74fe035d6f3bb84af71",
+  "hash": "8a8618b8d2f54ea55ab3ed6c64233f5ab0ec699e6f2cda1e36678c05bb145c64",
+  "readme_sha": "a60450008f4521ea09325d145104021557facfbc",
   "desc_hash": "6bcf7ff63e68b99ac3215148bdc93e6a6a78978f719e90162176b38828c1eadf",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-24T09:29:18+08:00",
+  "generated_at": "2026-12-01T08:01:13+08:00",
   "readme_used": true,
   "source_description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
   "language": "Python",
@@ -754,7 +755,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "d344a05d7e1b7dac6079f2332504874795f8899fca0572de2474249a71ecae64",
-  "readme_sha": "c684de46cd7fb3a3391a4bc8b751e118b17148d1",
+  "readme_sha": "37a2b123500f6d91174e1cf3f18fa564aeb85c9d",
   "desc_hash": "9d93e108a4393f2ba77830789baf8e62ee6a354f7517bc3ae3ec33699ffced3d",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:00:54+08:00",
@@ -954,7 +955,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "79083c41366da5fa36e7741b3aa9f1ce1d3fa82babaff81cbe5659bf2db69227",
-  "readme_sha": "4011df7b08c6c57a9b7ac8838f93536acccb8984",
+  "readme_sha": "436c735283ff0aded4c058efdcf0c4c5cc92b795",
   "desc_hash": "c960462012b3098983fd00967a2dd63aae1d3c7d63e79aa97909b4419f09436c",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:01:04+08:00",
@@ -1222,52 +1223,51 @@
   "url": "https://github.com/alibaba/open-code-review"
  },
  "anomalyco/hex": {
-  "one_liner": "按住快捷键说话，本地转写后直接粘贴到当前光标处",
-  "summary": "Hex 是一个用 Rust 写的跨平台本地语音听写工具，按住快捷键说话、松开后文字直接落在你正在用的任何应用的光标位置。它首次运行下载一个语音模型，之后转写全部在本机完成，音频不出机器。除了基础听写，它还提供可搜索的历史记录、按应用或网站配置的 Output 后处理流水线（词替换、内置清理、自定义脚本、可选 OpenCode 改写）、统一的 Vocabulary 词表，以及一个带鉴权的本地 API 和 TypeScript SDK 供自己的工具复用同一模型。相比多数把音频传到云端的听写方案，它的差异点在于端上推理加可插拔模型（Parakeet、Whisper、Qwen3-ASR、SenseVoice、Cohere Transcribe，甚至可加载自己的 GGUF），并且把「听写」扩展成了可编程的文本入口。",
+  "one_liner": "按住快捷键说话，本机转写后直接粘贴到当前光标处。",
+  "summary": "Hex 是一个用 Rust 写的跨平台本地语音听写工具，按住快捷键说话、松手后文字就落在你当前所在应用的输入框里。转写全部在本机完成，首次运行下载一个语音模型，之后音频不出机器。它内置多种可选模型（Parakeet、Whisper large-v3-turbo、Qwen3-ASR、SenseVoice 等），支持自定义词表、按应用或网站配置的输出处理步骤，并提供带鉴权的本地 API 与 TypeScript SDK 供二次开发。相比多数把音频传到云端的听写服务，它的差异点在于端侧推理、可换模型和可编程的本地接口。",
   "audience": [
-   "每天要写大量文字、又不想把语音发到云端的开发者与写作者",
-   "需要在 IDE、终端、Slack 等多个应用间频繁切换输入的人",
-   "对数据出境敏感、所在团队禁止使用云端转写服务的工程师",
-   "想把语音转写能力接进自己内部工具的平台或效率工具开发者",
-   "使用中英混说或多语种会议、需要挑选合适 ASR 模型的重度用户"
+   "每天要写大量文字、希望用口述代替键盘的开发者与写作者。",
+   "医疗、法律、金融等不能把语音上传到第三方云端的从业者。",
+   "需要在中文、英文及欧洲多语言之间切换听写的跨国团队成员。",
+   "同时使用 macOS、Windows、Linux，想要一套统一听写方案的工程师。",
+   "想把语音转写能力嵌进自己工具链、需要本地 API 的开发者。"
   ],
   "use_cases": [
-   "在任意编辑器或聊天窗口里按住快捷键口述一段话，松开即完成输入，不用切换窗口。",
-   "用 Option-Shift-V（Windows/Linux 为 Ctrl-Alt-V）把上一条听写内容重复粘贴到另一个应用。",
-   "在 Output 里为不同应用配置不同的后处理步骤，例如在邮件客户端自动做词替换和清理，在代码编辑器里只做最小改动。",
-   "把常用人名、术语、产品名维护进 Vocabulary，让 Whisper、Qwen3-ASR 等模型在转写时正确识别。",
-   "在 macOS/Linux/Windows 上用 Annotate 一边在屏幕上画一边讲解，同时录屏和录音并留下记录。",
-   "通过本地 API 或 TypeScript SDK 调用同一个模型，为自己的脚本或内部工具加上转写能力。"
+   "在 IDE 或终端里口述代码注释、commit message 和文档草稿，说完即插入光标处。",
+   "在邮件、IM、文档工具里口述长段落，用 Option-Shift-V（Windows/Linux 为 Ctrl-Alt-V）重复粘贴上一次听写结果。",
+   "在 macOS 上用 Meetings 实验功能录制线上会议并生成转写文本。",
+   "边在屏幕上画边讲解，用 Annotate 录制带语音的屏幕标注视频。",
+   "通过本地 API 或 TypeScript SDK 调用同一模型，为自己的工具做批量音频转写。"
   ],
   "adoption_steps": [
-   "先从 README 的 Downloads 一节下载 Stable 版本安装，首次启动让它下载默认语音模型，然后按住快捷键在记事本里试一句话确认能正常粘贴。",
-   "在设置里按你的语言和硬件挑选模型：英文系统默认 Parakeet Unified English，中文或多语种可试 Qwen3-ASR 0.6B 或 SenseVoice Small，注意 Cohere Transcribe 属于大体积下载。",
-   "把常用术语录入 Vocabulary，并针对你最常用的两三个应用在 Output 里配置后处理步骤，跑一周后再决定是否开启 Labs 里的实验功能（如 Annotate、Meetings）。"
+   "从 README 的 Downloads 一节下载对应平台的 Stable 版本安装，首次启动时等待它下载默认语音模型（英文系统为 Parakeet Unified English）。",
+   "在设置里确认快捷键与 Shortcut 模式（按住说话或点按开始/停止），然后打开任意应用实测一次粘贴是否落在光标处。",
+   "按需在设置中切换模型、维护 Vocabulary 词表，并在 Output 里为不同应用配置替换词或自定义脚本，验证效果后再推广给团队。"
   ],
   "build_ideas": [
-   "用仓库里的 TypeScript SDK 把 Hex 的本地转写接进自己的笔记或工单系统，做成「说完即建单」的内部工具。",
-   "基于带鉴权的本地 API 写一个命令行或编辑器插件，把听写结果按项目自动归档到不同目录。",
-   "在 Output 的自定义脚本环节接入自己的格式化或脱敏逻辑，例如口述后自动转成结构化字段或去掉敏感信息。",
-   "按 docs/features/own-models.md 的说明打包自己的 GGUF 模型，针对垂直领域（如医疗、法律术语）做专用听写配置。",
-   "把 Annotate 的录屏加语音产物接到自己的演示或培训素材流水线里，做自动切片与转写归档。"
+   "用带鉴权的本地 API 和 TypeScript SDK 把 Hex 的转写能力接进自己的编辑器插件或内部工具。",
+   "在 Output 里编写自定义脚本，把听写文本自动套用团队术语替换、格式化或提交到工单系统。",
+   "通过「Add model file…」接入自备 GGUF 模型，针对垂直领域（如特定口音或专业术语）做定制识别。",
+   "按应用或网站配置不同的 Output 步骤，做出「在聊天窗口口语化、在文档里正式化」的分场景听写流水线。",
+   "基于 Annotate 的屏幕录制加语音能力，扩展出带转写的产品演示或教学素材生产流程。"
   ],
   "risks": [
-   "材料中没有出现许可证信息，商用或二次分发前必须先去仓库确认 LICENSE，否则存在合规不确定性。",
-   "Meetings 明确标注为 macOS 的 Labs 功能，Annotate 在 GNOME Wayland 上需要额外开启 Labs 选项，跨平台能力并不完全对等。",
-   "首次运行及切换模型需要下载模型文件，Cohere Transcribe 被描述为「大体积下载」，磁盘占用和弱网环境下的首次体验需要提前评估。",
-   "History 默认只保留 7 天，依赖历史记录做回溯的流程需要先确认保留策略是否可调。",
-   "Labs 中的功能被标注为实验性，接口和行为可能变动；同时 README 被截断，构建方式、贡献流程和发布节奏等信息不足，长期维护状态无法从现有材料判断。"
+   "材料中未给出开源许可证信息，商用或二次分发前必须先在仓库确认许可条款。",
+   "首次运行必须联网下载模型，部分模型（如 Cohere Transcribe）体积很大，离线或受限网络环境需提前准备。",
+   "跨平台功能不对等：Meetings 目前是 macOS 实验功能，GNOME Wayland 上的 Annotate 需要手动开启 Labs 开关。",
+   "Labs 中的实验特性（词汇辅助、Annotate、Meetings）可能随版本变动或移除，不宜作为稳定生产依赖。",
+   "History 默认只保留 7 天听写记录，若要把历史当资料库使用需自行导出或调整设置。"
   ],
   "tokens": {
-   "prompt_tokens": 1264,
-   "completion_tokens": 1432
+   "prompt_tokens": 1262,
+   "completion_tokens": 1347
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "171dff2fd1fd9587fa9c795149c63d76ec6dc9886abb5cf6e4fe6b1fcc90b99b",
-  "readme_sha": "f19b01c304281d6db5557ee86978b4768ae47b6e",
+  "hash": "79b8321657e9b6288764ca974f8f43245da9b882a28ae8bb5c0beb74c0b33aec",
+  "readme_sha": "9d0514c491516e29660246643ea83731831fcf58",
   "desc_hash": "6e0c61432ef25e0c09636e1ff72b829eb127066504f78943ddee2813c551f4de",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-27T08:00:54+08:00",
+  "generated_at": "2026-12-01T08:01:11+08:00",
   "readme_used": true,
   "source_description": "Local voice dictation for mac, windows and linux",
   "language": "Rust",
@@ -1679,7 +1679,7 @@
   "source_description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
   "language": "TypeScript",
   "url": "https://github.com/backnotprop/plannotator",
-  "readme_sha": "37dd08f8338aaae04820f0becda7736884600413",
+  "readme_sha": "05e2dc5607f7d6e3926c1f3807f928535eac3234",
   "desc_hash": "ac88268daeaec406d97bbf1dd7fc89f93688416455399e9ccca740eae222d54f"
  },
  "cathrynlavery/diagram-design": {
@@ -1724,7 +1724,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "46e89b2bfe4d054ca984aaef327c0be59cae79f0841438a90b2ef68aac8f8817",
-  "readme_sha": "887ac6e6fa0c7874b203a917d012f9a4df867331",
+  "readme_sha": "d5c68f758862cbf8cd398ab3127d8677f3d0a142",
   "desc_hash": "9321fd7a383713293fbbcfd1022e8fa9e56f6309fe6c95829d8c1bd382daae30",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-26T08:01:13+08:00",
@@ -1833,7 +1833,7 @@
   "source_description": "Cursor plugin specification and official plugins",
   "language": "TypeScript",
   "url": "https://github.com/cursor/plugins",
-  "readme_sha": "8447d807c64f80e90c39a68dbb12e0489dc43b86",
+  "readme_sha": "8a43206eee5285fd798a3011cd767e9c18a36c2a",
   "desc_hash": "e007f4991129a7573749c888398022349d6902b3fab61208eca5f4ba3817f421"
  },
  "debpalash/VoiceStudio": {
@@ -1990,52 +1990,51 @@
   "url": "https://github.com/elementalsouls/Claude-BugHunter"
  },
  "firecrawl/firecrawl": {
-  "one_liner": "把网站抓成干净 markdown 并接进 AI agent，省掉自己写爬虫和解析。",
-  "summary": "Firecrawl 是给 AI agent 用的「知识基础设施」：把网页、PDF、Office 文档抓下来转成干净的 markdown，再通过 API 或 MCP 交给模型使用。它提供三种用法——Firecrawl Local（cargo 安装的单个 Rust 二进制，无需数据库、队列和容器，在本机完成 scrape/crawl/map）、Firecrawl Cloud（托管服务，额外提供 search 和 Alexandria 里 550+ 数据源）、以及从 apps/api 自托管的完整服务端（自带队列、worker 和数据库）。Local 复用本机已有的 Chrome/Chromium 渲染 JS 页面，没有浏览器时静态页仍可用，动态页会返回警告。相比自己拼 Playwright + 解析器 + 清洗脚本，它的新意在于把抓取、渲染、格式归一和 agent 接入（一条 init 命令注册进 Claude Code、Cursor、Windsurf 等）打包成同一套接口，并且 Local 与 Cloud 共用 SDK。",
+  "one_liner": "把网页抓取、搜索和外部数据源统一成一个 API，喂给 AI Agent。",
+  "summary": "Firecrawl 是给 AI Agent 用的「知识接入层」：它把任意网页抓成干净的 Markdown 或结构化数据，并额外通过 Alexandria 调用公司公告、法院记录、论文等 550+ 数据提供方，对外只暴露一套 API 和一把 key。它提供三种用法：本机单二进制的 Firecrawl Local（自带 MCP server 和 localhost API）、免运维的 Firecrawl Cloud（额外提供 search、Alexandria、Interact 和 Agent），以及从 apps/api 自行部署的完整自托管方案。相比只做单页抓取的工具，它的新意在于把「搜索 + 抓取 + 权威数据源查询」合并成 Agent 可直接调用的统一入口，并原生适配 MCP 等 Agent 工具链。仓库主语言是 TypeScript，同时提供 Python 等 SDK，README 给出的零门槛试用方式是 npx 直接跑 CLI，无需注册。",
   "audience": [
-   "正在搭 RAG 或 agent 知识管线的后端工程师，需要稳定的网页转 markdown 环节。",
-   "日常用 Claude Code、Cursor、Windsurf 等工具的开发者，想让 agent 直接读网页和文档。",
-   "有数据合规或内网要求、不能把抓取内容发到第三方云服务的团队。",
-   "做内容迁移、站点盘点或竞品监控、需要批量 crawl 和 map 的数据工程师。",
-   "评估抓取类 API 成本与自建成本的产品经理或技术负责人。"
+   "正在搭建 RAG 或 Agent 的 AI 应用工程师，需要稳定的网页正文与结构化数据输入。",
+   "做垂直领域问答（法律、金融、科研）的团队，需要接入公司公告、法院记录、论文等权威数据源。",
+   "有数据合规或私有化要求、不能把抓取流量交给第三方云服务的企业架构师。",
+   "使用 Claude、Cursor 等支持 MCP 的工具、想让 Agent 直接读网页的个人开发者。",
+   "评估 Agent 数据层选型的产品经理，需要判断自建抓取管道与采购 API 的成本差异。"
   ],
   "use_cases": [
-   "把某个文档站整站抓成每页一个 markdown 文件，直接灌进向量库做检索。",
-   "用 firecrawl-local map 列出一个站点的全部 URL，做内容盘点或迁移前的清单核对。",
-   "通过 init 把 Firecrawl Local 注册成 MCP server，让 Claude Code 或 Cursor 在写代码时能读在线文档。",
-   "本地解析 PDF 和 Office 文档，把合同、白皮书一类非网页资料转成可检索文本。",
-   "定时 crawl 竞品官网或价格页，把结果 diff 后做变更告警。"
+   "把目标网页批量抓成 Markdown 并切块写入向量库，作为 RAG 的知识底座。",
+   "在 Agent 工作流中调用 search 接口先检索再抓全文，让模型基于实时网页内容回答。",
+   "通过 Alexandria 按主题查询公司公告、法院记录或论文，直接拿到来自原始数据源的答案。",
+   "把 Firecrawl 的 MCP server 挂到本地 Agent 客户端，让模型自主决定何时抓取哪个页面。",
+   "在自有服务器上部署 apps/api，为内部系统提供不外发的网页解析与结构化抽取服务。"
   ],
   "adoption_steps": [
-   "先不装 Rust，直接跑 npx -y firecrawl-cli@latest scrape https://firecrawl.dev，用自己真实的几个目标页面验证 markdown 质量和 JS 渲染效果。",
-   "确认可用后再本地化：macOS 先 xcode-select --install、Debian/Ubuntu 装 build-essential，然后 cargo install firecrawl-local，依次试 scrape --markdown、crawl --limit 50 --out ./pages 和 map 三个子命令。",
-   "运行 firecrawl-local init 把 MCP server 写进 Claude Code、Cursor 等工具的配置，注意它会备份原有配置文件，装完检查备份与新增条目；若需要 search 或 Alexandria 数据源，再申请 Firecrawl Cloud 的 key 并确认 Local 回连云端的调用方式。",
-   "有自托管需求时，从仓库 apps/api 部署完整服务端，提前规划队列、worker 和数据库的运维资源。"
+   "先零成本验证效果：执行 npx -y firecrawl-cli@latest scrape https://firecrawl.dev，确认输出 Markdown 的质量是否满足你的解析需求。",
+   "注册 firecrawl.dev 获取 API key（或先用每月 1000 额度的 Keyless 模式），用 Python SDK 跑通 app.search 与抓取调用，评估延迟和额度消耗。",
+   "若必须私有化，则拉取仓库、从 apps/api 部署自托管服务，并先确认自托管版本是否包含 search 与 Alexandria 等 Cloud 独有能力。"
   ],
   "build_ideas": [
-   "在 Firecrawl Local 的 MCP server 之上包一层内部知识库检索，让 agent 先查内网文档再决定是否抓外网。",
-   "基于 crawl 的 markdown 输出做增量更新管道：按 URL 哈希去重，只对变更页面重新入库。",
-   "把 map 的 URL 列表接到站点健康检查，做死链、重定向和 sitemap 一致性校验。",
-   "用 apps/api 自托管一套多租户抓取服务，给公司内不同团队分配配额和抓取白名单。",
-   "结合 Alexandria 的 550+ 数据源，做垂直领域 agent 的数据接入层，把结构化数据源和网页抓取统一成一种调用方式。"
+   "基于其 MCP server 封装一个公司内部 Agent 插件，把抓取能力开放给所有支持 MCP 的客户端。",
+   "在自托管版本之上做一层行业数据管道，把抓取结果按固定 schema 结构化后写入自有数仓。",
+   "把 Alexandria 的数据源查询与网页抓取组合成「先查权威源、再补网页上下文」的复合检索服务。",
+   "用 CLI 封装成 CI 任务，定时抓取竞品官网或文档站并生成变更 diff 报告。",
+   "为特定垂直场景（如投研、合规审查）做一层提示词与结果校验中间件，降低模型误读抓取内容的风险。"
   ],
   "risks": [
-   "材料只显示仓库根目录存在 LICENSE 文件，未给出具体协议类型，商用或对外提供 SaaS 前必须打开 LICENSE 确认义务范围。",
-   "Firecrawl Local 需要 Rust 工具链和 C 编译器，且 JS 渲染依赖本机已安装的 Chrome/Chromium，缺失时动态页面只返回警告而非报错，容易在批量任务里静默丢内容。",
-   "Local 的 search 和 Alexandria 550+ 数据源必须回连 Firecrawl Cloud，纯离线或内网隔离场景下这部分能力不可用。",
-   "自托管路径需要自行运维队列、worker 和数据库，README 未给出部署规模与资源要求，运维成本需自行评估。",
-   "仓库主语言标为 TypeScript，但 Local 是 Rust 二进制、SDK 又是另一套，二次开发前要分清改动落在 apps/local、apps/api 还是 SDK，且项目迭代快、CLI 参数与 MCP 集成方式可能变动。"
+   "README 只给出 LICENSE 链接而未写明具体许可证类型，商用或二次分发前必须打开 LICENSE 文件确认条款。",
+   "search、Alexandria、Interact、Agent 被明确标注为 Cloud 能力，自托管版本能否获得同等功能需先验证，否则存在被厂商功能分层锁定的风险。",
+   "README 强调 Cloud 无需自备浏览器或机器，反向说明 Local 与自托管需要自行维护浏览器与抓取运行环境，运维成本要提前估算。",
+   "免费额度（Keyless 每月 1000 credits）与定价策略属于商业条款，可能随时调整，不能写进长期架构假设。",
+   "抓取目标站点的 robots 协议、版权与数据使用合规需由采用方自行评估，工具本身不承担这部分责任。"
   ],
   "tokens": {
-   "prompt_tokens": 1306,
-   "completion_tokens": 2130
+   "prompt_tokens": 1323,
+   "completion_tokens": 1722
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "60d0f308fb26ecc1ffe373c2e749a848ada3d36c2331112591df9b6d21db6328",
-  "readme_sha": "eaecfed6c8a76b16b4e8bcd5d499a473ece1cb11",
+  "hash": "90083b68f9fd027e2addd9d5e9a0ccabf4207dd97d4a633baee4856fed6b7c0f",
+  "readme_sha": "fbf0dbe521fa0fb14fe36277224f146efd33f5b6",
   "desc_hash": "e0bd688c79383edb2a085d1d53cf168e4ec414a78ca4e08f1564dd99d04405cf",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-24T09:32:36+08:00",
+  "generated_at": "2026-12-01T08:01:13+08:00",
   "readme_used": true,
   "source_description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
   "language": "TypeScript",
@@ -2488,7 +2487,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "b8d9fc3f4e0dde5a63fecb2d1372e3f80396523100ddb336a72b19fb941b7456",
-  "readme_sha": "816ee6e3e0aacec18d105c324046279578b3d2da",
+  "readme_sha": "eac88d0586dd28af3afebbc82d75735b8cb05709",
   "desc_hash": "1a88a0bc7354a5eab87b11456f1cf8c3efa320c7cf00a1c5be0bb1160409c606",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-24T09:25:34+08:00",
@@ -2894,7 +2893,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "49afb42ec628dfb0124ac5265fa3936a6cd14649f960f31914aae2aa7f35672e",
-  "readme_sha": "7f9ae41164c46c68dc8a5a7b3de9c9b1affa6092",
+  "readme_sha": "4881660db9df85063925c258abbe1b5337e58061",
   "desc_hash": "91622e23b7a6bf62b5b5b92c95b99ee04e269b723652ab79be57b5af94bf5ab3",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-29T08:01:16+08:00",
@@ -2904,51 +2903,50 @@
   "url": "https://github.com/mjmirza/app-store-compliance"
  },
  "morluto/rea": {
-  "one_liner": "把逆向工程工具接进 AI Agent，让 Agent 分析二进制、App 与网站并给出证据。",
-  "summary": "REA 是一个以 MCP 形式分发的逆向工程工具集，把原生二进制、JavaScript/Electron 应用、.NET 程序集和网站的分析能力暴露给 AI Agent，也可以直接在终端调用。它的使用方式是让 Agent 在拿不到源码的情况下检查目标程序，解释某个功能是怎么实现的，并附上可核查的证据，最终帮你在自己的项目里复刻一版。安装入口是 npx rea-agents setup，npm 包名为 rea-agents，分析在本地执行。相比传统逆向工具需要人手动操作 Ghidra、IDA 或浏览器 DevTools，它的新意在于把「取证—解释—复刻」这条链路交给 Agent 编排，并强调结论要带证据。README 还提到可以用它构建 RL 环境，但材料被截断，具体形态无法确认。",
+  "one_liner": "把 App 或二进制交给 AI Agent 做逆向分析",
+  "summary": "REA 是一个以 MCP 服务形式提供的逆向工程工具，官方描述是「用 Agent 逆向任何东西，从应用行为一直到原生二进制」。它通过 npm 包 rea-agents 分发，用 npx rea-agents setup 安装，装好后由支持 MCP 的 Agent 客户端调用，让 Agent 去观察应用行为、分析二进制与运行时表现。相比 IDA、Ghidra 这类需要人手动操作的桌面工具，它的新意在于把逆向能力做成 Agent 可调用的工具接口，把「看懂某个功能怎么实现」变成一句自然语言指令。README 还单列了「Build RL environments」一节，说明它也被定位成生成强化学习训练环境的工具。",
   "audience": [
-   "想在自家产品里复刻竞品某个功能、又拿不到对方源码的客户端工程师。",
-   "需要快速判断一个 Electron 或 .NET 应用内部结构的安全研究员与渗透测试人员。",
-   "正在给编码 Agent 搭建工具链、希望补上「读二进制/读别人家 App」能力的 AI 工程师。",
-   "做技术尽调或专利/合规比对，需要留下可核查证据链的产品经理与技术顾问。",
-   "研究 Agent 在真实逆向任务上表现、需要构造 RL 环境的研究者。"
+   "想弄清竞品某个功能到底怎么实现的产品经理与一线研发。",
+   "做恶意样本分析、协议分析、客户端安全评估的安全工程师。",
+   "在搭建 Agent 工具链、需要给 Agent 补上二进制与运行时分析能力的 AI 工程师。",
+   "需要构造逆向类任务环境或训练数据的强化学习研究者。"
   ],
   "use_cases": [
-   "让 Agent 拆开一个 Electron 应用，定位实现某个交互的渲染进程代码并说明调用链。",
-   "对一个原生二进制做静态检查，找出某个功能对应的函数与关键字符串，并输出证据。",
-   "分析一个 .NET 程序集，还原某个业务逻辑分支的判断条件。",
-   "抓取并比对目标网站的前端实现，弄清某个动效或数据加载策略是怎么做的。",
-   "把分析结论整理成带证据的说明文档，作为在自己项目里重写该功能的输入。"
+   "让 Agent 拆解某个 App 里一个具体功能，从界面行为一路追到二进制层的实现方式。",
+   "把可疑二进制交给 Agent 做结构与行为分析，产出可读的分析结论而不是原始反汇编。",
+   "在运行时观察目标程序的行为，定位某个功能对应的调用与数据流。",
+   "基于它批量生成逆向类 RL 训练环境，用于训练或评测 Agent。",
+   "在自研产品立项前做功能可行性调研，用 Agent 输出实现路径参考。"
   ],
   "adoption_steps": [
-   "先在隔离的测试机或容器里执行 npx rea-agents setup 完成安装，确认它拉取了哪些依赖、是否需要额外的二进制分析工具链。",
-   "在支持 MCP 的客户端（如 Claude Desktop、Cursor 等）中按官方文档注册 REA 的 MCP 服务，然后用一个你有合法权限的 Electron 应用做最小验证，看它能否返回带证据的分析结果。",
-   "验证通过后，把「分析目标—产出证据—复刻实现」固化成团队内部的提示词模板与合规检查清单，再推广到实际项目。"
+   "先只从官方渠道核对来源（github.com/morluto/rea、rea.tools、npm 上的 rea-agents），然后在本地执行 npx rea-agents setup 完成安装。",
+   "在一个支持 MCP 的 Agent 客户端里接入该服务，挑官网 Showcases 里的一个案例原样跑通，确认工具调用链和输出形态符合预期。",
+   "在隔离的沙箱或虚拟机里，用自己有合法授权的样本做一轮小范围试用，同时读完 LICENSE 与文档中的使用限制，再决定是否接入团队流程。"
   ],
   "build_ideas": [
-   "在 REA 之上封装一层内部合规网关，对每次分析的目标做授权校验并留存审计日志。",
-   "把 REA 的分析输出接进代码生成流水线，自动产出「参考实现 + 差异说明」的 PR 草稿。",
-   "针对某一垂直领域（如移动端 SDK、游戏外挂检测）预置分析剧本，做成领域专用的 Agent 技能包。",
-   "结合 REA 的本地分析能力搭建自动化回归环境，持续监测自家 App 是否被第三方逆向或篡改。",
-   "把分析结果结构化入库，做成可检索的「功能实现知识库」，供团队后续复用。"
+   "把 REA 的 MCP 工具接进 CI 或分析流水线，对每次发版的二进制做自动差异分析并生成变更报告。",
+   "在 REA 之上封装一层内部「竞品功能拆解」知识库，让 Agent 的分析结果自动沉淀成结构化文档。",
+   "围绕 README 提到的 RL 环境构建能力，做一套任务生成与评测框架，批量产出逆向训练样本。",
+   "在 Agent 调用 REA 的前后加一层合规策略网关，记录分析对象来源并拦截未授权目标。",
+   "利用其已有的二十多种语言 README，做面向团队内部的本地化上手教程与案例库。"
   ],
   "risks": [
-   "材料中未说明 LICENSE 的具体类型，商用前必须到仓库确认许可条款是否允许闭源分发与二次开发。",
-   "榜单给出的累计 star 与本期新增 star 数量级异常（单月新增近 39 万），采用前应自行核实仓库真实活跃度与社区口碑，不要仅凭 star 判断成熟度。",
-   "逆向他人软件可能违反目标产品的 EULA、DMCA 或当地法律，团队需要先明确授权边界，不能把工具能力等同于合法授权。",
-   "README 只说明分析在本地运行，未交代是否依赖 Ghidra、IDA 等外部工具链及支持的操作系统，落地前需实测环境依赖与资源占用。",
-   "项目通过 npm 包 rea-agents 分发且明确提示存在同名仿冒仓库，必须只从官方 GitHub、rea.tools 或官方 npm 包安装，避免供应链风险。"
+   "README 节选中没有体现具体开源许可证类型，商用或二次分发前必须实际打开 LICENSE 文件确认条款。",
+   "README 顶部自带防伪警告，明确存在同名仓库和复制 README 的仿冒下载，安装源必须逐个核对官方链接。",
+   "榜单给出的累计 45 万 star、单月新增 39 万在量级上异常，热度真实性需要自己核实后再作为选型依据。",
+   "逆向工程在著作权法、软件 EULA 和部分地区的反规避条款下有限制，用于商业产品功能复刻前需要法务确认。",
+   "能力依赖 npm 包 rea-agents 与 MCP 客户端生态，接口或版本变动会直接影响已有集成，需要预留升级成本。"
   ],
   "tokens": {
-   "prompt_tokens": 1431,
-   "completion_tokens": 1603
+   "prompt_tokens": 1475,
+   "completion_tokens": 1891
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "abf213a9493304a2961404a7080bc1eae861ef7e433f004d6a773829281374e1",
-  "readme_sha": "d6f1a30cb05a07fbfd1d923f44f7ca569e000b1b",
+  "hash": "3da411ea66c659da07a55f64a3c19a8c8f1aac80ad84538c3166e8d4f0b0ab4c",
+  "readme_sha": "adec4dcfabcae453ddf2958d55f0b19e2bc841fb",
   "desc_hash": "5ac528c4ea6bf0091094a1d1cad19be40c9a0e45aa719a59788f30ff7181a01a",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-24T09:28:49+08:00",
+  "generated_at": "2026-12-01T08:01:13+08:00",
   "readme_used": true,
   "source_description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
   "language": "TypeScript",
@@ -2996,7 +2994,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "e0eadb6b5198a3deed1c4d0e1b74265b2abfc5f03efb63c41ca664f59d8922a6",
-  "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+  "readme_sha": "b70a362403f9653a8c8d760a54b35b413f5048dd",
   "desc_hash": "83ec92c4a2b4fed86c986bf0af3ebfad2b30491746cc50e1ff348d8c38085f07",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:00:56+08:00",
@@ -3413,7 +3411,7 @@
   "source_description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "language": "TypeScript",
   "url": "https://github.com/openai/codex-security",
-  "readme_sha": "a8a74b97b964dff0057eadad0004140f581eca21",
+  "readme_sha": "ee49ee56fb26362a3972b1f55e03361a5b77880f",
   "desc_hash": "d068a7cc88c245053f95a9ca6a73f7e531bc9541adf535a63f574ec08f0014ed"
  },
  "openvinotoolkit/openvino": {
@@ -3661,7 +3659,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "808d936d18aca5ef69d48a35e5e8cc3fac23ae585d21f7d569db84529262af33",
-  "readme_sha": "3ef9ad33975329e69ced74e8d803127772c424b7",
+  "readme_sha": "2b20691290d7a7a532f090534ff927ea2eed5db8",
   "desc_hash": "4318e635c80d41596d6764aa386e89f29be115a64e317aceab35846dc8458203",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-24T09:31:53+08:00",
@@ -4019,7 +4017,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "c175e6f8831e3893d6483670917e98d5ed48bbb17b36ed4c4e96cbdc3d5e8c37",
-  "readme_sha": "9bbb498a63e4c496839144cfb6d013bae25b3e95",
+  "readme_sha": "c88220dde922cfb8ceaffd083b1982a9fac9ec4e",
   "desc_hash": "8e71d54bc44f2a50fa7a71dbc1d45de687258297c4384b412a3445c2e01aeafa",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-27T08:00:55+08:00",
@@ -4070,7 +4068,7 @@
   },
   "model_resolved": "deepseek-v4.1-flash",
   "hash": "a50976dbf6c9a28111d299846b0cb3cff70d63b397900f366cadec5cf841a4a9",
-  "readme_sha": "0c01921409b8f52cbb52a0d088227e4456553925",
+  "readme_sha": "344eeb3bf37bb7fca42ef1fc6cda1ec993e8aac1",
   "desc_hash": "06dce94c691804b2e13852ade9929a87341b5c7b073a3df1bdf4551fbcc8b811",
   "model": "deepseek-v4.1-flash-high",
   "generated_at": "2026-11-25T08:01:16+08:00",
@@ -4334,51 +4332,51 @@
   "desc_hash": "88d75d8d452c89972936c2e775c7fe2c4837a180ac866e5fbda813aa4f983b22"
  },
  "zhouxiaoka/autoclip": {
-  "one_liner": "把播客、访谈、直播等长视频一键剪成带字幕封面的竖屏短视频。",
-  "summary": "AutoClip 是一款开源的 AI 视频剪辑桌面工具，输入一个视频链接或本地长视频，自动挑出高光片段并重构成适配抖音、小红书、TikTok、Reels、YouTube Shorts 的竖屏短片，同时生成字幕、封面、标题和发布文案。它把自己定位成 OpusClip 的开源替代品，主打 local-first：剪辑与渲染都在本机完成，采用 MIT 许可，不收订阅费。相比纯云端剪辑服务，它额外提供了面向 AI agent 的 MCP 接口，以及 AI Style Cloner 和 36 套模板这类风格化能力，v1.6 还扩展到了游戏直播回放场景。",
+  "one_liner": "把播客、访谈、直播等长视频一键剪成带字幕、封面和文案的竖屏短视频。",
+  "summary": "AutoClip 是一个开源的 AI 视频剪辑桌面工具，定位是 OpusClip 的开源替代品，输入一个视频链接或本地长视频，自动挑出高光片段并重构成适配抖音、小红书、TikTok、Reels、YouTube Shorts 的竖屏短片。它强调 local-first（本地优先）与零订阅、无付费墙，README 声明采用 MIT 许可，并内置面向 AI agent 的 MCP 接口。除切片外还覆盖智能重构图、字幕、封面、标题与发布文案，并提供 36 个模板和 AI Style Cloner 风格克隆功能，v1.6 增加了游戏直播回放场景。与同类商业 SaaS 相比，新意主要在本地运行、开源可改，以及把剪辑能力通过 MCP 暴露给 agent 调用。",
   "audience": [
-   "做播客、访谈、课程内容，需要把长视频拆成短视频分发的个人创作者。",
-   "负责抖音、小红书、TikTok、YouTube Shorts 多平台内容分发的短视频运营。",
-   "想把视频切片能力接进自有 agent 或自动化流水线的开发者。",
-   "有大量直播回放素材、需要批量产出切片的游戏主播或直播运营团队。",
-   "关注开源替代商业 SaaS、需要评估本地化部署可行性的技术选型负责人。"
+   "做播客、访谈类长内容、需要把每期节目切成多条短视频分发的创作者。",
+   "负责抖音、小红书、TikTok、Shorts 多平台矩阵运营、苦于产能不足的短视频运营。",
+   "接剪辑外包单、想用自动化降低切条人力成本的小型工作室或 MCN 剪辑师。",
+   "想把视频剪辑能力接进自有 agent 或自动化流水线的开发者（README 提供 MCP 入口）。",
+   "需要把课程、讲座、会议录像切成可分发片段的教培与企业内容团队。"
   ],
   "use_cases": [
-   "把一期 1 小时的播客访谈丢进去，自动切出若干条竖屏高光片段并配上字幕。",
-   "给切好的片段批量生成封面、标题和发布文案，直接用于小红书或抖音发布。",
-   "用 AI Style Cloner 和模板库把同一批素材套成统一视觉风格，保持账号调性一致。",
-   "把游戏直播回放导入，剪成适合 Reels 或 Shorts 的短片段。",
-   "通过内置 MCP 让 AI agent 调用剪辑能力，把「选题→切片→出文案」串成自动流程。"
+   "把一期 1 小时的播客丢进去，自动切出若干条带字幕的竖屏高光片段用于日更。",
+   "对访谈类素材做说话人重构图，让人物始终居中并配上封面与标题直接发布。",
+   "把游戏直播回放剪成集锦短片（v1.6 的 Live Replays 场景）。",
+   "将课程或讲座长视频按知识点切片，批量生成字幕与发布文案。",
+   "用 Style Cloner 与模板库统一品牌视觉，批量产出风格一致的多平台短片。"
   ],
   "adoption_steps": [
-   "先到 GitHub releases 页面（github.com/zhouxiaoka/autoclip/releases/latest）下载对应系统的安装包，装在本机跑通一次完整流程。",
-   "拿一条自己真实的长视频（播客或访谈）做端到端试用，重点看切片选取质量、字幕准确度和竖屏重构效果是否达到可发布水平。",
-   "确认效果后，再评估 MCP 接口和模板能力，决定是单人使用还是接入团队现有的内容生产流水线。"
+   "先从 GitHub releases/latest 页面下载对应系统的安装包（或按 README 的 Quick Start 从源码安装 Python 依赖），用自己的一条真实长视频跑通「导入—切片—导出」全流程，确认能出片再谈后续。",
+   "对照 docs.autoclip.tv 完成模型与字幕配置，确认语音识别和文案生成是走本地模型还是需要第三方 API key，然后在模板库中固定 1-2 个模板与风格，保证输出一致。",
+   "小批量试跑 5-10 条素材，人工核对切点是否在语义完整处、字幕准确率与封面文案质量，达标后再接入日常发布流程；若要给 agent 调用，按 README 中的 MCP 名 io.github.zhouxiaoka/autoclip-mcp 接入。"
   ],
   "build_ideas": [
-   "基于内置 MCP 接口封装一层服务，把 AutoClip 的切片能力接进自己的内容管理或排期系统。",
-   "在模板库基础上做行业专属模板（如课程、访谈、带货），沉淀成团队内部的风格资产。",
-   "把切片输出对接自有 ASR 或翻译流程，做多语种版本的短视频批量分发。",
-   "为直播场景做自动化守护进程：检测到新回放即触发切片并推送到审核队列。",
-   "结合自有数据做切片质量打分或二次筛选，弥补自动高光选取在垂直领域的偏差。"
+   "基于内置 MCP 搭一条自动化流水线：RSS 或直播结束触发 → 自动切片 → 生成文案 → 推送到各平台草稿箱。",
+   "把默认的语音识别或文案模型替换成自有模型或私有部署服务，做垂直行业（如医疗、法律）的术语优化版本。",
+   "围绕 Style Cloner 和 36 个模板做品牌模板库，为多个客户账号批量产出风格统一的短片。",
+   "在桌面端之外包一层批量任务队列，把长视频库做成本地可检索的切片素材库，供二次剪辑复用。",
+   "面向企业课程或会议录像做内部版本，增加切片检索、权限与归档能力。"
   ],
   "risks": [
-   "README 强调剪辑与渲染都在本机完成，长视频的实际耗时和硬件门槛材料里没有给出，需要自己实测再决定能否批量使用。",
-   "项目本期新增 979 star、热度上升快，但材料未体现 issue 响应速度和版本维护节奏，采用前应查看 releases 与 issue 的实际活跃情况。",
-   "MIT 许可写在 README 中，商用前仍应核对仓库 LICENSE 文件的具体条款与第三方依赖的许可兼容性。",
-   "材料只说明生成字幕、封面和发布文案，未提及自动发布到抖音、小红书等平台的能力，多平台投放环节大概率仍需人工操作。",
-   "MCP 接口、AI Style Cloner、v1.6 直播回放均为较新特性，稳定性和边界场景表现缺少材料佐证，不建议一开始就作为生产链路的关键依赖。"
+   "材料只给了 README 节选和 star 数，没有 release 频率、issue 响应速度、测试覆盖等信息，项目的维护稳定性无法据此判断，采用前需自行查看提交与 issue 历史。",
+   "README 称 local-first，但节选中未说明支持哪些操作系统、最低硬件配置（本地推理对 GPU 与内存的要求），需在下载页与文档中确认自己的机器能否跑动。",
+   "语音识别与文案生成究竟用本地模型还是需要第三方 API key、是否产生调用费用与数据外传，节选未说明，涉及敏感素材时须先查清。",
+   "切片质量与中文字幕准确率没有任何量化指标，必须用自己语种和素材实测，不能按宣传语直接排产。",
+   "README 声明 MIT 许可，但仓库内模型权重、字体、模板素材的授权需单独核对，商用前应逐项确认，避免素材版权问题。"
   ],
   "tokens": {
-   "prompt_tokens": 1615,
-   "completion_tokens": 1402
+   "prompt_tokens": 1623,
+   "completion_tokens": 1821
   },
   "model_resolved": "deepseek-v4.1-flash",
-  "hash": "a251320b0a6167849a8e1ed3bba4e1c0640a9fdf03814414679d58e3b1c197ce",
-  "readme_sha": "07e550401aae5caec99dbab974f29c275bac692c",
+  "hash": "78c6f1daa93ea2c68363f07fb748db0b9a2dae4596207f4083712b9341b57cf6",
+  "readme_sha": "53aaa07712accf8569851c5f8a099afd64d43860",
   "desc_hash": "f6a25daa826f9591bb2a328ca6aa60415f667bb99431e78c8a97a9a988fe7bbf",
   "model": "deepseek-v4.1-flash-high",
-  "generated_at": "2026-11-30T08:01:19+08:00",
+  "generated_at": "2026-12-01T08:01:13+08:00",
   "readme_used": true,
   "source_description": "AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
   "language": "Python",

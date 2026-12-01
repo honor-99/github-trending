@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:48:59+08:00",
+ "generated_at": "2026-12-01T08:01:21+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
  "project_count": 43,
  "topics": [
@@ -7,8 +7,8 @@
    "name": "AI Agent / 编码助手",
    "repo_count": 30,
    "share": 0.698,
-   "stars_period_total": 569276,
-   "avg_stars_period": 18976,
+   "stars_period_total": 570139,
+   "avg_stars_period": 19005,
    "languages": [
     "CSS",
     "Go",
@@ -171,6 +171,16 @@
      "description": "Keep your coding agent up to date with the latest web best practices"
     },
     {
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 1516,
+     "stars_total": 30143,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+    },
+    {
      "full_name": "obsidianmd/obsidian-skills",
      "stars_period": 1465,
      "stars_total": 55030,
@@ -189,16 +199,6 @@
       "weekly"
      ],
      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
-    },
-    {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 1221,
-     "stars_total": 28553,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
     },
     {
      "full_name": "tradermonty/claude-trading-skills",
@@ -242,8 +242,8 @@
     },
     {
      "full_name": "obra/superpowers",
-     "stars_period": 826,
-     "stars_total": 329874,
+     "stars_period": 911,
+     "stars_total": 330779,
      "language": "Shell",
      "periods": [
       "daily"
@@ -251,39 +251,19 @@
      "description": "An agentic skills framework & software development methodology that works."
     },
     {
-     "full_name": "mjmirza/app-store-compliance",
-     "stars_period": 715,
-     "stars_total": 9174,
-     "language": "Shell",
-     "periods": [
-      "daily"
-     ],
-     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and"
-    },
-    {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 655,
-     "stars_total": 212950,
+     "stars_period": 794,
+     "stars_total": 213750,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
-    },
-    {
-     "full_name": "HKUDS/CLI-Anything",
-     "stars_period": 622,
-     "stars_total": 68155,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
     },
     {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 557,
-     "stars_total": 18630,
+     "stars_period": 741,
+     "stars_total": 19413,
      "language": "Python",
      "periods": [
       "daily"
@@ -291,9 +271,19 @@
      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和"
     },
     {
+     "full_name": "HKUDS/CLI-Anything",
+     "stars_period": 723,
+     "stars_total": 68807,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+    },
+    {
      "full_name": "cathrynlavery/diagram-design",
-     "stars_period": 530,
-     "stars_total": 75470,
+     "stars_period": 683,
+     "stars_total": 76195,
      "language": "HTML",
      "periods": [
       "daily"
@@ -301,9 +291,19 @@
      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. "
     },
     {
+     "full_name": "mjmirza/app-store-compliance",
+     "stars_period": 538,
+     "stars_total": 9771,
+     "language": "Shell",
+     "periods": [
+      "daily"
+     ],
+     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and"
+    },
+    {
      "full_name": "Tracer-Cloud/opensre",
-     "stars_period": 309,
-     "stars_total": 16705,
+     "stars_period": 320,
+     "stars_total": 17013,
      "language": "Python",
      "periods": [
       "daily"
@@ -312,8 +312,8 @@
     },
     {
      "full_name": "cursor/plugins",
-     "stars_period": 175,
-     "stars_total": 20378,
+     "stars_period": 247,
+     "stars_total": 20620,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -326,8 +326,8 @@
    "name": "安全 / 逆向",
    "repo_count": 8,
    "share": 0.186,
-   "stars_period_total": 497332,
-   "avg_stars_period": 62166,
+   "stars_period_total": 497527,
+   "avg_stars_period": 62191,
    "languages": [
     "Java",
     "JavaScript",
@@ -389,8 +389,8 @@
     },
     {
      "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 1221,
-     "stars_total": 28553,
+     "stars_period": 1516,
+     "stars_total": 30143,
      "language": "Python",
      "periods": [
       "daily"
@@ -399,8 +399,8 @@
     },
     {
      "full_name": "mjmirza/app-store-compliance",
-     "stars_period": 715,
-     "stars_total": 9174,
+     "stars_period": 538,
+     "stars_total": 9771,
      "language": "Shell",
      "periods": [
       "daily"
@@ -409,8 +409,8 @@
     },
     {
      "full_name": "toeverything/AFFiNE",
-     "stars_period": 458,
-     "stars_total": 80346,
+     "stars_period": 535,
+     "stars_total": 80834,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -423,8 +423,8 @@
    "name": "CLI / 开发者工具",
    "repo_count": 7,
    "share": 0.163,
-   "stars_period_total": 9543,
-   "avg_stars_period": 1363,
+   "stars_period_total": 9981,
+   "avg_stars_period": 1426,
    "languages": [
     "HTML",
     "Python",
@@ -473,19 +473,9 @@
      "description": "Chrome DevTools for coding agents"
     },
     {
-     "full_name": "HKUDS/CLI-Anything",
-     "stars_period": 622,
-     "stars_total": 68155,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
-    },
-    {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 557,
-     "stars_total": 18630,
+     "stars_period": 741,
+     "stars_total": 19413,
      "language": "Python",
      "periods": [
       "daily"
@@ -493,9 +483,19 @@
      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和"
     },
     {
+     "full_name": "HKUDS/CLI-Anything",
+     "stars_period": 723,
+     "stars_total": 68807,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+    },
+    {
      "full_name": "cathrynlavery/diagram-design",
-     "stars_period": 530,
-     "stars_total": 75470,
+     "stars_period": 683,
+     "stars_total": 76195,
      "language": "HTML",
      "periods": [
       "daily"
@@ -508,8 +508,8 @@
    "name": "其他 / 未归类",
    "repo_count": 5,
    "share": 0.116,
-   "stars_period_total": 30758,
-   "avg_stars_period": 6152,
+   "stars_period_total": 31016,
+   "avg_stars_period": 6203,
    "languages": [
     "C",
     "Objective-C",
@@ -540,8 +540,8 @@
     },
     {
      "full_name": "XiaoYouChR/Ghost-Downloader-3",
-     "stars_period": 614,
-     "stars_total": 21098,
+     "stars_period": 823,
+     "stars_total": 21954,
      "language": "Python",
      "periods": [
       "daily"
@@ -560,8 +560,8 @@
     },
     {
      "full_name": "nginx/nginx",
-     "stars_period": 94,
-     "stars_total": 33869,
+     "stars_period": 143,
+     "stars_total": 34013,
      "language": "C",
      "periods": [
       "daily"
@@ -574,8 +574,8 @@
    "name": "学习 / 知识管理",
    "repo_count": 5,
    "share": 0.116,
-   "stars_period_total": 29962,
-   "avg_stars_period": 5992,
+   "stars_period_total": 30178,
+   "avg_stars_period": 6036,
    "languages": [
     "Python",
     "TypeScript"
@@ -614,18 +614,18 @@
     },
     {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 655,
-     "stars_total": 212950,
+     "stars_period": 794,
+     "stars_total": 213750,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
     },
     {
      "full_name": "toeverything/AFFiNE",
-     "stars_period": 458,
-     "stars_total": 80346,
+     "stars_period": 535,
+     "stars_total": 80834,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -638,8 +638,8 @@
    "name": "LLM / 模型与推理",
    "repo_count": 5,
    "share": 0.116,
-   "stars_period_total": 25303,
-   "avg_stars_period": 5061,
+   "stars_period_total": 25673,
+   "avg_stars_period": 5135,
    "languages": [
     "C++",
     "Go",
@@ -679,8 +679,8 @@
     },
     {
      "full_name": "jingyaogong/minimind",
-     "stars_period": 353,
-     "stars_total": 72962,
+     "stars_period": 681,
+     "stars_total": 73665,
      "language": "Python",
      "periods": [
       "daily"
@@ -689,8 +689,8 @@
     },
     {
      "full_name": "openvinotoolkit/openvino",
-     "stars_period": 101,
-     "stars_total": 13160,
+     "stars_period": 143,
+     "stars_total": 13304,
      "language": "C++",
      "periods": [
       "daily"
@@ -703,8 +703,8 @@
    "name": "后端 / 基础设施",
    "repo_count": 3,
    "share": 0.07,
-   "stars_period_total": 5960,
-   "avg_stars_period": 1987,
+   "stars_period_total": 6144,
+   "avg_stars_period": 2048,
    "languages": [
     "Python",
     "TypeScript"
@@ -733,8 +733,8 @@
     },
     {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 557,
-     "stars_total": 18630,
+     "stars_period": 741,
+     "stars_total": 19413,
      "language": "Python",
      "periods": [
       "daily"
@@ -843,13 +843,12 @@
   },
   {
    "name": "数据 / 爬虫",
-   "repo_count": 2,
-   "share": 0.047,
-   "stars_period_total": 2613,
-   "avg_stars_period": 1306,
+   "repo_count": 1,
+   "share": 0.023,
+   "stars_period_total": 1958,
+   "avg_stars_period": 1958,
    "languages": [
-    "Go",
-    "TypeScript"
+    "Go"
    ],
    "repos": [
     {
@@ -861,16 +860,6 @@
       "weekly"
      ],
      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
-    },
-    {
-     "full_name": "firecrawl/firecrawl",
-     "stars_period": 655,
-     "stars_total": 212950,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
     }
    ]
   }

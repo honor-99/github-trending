@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30T08:05:56+08:00",
+ "generated_at": "2026-12-01T08:00:29+08:00",
  "basis": "所有日/周/月快照里出现过的项目去重并集，按累计 star 总量降序（取最近一次上榜时的值）",
  "sort_key": "stars_total",
  "project_count": 86,
- "index_rows": 338,
- "snapshot_count": 23,
+ "index_rows": 354,
+ "snapshot_count": 24,
  "first_date": "2026-11-11",
- "latest_date": "2026-11-30",
+ "latest_date": "2026-12-01",
  "period_counts": {
-  "daily": 18,
+  "daily": 19,
   "weekly": 4,
   "monthly": 1
  },
@@ -42,10 +42,10 @@
    "url": "https://github.com/obra/superpowers",
    "description": "An agentic skills framework & software development methodology that works.",
    "language": "Shell",
-   "stars_total": 329874,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 13495,
-   "appearances": 13,
+   "stars_total": 330779,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 14406,
+   "appearances": 14,
    "best_rank": 1,
    "periods": [
     "daily"
@@ -54,10 +54,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 13
+    "daily": 14
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 2
   },
   {
@@ -112,12 +112,12 @@
   {
    "full_name": "firecrawl/firecrawl",
    "url": "https://github.com/firecrawl/firecrawl",
-   "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
    "language": "TypeScript",
-   "stars_total": 212950,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 10277,
-   "appearances": 11,
+   "stars_total": 213750,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 11071,
+   "appearances": 12,
    "best_rank": 2,
    "periods": [
     "daily"
@@ -126,10 +126,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 11
+    "daily": 12
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 5
   },
   {
@@ -517,10 +517,10 @@
    "url": "https://github.com/toeverything/AFFiNE",
    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
    "language": "TypeScript",
-   "stars_total": 80346,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 5682,
-   "appearances": 11,
+   "stars_total": 80834,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 6217,
+   "appearances": 12,
    "best_rank": 9,
    "periods": [
     "daily"
@@ -529,10 +529,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 11
+    "daily": 12
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 22
   },
   {
@@ -540,10 +540,10 @@
    "url": "https://github.com/mvanhorn/last30days-skill",
    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
    "language": "Python",
-   "stars_total": 77464,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 19326,
-   "appearances": 16,
+   "stars_total": 78210,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 20089,
+   "appearances": 17,
    "best_rank": 1,
    "periods": [
     "daily",
@@ -554,7 +554,7 @@
     "周榜"
    ],
    "times_by_period": {
-    "daily": 14,
+    "daily": 15,
     "weekly": 2
    },
    "first_seen": "2026-11-17",
@@ -566,34 +566,11 @@
    "url": "https://github.com/cathrynlavery/diagram-design",
    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
    "language": "HTML",
-   "stars_total": 75470,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 7276,
-   "appearances": 11,
-   "best_rank": 2,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 11
-   },
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
-   "place": 24
-  },
-  {
-   "full_name": "jingyaogong/minimind",
-   "url": "https://github.com/jingyaogong/minimind",
-   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-   "language": "Python",
-   "stars_total": 72962,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 6729,
+   "stars_total": 76195,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 7959,
    "appearances": 12,
-   "best_rank": 6,
+   "best_rank": 2,
    "periods": [
     "daily"
    ],
@@ -603,8 +580,31 @@
    "times_by_period": {
     "daily": 12
    },
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-01",
+   "place": 24
+  },
+  {
+   "full_name": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "language": "Python",
+   "stars_total": 73665,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 7410,
+   "appearances": 13,
+   "best_rank": 6,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 13
+   },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 25
   },
   {
@@ -687,10 +687,10 @@
    "url": "https://github.com/HKUDS/CLI-Anything",
    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "language": "Python",
-   "stars_total": 68155,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 9093,
-   "appearances": 12,
+   "stars_total": 68807,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 9816,
+   "appearances": 13,
    "best_rank": 3,
    "periods": [
     "daily"
@@ -699,10 +699,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 12
+    "daily": 13
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 29
   },
   {
@@ -1063,6 +1063,29 @@
    "place": 44
   },
   {
+   "full_name": "nginx/nginx",
+   "url": "https://github.com/nginx/nginx",
+   "description": "The official NGINX Open Source repository.",
+   "language": "C",
+   "stars_total": 34013,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 1847,
+   "appearances": 12,
+   "best_rank": 15,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 12
+   },
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-01",
+   "place": 45
+  },
+  {
    "full_name": "meta/astryx",
    "url": "https://github.com/meta/astryx",
    "description": "An open source design system that's fully customizable and agent ready",
@@ -1085,29 +1108,6 @@
     "weekly": 3
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-30",
-   "place": 45
-  },
-  {
-   "full_name": "nginx/nginx",
-   "url": "https://github.com/nginx/nginx",
-   "description": "The official NGINX Open Source repository.",
-   "language": "C",
-   "stars_total": 33869,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 1704,
-   "appearances": 11,
-   "best_rank": 15,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 11
-   },
-   "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
    "place": 46
   },
@@ -1138,6 +1138,29 @@
    "place": 47
   },
   {
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "language": "Python",
+   "stars_total": 30143,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 20409,
+   "appearances": 14,
+   "best_rank": 1,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 14
+   },
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-01",
+   "place": 48
+  },
+  {
    "full_name": "QwenLM/qwen-code",
    "url": "https://github.com/QwenLM/qwen-code",
    "description": "An open-source AI coding agent that lives in your terminal.",
@@ -1158,29 +1181,6 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
-   "place": 48
-  },
-  {
-   "full_name": "elementalsouls/Claude-BugHunter",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-   "language": "Python",
-   "stars_total": 28553,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 18893,
-   "appearances": 13,
-   "best_rank": 1,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 13
-   },
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-30",
    "place": 49
   },
   {
@@ -1233,6 +1233,29 @@
    "place": 51
   },
   {
+   "full_name": "XiaoYouChR/Ghost-Downloader-3",
+   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+   "description": "The only downloader you need. 下载器的集大成者。",
+   "language": "Python",
+   "stars_total": 21954,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 9849,
+   "appearances": 12,
+   "best_rank": 2,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 12
+   },
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-01",
+   "place": 52
+  },
+  {
    "full_name": "vercel-labs/agent-desktop",
    "url": "https://github.com/vercel-labs/agent-desktop",
    "description": "Computer use CLI for AI agents",
@@ -1253,29 +1276,6 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 52
-  },
-  {
-   "full_name": "XiaoYouChR/Ghost-Downloader-3",
-   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-   "description": "The only downloader you need. 下载器的集大成者。",
-   "language": "Python",
-   "stars_total": 21098,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 9026,
-   "appearances": 11,
-   "best_rank": 2,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 11
-   },
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
    "place": 53
   },
   {
@@ -1306,10 +1306,10 @@
    "url": "https://github.com/cursor/plugins",
    "description": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
-   "stars_total": 20378,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 3828,
-   "appearances": 13,
+   "stars_total": 20620,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 4075,
+   "appearances": 14,
    "best_rank": 6,
    "periods": [
     "daily"
@@ -1318,10 +1318,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 13
+    "daily": 14
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 55
   },
   {
@@ -1352,10 +1352,10 @@
    "url": "https://github.com/zhouxiaoka/autoclip",
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "language": "Python",
-   "stars_total": 18630,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 7758,
-   "appearances": 11,
+   "stars_total": 19413,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 8499,
+   "appearances": 12,
    "best_rank": 4,
    "periods": [
     "daily"
@@ -1364,10 +1364,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 11
+    "daily": 12
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 57
   },
   {
@@ -1427,10 +1427,10 @@
    "url": "https://github.com/Tracer-Cloud/opensre",
    "description": "The open-source agent for CI/CD reliability.",
    "language": "Python",
-   "stars_total": 16705,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 3771,
-   "appearances": 11,
+   "stars_total": 17013,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 4091,
+   "appearances": 12,
    "best_rank": 12,
    "periods": [
     "daily"
@@ -1439,10 +1439,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 11
+    "daily": 12
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 60
   },
   {
@@ -1522,10 +1522,10 @@
    "url": "https://github.com/google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
-   "stars_total": 14279,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 10423,
-   "appearances": 17,
+   "stars_total": 14848,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 10994,
+   "appearances": 18,
    "best_rank": 3,
    "periods": [
     "daily",
@@ -1536,7 +1536,7 @@
     "周榜"
    ],
    "times_by_period": {
-    "daily": 15,
+    "daily": 16,
     "weekly": 2
    },
    "first_seen": "2026-11-16",
@@ -1548,10 +1548,10 @@
    "url": "https://github.com/openvinotoolkit/openvino",
    "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
    "language": "C++",
-   "stars_total": 13160,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 1946,
-   "appearances": 12,
+   "stars_total": 13304,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 2089,
+   "appearances": 13,
    "best_rank": 11,
    "periods": [
     "daily"
@@ -1560,10 +1560,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 12
+    "daily": 13
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 65
   },
   {
@@ -1761,10 +1761,10 @@
    "url": "https://github.com/mjmirza/app-store-compliance",
    "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
    "language": "Shell",
-   "stars_total": 9174,
-   "stars_total_date": "2026-11-30",
-   "stars_period_sum": 7849,
-   "appearances": 11,
+   "stars_total": 9771,
+   "stars_total_date": "2026-12-01",
+   "stars_period_sum": 8387,
+   "appearances": 12,
    "best_rank": 2,
    "periods": [
     "daily"
@@ -1773,10 +1773,10 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 11
+    "daily": 12
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "place": 74
   },
   {
