@@ -1,4 +1,29 @@
 {
+ "AgriciDaniel/claude-seo": {
+  "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+  "first_seen": "2026-12-01",
+  "full_name": "AgriciDaniel/claude-seo",
+  "history": [
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 15,
+    "stars_period": 8860,
+    "stars_total": 33610
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/AgriciDaniel/claude-seo"
+ },
  "Alishahryar1/free-claude-code": {
   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
   "first_seen": "2026-11-13",
@@ -182,6 +207,31 @@
   "times_on_board": 1,
   "url": "https://github.com/Donchitos/Claude-Code-Game-Studios"
  },
+ "Ebony-Vinyl/dsh-our-free-model": {
+  "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+  "first_seen": "2026-12-01",
+  "full_name": "Ebony-Vinyl/dsh-our-free-model",
+  "history": [
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 2,
+    "stars_period": 40507,
+    "stars_total": 91416
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+ },
  "GoogleChrome/modern-web-guidance-src": {
   "description": "Keep your coding agent up to date with the latest web best practices",
   "first_seen": "2026-11-12",
@@ -360,19 +410,51 @@
     "rank": 10,
     "stars_period": 17107,
     "stars_total": 58020
+   },
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 13,
+    "stars_period": 12526,
+    "stars_total": 64560
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-11",
+  "last_seen": "2026-12-01",
   "periods": {
    "monthly": {
-    "last_date": "2026-11-11",
+    "last_date": "2026-12-01",
+    "streak": 2,
+    "times": 2
+   }
+  },
+  "times_on_board": 2,
+  "url": "https://github.com/HKUDS/DeepTutor"
+ },
+ "Jakeschincariol/instagram-agent-skill": {
+  "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+  "first_seen": "2026-12-01",
+  "full_name": "Jakeschincariol/instagram-agent-skill",
+  "history": [
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 17,
+    "stars_period": 6570,
+    "stars_total": 10698
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2026-12-01",
     "streak": 1,
     "times": 1
    }
   },
   "times_on_board": 1,
-  "url": "https://github.com/HKUDS/DeepTutor"
+  "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
  },
  "NVIDIA/SkillEvaluator": {
   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
@@ -474,18 +556,25 @@
     "rank": 6,
     "stars_period": 22624,
     "stars_total": 52676
+   },
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 8,
+    "stars_period": 20258,
+    "stars_total": 63609
    }
   ],
   "language": "CSS",
-  "last_seen": "2026-11-11",
+  "last_seen": "2026-12-01",
   "periods": {
    "monthly": {
-    "last_date": "2026-11-11",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-01",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/Nutlope/hallmark"
  },
  "QwenLM/qwen-code": {
@@ -1148,6 +1237,13 @@
     "stars_total": 192736
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 9,
+    "stars_period": 17538,
+    "stars_total": 202809
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 8,
@@ -1170,13 +1266,18 @@
     "streak": 1,
     "times": 1
    },
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-11-16",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/anthropics/skills"
  },
  "appwrite/appwrite": {
@@ -1281,6 +1382,13 @@
     "stars_total": 13057
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 18,
+    "stars_period": 6094,
+    "stars_total": 15876
+   },
+   {
     "date": "2026-11-16",
     "period": "weekly",
     "rank": 11,
@@ -1310,13 +1418,18 @@
     "streak": 3,
     "times": 3
    },
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-11-30",
     "streak": 3,
     "times": 3
    }
   },
-  "times_on_board": 6,
+  "times_on_board": 7,
   "url": "https://github.com/backnotprop/plannotator"
  },
  "cathrynlavery/diagram-design": {
@@ -1434,6 +1547,13 @@
     "stars_total": 69416
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 3,
+    "stars_period": 26065,
+    "stars_total": 80626
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 2,
@@ -1445,9 +1565,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "monthly": {
-    "last_date": "2026-11-11",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-01",
+    "streak": 2,
+    "times": 2
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -1455,7 +1575,7 @@
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/cloudflare/security-audit-skill"
  },
  "cursor/plugins": {
@@ -1759,6 +1879,13 @@
     "rank": 1,
     "stars_period": 1516,
     "stars_total": 30143
+   },
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 5,
+    "stars_period": 24242,
+    "stars_total": 30148
    }
   ],
   "language": "Python",
@@ -1768,9 +1895,14 @@
     "last_date": "2026-12-01",
     "streak": 12,
     "times": 14
+   },
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
    }
   },
-  "times_on_board": 14,
+  "times_on_board": 15,
   "url": "https://github.com/elementalsouls/Claude-BugHunter"
  },
  "firecrawl/firecrawl": {
@@ -2119,6 +2251,13 @@
     "stars_total": 14848
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 19,
+    "stars_period": 6043,
+    "stars_total": 14850
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 9,
@@ -2141,13 +2280,18 @@
     "streak": 16,
     "times": 16
    },
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-11-30",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 18,
+  "times_on_board": 19,
   "url": "https://github.com/google-labs-code/stitch-skills"
  },
  "google-research/paper-orchestra": {
@@ -2215,7 +2359,7 @@
   "url": "https://github.com/google/elephant-goldfish-model"
  },
  "heygen-com/hyperframes": {
-  "description": "Write HTML. Render video. Built for agents.",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
   "first_seen": "2026-11-11",
   "full_name": "heygen-com/hyperframes",
   "history": [
@@ -2225,18 +2369,25 @@
     "rank": 7,
     "stars_period": 22380,
     "stars_total": 82356
+   },
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 11,
+    "stars_period": 17156,
+    "stars_total": 93374
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-11",
+  "last_seen": "2026-12-01",
   "periods": {
    "monthly": {
-    "last_date": "2026-11-11",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-01",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/heygen-com/hyperframes"
  },
  "homeassistant-ai/ha-mcp": {
@@ -2418,6 +2569,13 @@
     "stars_total": 6670
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 16,
+    "stars_period": 8776,
+    "stars_total": 13029
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 3,
@@ -2440,13 +2598,18 @@
     "streak": 1,
     "times": 1
    },
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-11-30",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/kajisho5/ffmpeg-skill"
  },
  "mattpocock/skills": {
@@ -2578,9 +2741,16 @@
  },
  "milind-soni/OpenMausBot": {
   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-  "first_seen": "2026-11-11",
+  "first_seen": "2026-12-01",
   "full_name": "milind-soni/OpenMausBot",
   "history": [
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 7,
+    "stars_period": 20304,
+    "stars_total": 29366
+   },
    {
     "date": "2026-11-11",
     "period": "weekly",
@@ -2599,13 +2769,18 @@
   "language": "TypeScript",
   "last_seen": "2026-11-16",
   "periods": {
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-11-16",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/milind-soni/OpenMausBot"
  },
  "mjmirza/app-store-compliance": {
@@ -3379,22 +3554,29 @@
     "rank": 5,
     "stars_period": 28598,
     "stars_total": 107665
+   },
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 6,
+    "stars_period": 22149,
+    "stars_total": 119592
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-11-11",
+  "last_seen": "2026-12-01",
   "periods": {
    "monthly": {
-    "last_date": "2026-11-11",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-01",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/pbakaus/impeccable"
  },
  "pingdotgg/t3code": {
-  "description": "",
+  "description": "The best way to control Claude Code, Codex and more from any computer or phone",
   "first_seen": "2026-11-11",
   "full_name": "pingdotgg/t3code",
   "history": [
@@ -3404,6 +3586,13 @@
     "rank": 4,
     "stars_period": 28609,
     "stars_total": 55860
+   },
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 1,
+    "stars_period": 51651,
+    "stars_total": 85034
    },
    {
     "date": "2026-11-11",
@@ -3417,9 +3606,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "monthly": {
-    "last_date": "2026-11-11",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-01",
+    "streak": 2,
+    "times": 2
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -3427,7 +3616,7 @@
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/pingdotgg/t3code"
  },
  "pookjw/HermesEnabler": {
@@ -3574,6 +3763,13 @@
     "stars_total": 109644
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 4,
+    "stars_period": 24620,
+    "stars_total": 119656
+   },
+   {
     "date": "2026-11-16",
     "period": "weekly",
     "rank": 2,
@@ -3589,13 +3785,18 @@
     "streak": 1,
     "times": 1
    },
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-11-16",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/sherlock-project/sherlock"
  },
  "solidjs/solid": {
@@ -3700,6 +3901,13 @@
     "stars_total": 115869
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 12,
+    "stars_period": 14470,
+    "stars_total": 120912
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 9,
@@ -3711,9 +3919,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "monthly": {
-    "last_date": "2026-11-11",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-01",
+    "streak": 2,
+    "times": 2
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -3721,7 +3929,7 @@
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/thedotmack/claude-mem"
  },
  "toeverything/AFFiNE": {
@@ -3922,6 +4130,13 @@
     "stars_total": 49846
    },
    {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 14,
+    "stars_period": 9950,
+    "stars_total": 54809
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 11,
@@ -3944,13 +4159,18 @@
     "streak": 2,
     "times": 2
    },
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-11-16",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/vercel-labs/agent-browser"
  },
  "vercel-labs/agent-desktop": {
@@ -4042,6 +4262,31 @@
   },
   "times_on_board": 6,
   "url": "https://github.com/we-promise/sure"
+ },
+ "yetone/magpie": {
+  "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+  "first_seen": "2026-12-01",
+  "full_name": "yetone/magpie",
+  "history": [
+   {
+    "date": "2026-12-01",
+    "period": "monthly",
+    "rank": 10,
+    "stars_period": 17361,
+    "stars_total": 43737
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2026-12-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/yetone/magpie"
  },
  "zhouxiaoka/autoclip": {
   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",

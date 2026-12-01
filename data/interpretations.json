@@ -1,4 +1,55 @@
 {
+ "AgriciDaniel/claude-seo": {
+  "one_liner": "在 Claude Code 里对任意网站跑完整 SEO 审计，输出按优先级排序的行动清单。",
+  "summary": "这是一个面向 Claude Code 的开源 SEO 审计插件，MIT 许可，把技术 SEO、内容质量（E-E-A-T）、Schema 结构化数据、AI 搜索可见性（GEO）、本地与电商 SEO 拆成 29 个 sub-skills 和 20 个专职 agent，最多 17 个 agent 并发跑同一个站点，官方说法是 10 到 15 分钟出结果。使用方式是在 Claude Code 里输入 /seo 触发命令，审计完给出按影响排序的行动计划，并解释每条建议为什么重要、怎么验证生效。相比传统爬虫类 SEO 工具，它的新意在于把「诊断 + 解释 + 改写建议」交给 LLM agent 编排，并且专门覆盖了 AI Overviews、ChatGPT、Perplexity 等生成式搜索的引用概率评估，还带 PDF/Excel 报告和 9 个可选的实时数据扩展。需要说明的是，材料只给出了功能描述和演示视频，没有给出审计准确率的任何量化对比数据。",
+  "audience": [
+   "独立站站长和中小企业市场负责人：没有预算请 SEO 顾问，想先拿到一份可执行的体检清单。",
+   "SEO 顾问与代理商：想把重复的站点初筛和报告撰写环节自动化，把时间留给策略和客户沟通。",
+   "技术 SEO / 前端工程师：需要一份覆盖爬取、索引、重定向、Core Web Vitals 的检查项清单来对照排查。",
+   "内容与增长团队：关注 E-E-A-T、薄内容、主题覆盖度，以及页面被 AI 搜索引用的概率。",
+   "跨境电商与国际站运营：需要同时看产品页结构化数据、Google Business Profile、地图包和多语言站点问题。"
+  ],
+  "use_cases": [
+   "接手一个新客户站点时，先跑一遍全站审计，用输出的优先级清单作为第一次提案的底稿。",
+   "上线前对 staging 站点做技术检查，重点看 robots.txt、sitemap、重定向链和 Core Web Vitals 是否有阻断项。",
+   "为已有页面批量生成并校验 Schema.org 标记，争取富媒体搜索结果。",
+   "针对 AI 搜索做 GEO 评估，判断页面被 Google AI Overviews、ChatGPT、Perplexity 引用的可能性并据此改写内容结构。",
+   "把审计结果导出成 PDF 或 Excel，直接作为交付物发给客户或同步给内部产品团队。"
+  ],
+  "adoption_steps": [
+   "先安装并登录 Claude Code（claude.com/product/claude-code），确认能在终端里正常调用，这是本插件的前置依赖。",
+   "按 README 的 Install 章节把 claude-seo 装进 Claude Code，然后在项目里输入 /seo 查看命令列表，确认插件加载成功。",
+   "挑一个你熟悉的站点跑一次完整审计，把输出结论和你已知的真实问题做对照，先验证准确率再决定是否用于客户交付。"
+  ],
+  "build_ideas": [
+   "把 /seo 的审计输出接进 CI（如 GitHub Actions），对每次上线的关键页面做技术 SEO 回归检查，阻断 sitemap 或 robots.txt 类低级错误。",
+   "基于 29 个 sub-skills 裁剪出行业专用版本，例如只保留电商或本地服务相关的检查项，降低无关噪音。",
+   "把 PDF/Excel 报告的输出层替换成自有模板或接进 BI 看板，做成可定期重跑、可对比历史趋势的站点健康度监控。",
+   "把 GEO 评估部分做成持续监控任务，定期采样目标页面在 AI 搜索里的引用情况，形成趋势数据。",
+   "把 9 个可选实时数据扩展替换成公司已有的数据源（自建爬虫、Search Console、第三方 API），避免额外采购。"
+  ],
+  "risks": [
+   "强依赖 Claude Code 及其 skill/agent 机制，Anthropic 一旦调整插件规范或命令接口，插件可能失效，迁移成本由使用方承担。",
+   "README 与 GitHub 描述对规模的表述不一致（26 sub-skills + 19 sub-agents vs 29 + 20），说明文档与代码版本存在漂移，实际能力需以跑通结果为准。",
+   "9 个「实时 SEO 数据」扩展的具体数据源、是否收费、是否需要自备 API Key，材料中未说明，接入前必须逐个确认成本与配额。",
+   "README 里同时出现 YouTube 演示、Skool 付费社群链接和 Pricing 章节，免费范围到底覆盖哪些功能需要核实，避免团队按「全免费」做预算。",
+   "审计结论由 LLM 生成，材料未提供任何准确率或与商业 SEO 工具的对比基准，直接用于客户交付前应人工复核，尤其是结构化数据和重定向类建议。"
+  ],
+  "tokens": {
+   "prompt_tokens": 1407,
+   "completion_tokens": 2030
+  },
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "7b9beb9deb89676c4afd40f190103188a242dacad8c4e8f499c5317a426a594a",
+  "readme_sha": "d234407500d681a3c6e1258287252a9dcd38c960",
+  "desc_hash": "34516bd4373ba400f9bdf7ab013a9b6b8819cdc17cf58f48b6b1c60d7a396b09",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-12-01T08:10:33+08:00",
+  "readme_used": true,
+  "source_description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+  "language": "Python",
+  "url": "https://github.com/AgriciDaniel/claude-seo"
+ },
  "Alishahryar1/free-claude-code": {
   "one_liner": "把 Claude Code 等 12 种客户端，接到 61 家模型供应商的免费额度上。",
   "summary": "这是一个本地运行的代理与路由层：它接收 Claude Code、Codex、Cline、Aider、VS Code Chat 等 12 种客户端发出的请求，把它们统一转换成 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 或 Gemini 四种 API 格式，再转发给 61 家模型供应商（含免费额度）。README 宣称保留原生流式输出、工具调用和交错思考，因此客户端的使用体验不变，只是背后的模型被换掉了。相比自己写适配脚本，它的新意在于同时覆盖多种客户端和多家供应商，并把手机端（Discord）和浏览器会话也纳入同一套路由。README 明确表示会遵循供应商 TOS，一旦不被允许就下架对应集成，这比同类免费使用项目更谨慎。",
@@ -303,6 +354,57 @@
   "readme_sha": "1842501050d579e421bef697ccd37487b37279be",
   "desc_hash": "c23ea40ef0ff798f20a2c46c74151432e28e0f569c47235c48a15ccd4af04cef"
  },
+ "Ebony-Vinyl/dsh-our-free-model": {
+  "one_liner": "在 dsh 装一个插件，不填 API Key 就能用免费前沿模型，并把自有渠道并进同一份模型清单。",
+  "summary": "dsh-our-free-model 是 DeepSeek Harness（dsh）的模型 provider 插件，以纯挂载方式运行，不改内核、无构建步骤、零运行时依赖。它把免费车道（OpenCode 免密网关、Kilo 免费池）、十个账号渠道和 77 家自带 Key 的聚合提供商合并进输入框的同一个模型选择器，还能把多个模型串成 combo 降级链。除对话之外，插件内置本地网关，对外提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议，让本机其它工具复用同一份清单。新意在于把「免 Key 免费模型」和「自有额度/自有 Key」放在同一层做路由，并附带 tool_result 就地重写（README 称 40 KB 的 git diff 可去掉约九成字节）和本机用量看板。模型清单每次刷新向上游重新拉取，可用性由本机网络出口实测，插件内不保存静态快照。",
+  "audience": [
+   "想零成本试用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，但不想注册账号或绑卡的个人开发者。",
+   "已经在用 dsh 作为宿主、希望扩展模型来源而不改动内核的现有用户。",
+   "需要给团队搭一层统一模型接入与降级策略的接入层工程师。",
+   "手里已有多家 API Key、想把它们和免费额度放进同一个选择器统一调用的重度用户。",
+   "做 agent 工具链、关心工具输出 token 开销与首字延迟的开发者。"
+  ],
+  "use_cases": [
+   "在 dsh 输入框里直接选免费车道的模型开始对话或写代码，全程不登录、不填 Key。",
+   "把免费模型和自己 Key 的付费模型串成 combo:<name> 降级链，正文之前的失败静默切到下一环，保证长任务不中断。",
+   "开启本地网关，用 Chat Completions 或 Anthropic Messages 协议把同一份模型清单接给本机其它 CLI、IDE 或脚本。",
+   "在请求发出前用 tool_result 重写压缩大块工具输出，例如把 40 KB 的 git diff 压掉约九成字节再送给模型。",
+   "用本机看板的 Token 热力图、总量曲线、输出速度与首字延迟，横向比较不同模型在自己网络下的实际表现。"
+  ],
+  "adoption_steps": [
+   "先到 GitHub releases/latest 下载 dsh-our-free-model-<版本>.tgz 插件安装包（或 Windows 桌面版 Our.Free.Model_<版本>_x64-setup.exe），并用同页的校验和文件核对下载完整性。",
+   "把 tgz 装进已有的 dsh，打开输入框的模型选择器确认免费车道已出现，然后逐个试跑，因为可用性由本机网络出口实测得出，不同网络下能用的模型不同。",
+   "验证通过后，在设置页按需补上自有账号渠道或自有 Key 的 provider/model，并配置一条 combo 降级链；若要让本机其它工具复用，再打开本地网关并按其支持的三种线协议接入。"
+  ],
+  "build_ideas": [
+   "基于本地网关的 OpenAI 兼容端口，给自己写的 CLI agent 或编辑器插件做统一模型后端，不必为每家提供商单独适配。",
+   "利用插件中心的签名索引与 Worker 沙箱机制，开发渠道插件或页面插件，把内部私有模型服务接进同一个选择器。",
+   "在 combo 降级链之上做自定义路由策略，例如按延迟或按 token 成本动态决定先走免费车道还是自有 Key。",
+   "把 tool_result 重写扩展成可配置的压缩规则集，针对 git diff、日志、测试输出分别设定裁剪策略。",
+   "用本机看板导出的用量与延迟数据，搭一套模型性价比对比的自动化评测脚本。"
+  ],
+  "risks": [
+   "免费车道的可用性完全依赖上游第三方公共网关（OpenCode 免密网关、Kilo 公共网关），README 明确说可用性由本机网络出口实测得出，意味着随时可能因上游限流、封禁或策略调整而失效，且没有任何 SLA。",
+   "免登录、免 Key 使用他人公共网关的合规性材料中未作说明，商用或团队内推广前需自行确认上游服务条款与所在组织的合规要求。",
+   "插件强绑定 dsh 这一宿主，虽然宣称不改内核，但一旦要迁到别的 IDE 或 agent 框架，账号渠道、combo 链、看板数据都需要重做。",
+   "macOS 构建为未签名的社区版本，首次启动需放行 Gatekeeper，在受管企业设备上很可能被安全策略直接拦截。",
+   "材料未给出许可证正文、维护者背景与发布历史，本期新增 40507 star 属于短期爆发式增长，长期维护投入与 issue 响应能力证据不足，采用前应自行查看 LICENSE 与 release 记录。"
+  ],
+  "tokens": {
+   "prompt_tokens": 1917,
+   "completion_tokens": 2201
+  },
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "90d1d2ab56afd9a09f62127badec427e7e730cc7163a76ab13e0692329488b40",
+  "readme_sha": "fec9f136e8403a43f5ecbeba2879c10c0acca5cb",
+  "desc_hash": "cba006d8b6c4ffa03e5bb97e366bf0726ae6090ff71f5cf0f1dbb8e88932d779",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-12-01T08:10:34+08:00",
+  "readme_used": true,
+  "source_description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+  "language": "JavaScript",
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+ },
  "GoogleChrome/modern-web-guidance-src": {
   "one_liner": "让编码 Agent 少写老式 JS，改用现代 Web 原生能力。",
   "summary": "Modern Web Guidance 是一套面向编码 Agent 的「技能」内容，把 Web 平台专业知识、最佳实践和浏览器兼容数据直接注入 Agent 的上下文窗口。它通过一个 CLI 提供 search、retrieve、legacy-scan 等命令，让 Agent 按需取回经过专家整理、且刻意做成 token 高效的指南，而不是靠 LLM 训练数据里堆积的旧代码。项目由 Google Chrome、Microsoft Edge、Mozilla Firefox 和 MDN 团队共同维护，并提供公开的 Eval Dashboard 用于评估和裁剪内容。当前这个仓库是源码仓库，负责指南的编写、校准与评测流程，实际安装包发布在另一个仓库 GoogleChrome/modern-web-guidance。相比通用的 Agent 规则文件或零散博客，它的新意在于把「现代 API 用法 + 兼容性 + 轻量降级方案」做成可检索、可评测的内容资产。",
@@ -454,6 +556,56 @@
   "source_description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
   "language": "Python",
   "url": "https://github.com/HKUDS/DeepTutor"
+ },
+ "Jakeschincariol/instagram-agent-skill": {
+  "one_liner": "把 Instagram 运营拆成 13 个 Claude 技能，从选题、写钩子到去 AI 味全覆盖",
+  "summary": "这是一组面向 Claude 的 Skill 集合，把运营一个 Instagram 账号的流程拆成 13 个斜杠命令，覆盖 Reels 脚本、爆款调研、caption 撰写与检查、轮播图、Story、主页评分、周计划、评论和「人味化」改写。它靠 SKILL.md 定义流程、靠少量 Python 工具做实际计算（例如按 26 条钩子公式生成并打分、按 12 项 rubric 给主页打百分制），并把结果交回给你确认，明确「技能只负责写，发布由你手动完成」。相对同类 AI 写作工具，它的差异点在于把「可核验的评分」和「去 AI 痕迹」做成了流程里的强制环节：humanizer 会清掉破折号、套话词和不可见水印字符，再用五项检查打分。安装走 Claude Code 的 skills 目录或 plugin marketplace，MIT 许可，不需要注册和 API key。",
+  "audience": [
+   "一个人运营 Instagram 账号、需要稳定产出 Reels 和 caption 的独立创作者。",
+   "做出海品牌或英文内容的小团队社媒运营，需要批量产出选题和文案但不想每次都从零想钩子。",
+   "正在研究 Claude Skills / Agent Skill 形态怎么落地的工程师和产品经理，想找一个多技能协作的真实样例。",
+   "需要给客户交付 Instagram 内容方案、希望有评分依据而不是纯凭感觉的营销顾问或代理公司。"
+  ],
+  "use_cases": [
+   "把一个模糊选题丢给 /ig-reel，拿到三条按 26 条公式生成的钩子及其评分，再决定拍哪一条，避免浪费一次拍摄。",
+   "用 /ig-viral 调研自己赛道里跑得好的 Reels，按「相对该账号自身中位数的倍数」排序，整理成可复用的 swipe file。",
+   "用 /ig-caption 写 caption 并检查前 125 个字符在 feed 里被截断后的实际效果，避免关键信息被「... more」吃掉。",
+   "用 /ig-profile 按 12 项 rubric 给主页打百分制，并按「先修哪个」的顺序拿到改写建议。",
+   "把已经写好的草稿过一遍 /ig-human，清掉破折号、套话词和不可见水印字符，再按五项检查确认可读性。"
+  ],
+  "adoption_steps": [
+   "先在 Claude Code 里执行 git clone https://github.com/Jakeschincariol/instagram-agent-skill.git，把 skills/ig-* 复制到 ~/.claude/skills/，然后确认 /ig-reel 能正常触发。",
+   "花十分钟把 templates/voice.md 复制到 ~/.claude/instagram/voice.md 并填写，或直接把自己三条 Reels 发给 Claude 让它代写，因为所有技能都会读这个文件。",
+   "挑一个真实选题跑完整链路（/ig-reel 出钩子和脚本 → /ig-caption 出文案 → /ig-human 去味），确认输出质量后再扩展到 /ig-plan 和 /ig-viral。"
+  ],
+  "build_ideas": [
+   "把 hooks.json 的 26 条钩子公式和 ig-profile 的 12 项 rubric 抽出来，做成不依赖 Claude 的独立评分服务或 CLI，供其他写作工具调用。",
+   "参照 ig-human 的清洗规则（破折号、套话词、不可见水印字符 + 五项检查）做一个通用的中文/英文去 AI 味 lint 工具，接到 CI 或编辑器插件里。",
+   "把 /ig-viral 的「相对账号自身中位数的倍数」排序逻辑复用为跨平台（TikTok、YouTube Shorts）的选题排行模块。",
+   "基于 voice.md 的单一事实源设计多账号版本，让不同品牌各自维护 voice 文件并共享同一套技能。",
+   "把「技能只写、人工确认后发布」的流程接上 Instagram 官方 Graph API，做成半自动的排期与发布队列。"
+  ],
+  "risks": [
+   "README 只列出了 9 个命令，与标题宣称的 13 个技能对不上，剩余技能的能力和成熟度需要克隆后自行核对。",
+   "五个 Python 工具只在 Claude Code 环境下生效，把 SKILL.md 粘贴到普通聊天里会失去这部分能力，等于丢掉 /ig-reel 和 /ig-human 的主要价值。",
+   "项目强依赖 Claude Code 的 skills 目录约定和 plugin marketplace 机制，一旦上游目录结构或插件规范变化，安装路径和调用方式都要跟着改。",
+   "README 未说明 /ig-viral 的数据来源与获取方式，只强调不需要 API key，实际能否稳定拿到竞品数据、是否触及平台条款需要自行验证。",
+   "项目没有任何自动化发布能力，所有内容都靠人工复制粘贴发布，把它当排期或发布工具用会落空；同时本期 star 增长极快，缺少测试与维护承诺的公开证据。"
+  ],
+  "tokens": {
+   "prompt_tokens": 1287,
+   "completion_tokens": 1527
+  },
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "d877b993158847b97a77c71075f3f8dae2ef65f062ebf92d5bd738e4c2685c84",
+  "readme_sha": "26a4630274fb05cf5e0206d3fbc64bee655d4210",
+  "desc_hash": "f4d918f5d2384098bd419dba88d677a36ec9f0e19df94d79d89b75270c6bcc42",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-12-01T08:10:32+08:00",
+  "readme_used": true,
+  "source_description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+  "language": "Python",
+  "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
  },
  "NVIDIA/SkillEvaluator": {
   "one_liner": "给 AI agent 技能做质量、安全、重叠与真实效果评测的 CLI 工具",
@@ -4330,6 +4482,58 @@
   "url": "https://github.com/we-promise/sure",
   "readme_sha": "35f5c2e0681b8ef1c55545a5846535e8198ce4c8",
   "desc_hash": "88d75d8d452c89972936c2e775c7fe2c4837a180ac866e5fbda813aa4f983b22"
+ },
+ "yetone/magpie": {
+  "one_liner": "把多个 AI 订阅汇成一个池，让任意 agent 都能调用并自动接力。",
+  "summary": "magpie 是一个本地应用加本地网关，把 Claude、ChatGPT、Copilot、Gemini、Grok 这类登录式订阅，以及 GLM、Kimi Code、火山、百炼、StepFun 这类以 key 形式售卖的编码套餐、按量付费 key 和本地模型，统一收进一个池子里。它通过改写各个 agent 自己配置文件里那个关键的 key 和 base URL，让 Claude Code、Codex、Claude Desktop 等 agent 都能从同一份模型列表里选模型。当某个账号的配额用尽时，同一 provider 的下一个账号会接上，路由组还能继续切到别的模型或 provider，agent 侧看不到报错。和常见的单点代理或转发工具相比，它的新意在于把「订阅归属」和「agent 选择」解耦，并附带 Settings → Privacy 里的密钥脱敏开关。",
+  "audience": [
+   "同时付费订阅了两三个 AI 计划、想让它们互相补位的个人开发者。",
+   "日常在 Claude Code、Codex、Claude Desktop 之间切换，不想为每个 agent 单独配 key 的工程师。",
+   "手里既有登录式订阅、又有 GLM、Kimi Code 这类 key 式编码套餐，需要统一入口的人。",
+   "对密钥外流敏感、希望请求走本地网关并开启脱敏的团队技术负责人。",
+   "想评估「多订阅叠加还是单订阅够用」的成本敏感型产品经理。"
+  ],
+  "use_cases": [
+   "把 ChatGPT Pro 订阅接到 Claude Code 里跑日常编码任务，而不必再单独买一份 Claude 套餐。",
+   "给 Claude Code 配一个路由组，主账号配额耗尽时自动切到备用账号或备用 provider，长任务不中断。",
+   "在 Claude Desktop 里直接选用 GLM Coding Plan 或 Kimi Code 的模型做对话。",
+   "把按量付费的 API key 和本地模型一起挂进池子，按任务类型在同一个模型列表里切换。",
+   "在 Settings → Privacy 打开脱敏后，再让 agent 走本地网关，避免密钥落到厂商服务器。"
+  ],
+  "adoption_steps": [
+   "先从 https://usemagpie.ai 下载并安装客户端，再按 https://usemagpie.ai/docs/start 的指引完成首次启动。",
+   "在应用里逐个添加你已付费的计划：登录式订阅走账号授权，key 式套餐和按量 key 直接填 key，然后确认每个 provider 在模型列表里可见。",
+   "先只在一个 agent（例如 Claude Code）上验证：让 magpie 改写它的配置，跑一次真实请求确认能通，再决定是否给其余 agent 开启。",
+   "有多账号或多 provider 时，再配置路由组和接管顺序，并故意耗尽一个小配额来验证切换是否真的对 agent 透明。"
+  ],
+  "build_ideas": [
+   "基于 https://github.com/magpie-community/plugins 写一个插件，把公司内部模型服务或自建推理端点接进同一个池子。",
+   "在本地网关前面加一层用量采集，做出「每个订阅本月还剩多少、被哪个 agent 消耗」的团队看板。",
+   "把路由组策略沉淀成可版本化的配置模板，随项目仓库一起分发，让团队成员开箱即用同一套模型优先级。",
+   "在 CI 或脚本环境里复用本地网关，让非交互式任务也享受同一套配额接力逻辑。",
+   "围绕脱敏开关做一层合规审计，记录哪些请求被脱敏、发往哪个 provider，供内部安全评审使用。"
+  ],
+  "risks": [
+   "把某个订阅用在它原本不支持的 agent 上，可能违反各家服务的用户条款，存在账号被限制或封禁的实际风险，采用前需自行核对条款。",
+   "README 明确说明只有一个账号且没有路由组时没有可切换的对象，错误会直接抛给 agent，所以它的核心卖点依赖你本来就持有多个账号或 provider。",
+   "材料只给了 LICENSE 徽章，没有说明具体许可证类型，二次开发或商用分发前必须先去仓库确认许可与源码可构建性。",
+   "下载入口指向独立的 magpie-releases 仓库和官网，说明分发形态偏向打包好的客户端，源码是否完整可自行构建、是否可审计需要先验证。",
+   "所有 agent 的模型流量都要经过这个本地网关，它一旦崩溃或配置写错，会同时打断你所有 agent 的调用，属于单点依赖。"
+  ],
+  "tokens": {
+   "prompt_tokens": 1389,
+   "completion_tokens": 1580
+  },
+  "model_resolved": "deepseek-v4.1-flash",
+  "hash": "f8c9ddc852c37cc4f636b28bd6faeee1661424cb767c1deff638739b9e204d2c",
+  "readme_sha": "0637fc2edcb4a04b25a7895f9d683f6b2ebe5bf4",
+  "desc_hash": "4b40c5f9e5bed7a9eecbaa3ea67c067ceac91256cead194dff508f579a30d227",
+  "model": "deepseek-v4.1-flash-high",
+  "generated_at": "2026-12-01T08:10:33+08:00",
+  "readme_used": true,
+  "source_description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+  "language": "Go",
+  "url": "https://github.com/yetone/magpie"
  },
  "zhouxiaoka/autoclip": {
   "one_liner": "把播客、访谈、直播等长视频一键剪成带字幕、封面和文案的竖屏短视频。",

@@ -1,28 +1,9 @@
 {
- "generated_at": "2026-12-01T08:01:21+08:00",
+ "generated_at": "2026-12-01T08:10:41+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 38,
+ "candidate_count": 39,
  "excluded_count": 5,
  "items": [
-  {
-   "full_name": "ranxianglei/billion-context",
-   "score": 96.4,
-   "stars_period": 5300,
-   "stars_total": 6378,
-   "growth": 4.9165,
-   "language": "TypeScript",
-   "description": "A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +5,300 star，相当于存量的 491.7%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 6,378 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
   {
    "full_name": "kajisho5/ffmpeg-skill",
    "score": 95.2,
@@ -32,6 +13,7 @@
    "language": "Python",
    "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
    "periods": [
+    "monthly",
     "weekly"
    ],
    "streak": 2,
@@ -40,6 +22,25 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 12,645 star，向上空间大",
     "连续 2 期在榜，热度不是一次性",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "Jakeschincariol/instagram-agent-skill",
+   "score": 94.4,
+   "stars_period": 6570,
+   "stars_total": 10698,
+   "growth": 1.5916,
+   "language": "Python",
+   "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +6,570 star，相当于存量的 159.2%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 10,698 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
@@ -63,6 +64,25 @@
    ]
   },
   {
+   "full_name": "milind-soni/OpenMausBot",
+   "score": 83.2,
+   "stars_period": 20304,
+   "stars_total": 29366,
+   "growth": 2.2406,
+   "language": "TypeScript",
+   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +20,304 star，相当于存量的 224.1%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 29,366 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
    "full_name": "google-labs-code/stitch-skills",
    "score": 82.9,
    "stars_period": 2387,
@@ -72,6 +92,7 @@
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "periods": [
     "daily",
+    "monthly",
     "weekly"
    ],
    "streak": 2,
@@ -84,19 +105,19 @@
    ]
   },
   {
-   "full_name": "anthropics/knowledge-work-plugins",
-   "score": 76.1,
-   "stars_period": 6844,
-   "stars_total": 35373,
-   "growth": 0.2399,
+   "full_name": "AgriciDaniel/claude-seo",
+   "score": 79.9,
+   "stars_period": 8860,
+   "stars_total": 33610,
+   "growth": 0.358,
    "language": "Python",
-   "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
    "periods": [
     "monthly"
    ],
    "streak": 1,
    "reasons": [
-    "本期 +6,844 star，相当于存量的 24.0%",
+    "本期 +8,860 star，相当于存量的 35.8%",
     "刚进榜单，还没被反复曝光",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
@@ -137,24 +158,6 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 9,047 star，向上空间大",
     "连续 2 期在榜，热度不是一次性"
-   ]
-  },
-  {
-   "full_name": "anthropics/claude-plugins-official",
-   "score": 70.9,
-   "stars_period": 9346,
-   "stars_total": 46789,
-   "growth": 0.2496,
-   "language": "Python",
-   "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +9,346 star，相当于存量的 25.0%",
-    "刚进榜单，还没被反复曝光",
-    "单期绝对增量超过 2,000，属于爆发型"
    ]
   }
  ]
