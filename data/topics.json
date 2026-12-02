@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:08:25+08:00",
+ "generated_at": "2026-12-03T06:30:57+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
  "project_count": 44,
  "topics": [
@@ -7,8 +7,8 @@
    "name": "AI Agent / 编码助手",
    "repo_count": 33,
    "share": 0.75,
-   "stars_period_total": 243882,
-   "avg_stars_period": 7390,
+   "stars_period_total": 243554,
+   "avg_stars_period": 7380,
    "languages": [
     "CSS",
     "Go",
@@ -204,8 +204,8 @@
     },
     {
      "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 1590,
-     "stars_total": 31274,
+     "stars_period": 1593,
+     "stars_total": 33071,
      "language": "Python",
      "periods": [
       "daily",
@@ -276,8 +276,8 @@
     },
     {
      "full_name": "obra/superpowers",
-     "stars_period": 1020,
-     "stars_total": 331502,
+     "stars_period": 975,
+     "stars_total": 331374,
      "language": "Shell",
      "periods": [
       "daily"
@@ -285,19 +285,9 @@
      "description": "An agentic skills framework & software development methodology that works."
     },
     {
-     "full_name": "cathrynlavery/diagram-design",
-     "stars_period": 893,
-     "stars_total": 76982,
-     "language": "HTML",
-     "periods": [
-      "daily"
-     ],
-     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. "
-    },
-    {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 814,
-     "stars_total": 214289,
+     "stars_period": 842,
+     "stars_total": 215334,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -305,9 +295,19 @@
      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
     },
     {
+     "full_name": "cathrynlavery/diagram-design",
+     "stars_period": 807,
+     "stars_total": 77839,
+     "language": "HTML",
+     "periods": [
+      "daily"
+     ],
+     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. "
+    },
+    {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 796,
-     "stars_total": 20057,
+     "stars_period": 793,
+     "stars_total": 20941,
      "language": "Python",
      "periods": [
       "daily"
@@ -316,8 +316,8 @@
     },
     {
      "full_name": "HKUDS/CLI-Anything",
-     "stars_period": 617,
-     "stars_total": 69283,
+     "stars_period": 578,
+     "stars_total": 69926,
      "language": "Python",
      "periods": [
       "daily"
@@ -326,8 +326,8 @@
     },
     {
      "full_name": "mjmirza/app-store-compliance",
-     "stars_period": 569,
-     "stars_total": 10087,
+     "stars_period": 395,
+     "stars_total": 10571,
      "language": "Shell",
      "periods": [
       "daily"
@@ -336,8 +336,8 @@
     },
     {
      "full_name": "Tracer-Cloud/opensre",
-     "stars_period": 316,
-     "stars_total": 17235,
+     "stars_period": 303,
+     "stars_total": 17572,
      "language": "Python",
      "periods": [
       "daily"
@@ -346,8 +346,8 @@
     },
     {
      "full_name": "cursor/plugins",
-     "stars_period": 231,
-     "stars_total": 20791,
+     "stars_period": 232,
+     "stars_total": 21060,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -360,8 +360,8 @@
    "name": "CLI / 开发者工具",
    "repo_count": 10,
    "share": 0.227,
-   "stars_period_total": 43816,
-   "avg_stars_period": 4382,
+   "stars_period_total": 43688,
+   "avg_stars_period": 4369,
    "languages": [
     "HTML",
     "Python",
@@ -445,18 +445,18 @@
     },
     {
      "full_name": "cathrynlavery/diagram-design",
-     "stars_period": 893,
-     "stars_total": 76982,
+     "stars_period": 807,
+     "stars_total": 77839,
      "language": "HTML",
      "periods": [
       "daily"
      ],
-     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. "
+     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. "
     },
     {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 796,
-     "stars_total": 20057,
+     "stars_period": 793,
+     "stars_total": 20941,
      "language": "Python",
      "periods": [
       "daily"
@@ -465,8 +465,8 @@
     },
     {
      "full_name": "HKUDS/CLI-Anything",
-     "stars_period": 617,
-     "stars_total": 69283,
+     "stars_period": 578,
+     "stars_total": 69926,
      "language": "Python",
      "periods": [
       "daily"
@@ -479,8 +479,8 @@
    "name": "其他 / 未归类",
    "repo_count": 6,
    "share": 0.136,
-   "stars_period_total": 47336,
-   "avg_stars_period": 7889,
+   "stars_period_total": 47266,
+   "avg_stars_period": 7878,
    "languages": [
     "C",
     "Objective-C",
@@ -521,8 +521,8 @@
     },
     {
      "full_name": "XiaoYouChR/Ghost-Downloader-3",
-     "stars_period": 826,
-     "stars_total": 22561,
+     "stars_period": 771,
+     "stars_total": 23472,
      "language": "Python",
      "periods": [
       "daily"
@@ -541,8 +541,8 @@
     },
     {
      "full_name": "nginx/nginx",
-     "stars_period": 145,
-     "stars_total": 34112,
+     "stars_period": 130,
+     "stars_total": 34258,
      "language": "C",
      "periods": [
       "daily"
@@ -555,8 +555,8 @@
    "name": "LLM / 模型与推理",
    "repo_count": 5,
    "share": 0.114,
-   "stars_period_total": 52186,
-   "avg_stars_period": 10437,
+   "stars_period_total": 52039,
+   "avg_stars_period": 10408,
    "languages": [
     "C++",
     "Go",
@@ -596,8 +596,8 @@
     },
     {
      "full_name": "jingyaogong/minimind",
-     "stars_period": 696,
-     "stars_total": 74187,
+     "stars_period": 557,
+     "stars_total": 74778,
      "language": "Python",
      "periods": [
       "daily"
@@ -606,8 +606,8 @@
     },
     {
      "full_name": "openvinotoolkit/openvino",
-     "stars_period": 165,
-     "stars_total": 13425,
+     "stars_period": 157,
+     "stars_total": 13600,
      "language": "C++",
      "periods": [
       "daily"
@@ -620,8 +620,8 @@
    "name": "安全 / 逆向",
    "repo_count": 5,
    "share": 0.114,
-   "stars_period_total": 50862,
-   "avg_stars_period": 10172,
+   "stars_period_total": 50668,
+   "avg_stars_period": 10134,
    "languages": [
     "JavaScript",
     "Python",
@@ -652,8 +652,8 @@
     },
     {
      "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 1590,
-     "stars_total": 31274,
+     "stars_period": 1593,
+     "stars_total": 33071,
      "language": "Python",
      "periods": [
       "daily",
@@ -662,24 +662,24 @@
      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
     },
     {
-     "full_name": "mjmirza/app-store-compliance",
-     "stars_period": 569,
-     "stars_total": 10087,
-     "language": "Shell",
-     "periods": [
-      "daily"
-     ],
-     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and"
-    },
-    {
      "full_name": "toeverything/AFFiNE",
-     "stars_period": 489,
-     "stars_total": 81175,
+     "stars_period": 466,
+     "stars_total": 81713,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privac"
+    },
+    {
+     "full_name": "mjmirza/app-store-compliance",
+     "stars_period": 395,
+     "stars_total": 10571,
+     "language": "Shell",
+     "periods": [
+      "daily"
+     ],
+     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and"
     }
    ]
   },
@@ -687,8 +687,8 @@
    "name": "学习 / 知识管理",
    "repo_count": 5,
    "share": 0.114,
-   "stars_period_total": 25297,
-   "avg_stars_period": 5059,
+   "stars_period_total": 25302,
+   "avg_stars_period": 5060,
    "languages": [
     "Python",
     "TypeScript"
@@ -727,8 +727,8 @@
     },
     {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 814,
-     "stars_total": 214289,
+     "stars_period": 842,
+     "stars_total": 215334,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -737,8 +737,8 @@
     },
     {
      "full_name": "toeverything/AFFiNE",
-     "stars_period": 489,
-     "stars_total": 81175,
+     "stars_period": 466,
+     "stars_total": 81713,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -751,8 +751,8 @@
    "name": "后端 / 基础设施",
    "repo_count": 3,
    "share": 0.068,
-   "stars_period_total": 6199,
-   "avg_stars_period": 2066,
+   "stars_period_total": 6196,
+   "avg_stars_period": 2065,
    "languages": [
     "Python",
     "TypeScript"
@@ -783,8 +783,8 @@
     },
     {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 796,
-     "stars_total": 20057,
+     "stars_period": 793,
+     "stars_total": 20941,
      "language": "Python",
      "periods": [
       "daily"
