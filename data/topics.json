@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T06:30:57+08:00",
+ "generated_at": "2026-12-04T09:51:00+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
  "project_count": 44,
  "topics": [
@@ -7,8 +7,8 @@
    "name": "AI Agent / 编码助手",
    "repo_count": 33,
    "share": 0.75,
-   "stars_period_total": 243554,
-   "avg_stars_period": 7380,
+   "stars_period_total": 243423,
+   "avg_stars_period": 7376,
    "languages": [
     "CSS",
     "Go",
@@ -203,17 +203,6 @@
      "description": "Keep your coding agent up to date with the latest web best practices"
     },
     {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 1593,
-     "stars_total": 33071,
-     "language": "Python",
-     "periods": [
-      "daily",
-      "monthly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
-    },
-    {
      "full_name": "obsidianmd/obsidian-skills",
      "stars_period": 1465,
      "stars_total": 55030,
@@ -222,6 +211,17 @@
       "weekly"
      ],
      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+    },
+    {
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 1422,
+     "stars_total": 34506,
+     "language": "Python",
+     "periods": [
+      "daily",
+      "monthly"
+     ],
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
     },
     {
      "full_name": "backnotprop/plannotator",
@@ -275,19 +275,9 @@
      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
     },
     {
-     "full_name": "obra/superpowers",
-     "stars_period": 975,
-     "stars_total": 331374,
-     "language": "Shell",
-     "periods": [
-      "daily"
-     ],
-     "description": "An agentic skills framework & software development methodology that works."
-    },
-    {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 842,
-     "stars_total": 215334,
+     "stars_period": 966,
+     "stars_total": 216280,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -295,9 +285,19 @@
      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
     },
     {
+     "full_name": "obra/superpowers",
+     "stars_period": 904,
+     "stars_total": 332283,
+     "language": "Shell",
+     "periods": [
+      "daily"
+     ],
+     "description": "An agentic skills framework & software development methodology that works."
+    },
+    {
      "full_name": "cathrynlavery/diagram-design",
-     "stars_period": 807,
-     "stars_total": 77839,
+     "stars_period": 759,
+     "stars_total": 78608,
      "language": "HTML",
      "periods": [
       "daily"
@@ -306,8 +306,8 @@
     },
     {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 793,
-     "stars_total": 20941,
+     "stars_period": 694,
+     "stars_total": 21598,
      "language": "Python",
      "periods": [
       "daily"
@@ -316,8 +316,8 @@
     },
     {
      "full_name": "HKUDS/CLI-Anything",
-     "stars_period": 578,
-     "stars_total": 69926,
+     "stars_period": 585,
+     "stars_total": 70569,
      "language": "Python",
      "periods": [
       "daily"
@@ -326,8 +326,8 @@
     },
     {
      "full_name": "mjmirza/app-store-compliance",
-     "stars_period": 395,
-     "stars_total": 10571,
+     "stars_period": 402,
+     "stars_total": 10976,
      "language": "Shell",
      "periods": [
       "daily"
@@ -336,8 +336,8 @@
     },
     {
      "full_name": "Tracer-Cloud/opensre",
-     "stars_period": 303,
-     "stars_total": 17572,
+     "stars_period": 365,
+     "stars_total": 18038,
      "language": "Python",
      "periods": [
       "daily"
@@ -346,8 +346,8 @@
     },
     {
      "full_name": "cursor/plugins",
-     "stars_period": 232,
-     "stars_total": 21060,
+     "stars_period": 290,
+     "stars_total": 21383,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -360,8 +360,8 @@
    "name": "CLI / 开发者工具",
    "repo_count": 10,
    "share": 0.227,
-   "stars_period_total": 43688,
-   "avg_stars_period": 4369,
+   "stars_period_total": 43548,
+   "avg_stars_period": 4355,
    "languages": [
     "HTML",
     "Python",
@@ -445,8 +445,8 @@
     },
     {
      "full_name": "cathrynlavery/diagram-design",
-     "stars_period": 807,
-     "stars_total": 77839,
+     "stars_period": 759,
+     "stars_total": 78608,
      "language": "HTML",
      "periods": [
       "daily"
@@ -455,8 +455,8 @@
     },
     {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 793,
-     "stars_total": 20941,
+     "stars_period": 694,
+     "stars_total": 21598,
      "language": "Python",
      "periods": [
       "daily"
@@ -465,8 +465,8 @@
     },
     {
      "full_name": "HKUDS/CLI-Anything",
-     "stars_period": 578,
-     "stars_total": 69926,
+     "stars_period": 585,
+     "stars_total": 70569,
      "language": "Python",
      "periods": [
       "daily"
@@ -479,8 +479,8 @@
    "name": "其他 / 未归类",
    "repo_count": 6,
    "share": 0.136,
-   "stars_period_total": 47266,
-   "avg_stars_period": 7878,
+   "stars_period_total": 47317,
+   "avg_stars_period": 7886,
    "languages": [
     "C",
     "Objective-C",
@@ -521,8 +521,8 @@
     },
     {
      "full_name": "XiaoYouChR/Ghost-Downloader-3",
-     "stars_period": 771,
-     "stars_total": 23472,
+     "stars_period": 833,
+     "stars_total": 24299,
      "language": "Python",
      "periods": [
       "daily"
@@ -541,8 +541,8 @@
     },
     {
      "full_name": "nginx/nginx",
-     "stars_period": 130,
-     "stars_total": 34258,
+     "stars_period": 119,
+     "stars_total": 34360,
      "language": "C",
      "periods": [
       "daily"
@@ -555,8 +555,8 @@
    "name": "LLM / 模型与推理",
    "repo_count": 5,
    "share": 0.114,
-   "stars_period_total": 52039,
-   "avg_stars_period": 10408,
+   "stars_period_total": 51964,
+   "avg_stars_period": 10393,
    "languages": [
     "C++",
     "Go",
@@ -596,8 +596,8 @@
     },
     {
      "full_name": "jingyaogong/minimind",
-     "stars_period": 557,
-     "stars_total": 74778,
+     "stars_period": 513,
+     "stars_total": 75305,
      "language": "Python",
      "periods": [
       "daily"
@@ -606,8 +606,8 @@
     },
     {
      "full_name": "openvinotoolkit/openvino",
-     "stars_period": 157,
-     "stars_total": 13600,
+     "stars_period": 126,
+     "stars_total": 13750,
      "language": "C++",
      "periods": [
       "daily"
@@ -620,8 +620,8 @@
    "name": "安全 / 逆向",
    "repo_count": 5,
    "share": 0.114,
-   "stars_period_total": 50668,
-   "avg_stars_period": 10134,
+   "stars_period_total": 50484,
+   "avg_stars_period": 10097,
    "languages": [
     "JavaScript",
     "Python",
@@ -652,8 +652,8 @@
     },
     {
      "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 1593,
-     "stars_total": 33071,
+     "stars_period": 1422,
+     "stars_total": 34506,
      "language": "Python",
      "periods": [
       "daily",
@@ -663,8 +663,8 @@
     },
     {
      "full_name": "toeverything/AFFiNE",
-     "stars_period": 466,
-     "stars_total": 81713,
+     "stars_period": 446,
+     "stars_total": 82166,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -673,8 +673,8 @@
     },
     {
      "full_name": "mjmirza/app-store-compliance",
-     "stars_period": 395,
-     "stars_total": 10571,
+     "stars_period": 402,
+     "stars_total": 10976,
      "language": "Shell",
      "periods": [
       "daily"
@@ -687,8 +687,8 @@
    "name": "学习 / 知识管理",
    "repo_count": 5,
    "share": 0.114,
-   "stars_period_total": 25302,
-   "avg_stars_period": 5060,
+   "stars_period_total": 25406,
+   "avg_stars_period": 5081,
    "languages": [
     "Python",
     "TypeScript"
@@ -727,8 +727,8 @@
     },
     {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 842,
-     "stars_total": 215334,
+     "stars_period": 966,
+     "stars_total": 216280,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -737,8 +737,8 @@
     },
     {
      "full_name": "toeverything/AFFiNE",
-     "stars_period": 466,
-     "stars_total": 81713,
+     "stars_period": 446,
+     "stars_total": 82166,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -751,8 +751,8 @@
    "name": "后端 / 基础设施",
    "repo_count": 3,
    "share": 0.068,
-   "stars_period_total": 6196,
-   "avg_stars_period": 2065,
+   "stars_period_total": 6097,
+   "avg_stars_period": 2032,
    "languages": [
     "Python",
     "TypeScript"
@@ -783,8 +783,8 @@
     },
     {
      "full_name": "zhouxiaoka/autoclip",
-     "stars_period": 793,
-     "stars_total": 20941,
+     "stars_period": 694,
+     "stars_total": 21598,
      "language": "Python",
      "periods": [
       "daily"
