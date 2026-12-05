@@ -49,6 +49,31 @@
   "times_on_board": 1,
   "url": "https://github.com/Alishahryar1/free-claude-code"
  },
+ "BitterSecurity/Decepticon": {
+  "description": "Autonomous Hacking Agent for Red Team",
+  "first_seen": "2026-12-05",
+  "full_name": "BitterSecurity/Decepticon",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 28,
+    "stars_total": 7355
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/BitterSecurity/Decepticon"
+ },
  "ChromeDevTools/chrome-devtools-mcp": {
   "description": "Chrome DevTools for coding agents",
   "first_seen": "2026-11-16",
@@ -69,6 +94,13 @@
     "stars_total": 57665
    },
    {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 158,
+    "stars_total": 60729
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 11,
@@ -87,9 +119,9 @@
   "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-17",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 3
    },
    "weekly": {
     "last_date": "2026-11-30",
@@ -97,7 +129,7 @@
     "times": 2
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
  },
  "CopilotKit/OpenBot": {
@@ -452,6 +484,31 @@
   "times_on_board": 2,
   "url": "https://github.com/HKUDS/DeepTutor"
  },
+ "Infisical/infisical": {
+  "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "first_seen": "2026-12-05",
+  "full_name": "Infisical/infisical",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 66,
+    "stars_total": 31529
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Infisical/infisical"
+ },
  "Jakeschincariol/instagram-agent-skill": {
   "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
   "first_seen": "2026-12-01",
@@ -622,6 +679,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/QwenLM/qwen-code"
+ },
+ "TauricResearch/TradingAgents": {
+  "description": "TradingAgents: Towards Agentic Finance Research",
+  "first_seen": "2026-12-05",
+  "full_name": "TauricResearch/TradingAgents",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 215,
+    "stars_total": 125350
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/TauricResearch/TradingAgents"
  },
  "Tencent/LoopForge": {
   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
@@ -827,6 +909,31 @@
   },
   "times_on_board": 15,
   "url": "https://github.com/Tracer-Cloud/opensre"
+ },
+ "Universidade-Livre/ciencia-da-computacao": {
+  "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+  "first_seen": "2026-12-05",
+  "full_name": "Universidade-Livre/ciencia-da-computacao",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 59,
+    "stars_total": 21369
+   }
+  ],
+  "language": "-",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
   "description": "The only downloader you need. 下载器的集大成者。",
@@ -1187,6 +1294,31 @@
   "times_on_board": 5,
   "url": "https://github.com/alibaba/open-code-review"
  },
+ "andrewyng/openworker": {
+  "description": "",
+  "first_seen": "2026-12-05",
+  "full_name": "andrewyng/openworker",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 297,
+    "stars_total": 20571
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/andrewyng/openworker"
+ },
  "anomalyco/hex": {
   "description": "Local voice dictation for mac, windows and linux",
   "first_seen": "2026-11-11",
@@ -1495,6 +1627,31 @@
   "times_on_board": 7,
   "url": "https://github.com/backnotprop/plannotator"
  },
+ "bitcoin/bitcoin": {
+  "description": "Bitcoin Core integration/staging tree",
+  "first_seen": "2026-12-05",
+  "full_name": "bitcoin/bitcoin",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 49,
+    "stars_total": 91134
+   }
+  ],
+  "language": "C++",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/bitcoin/bitcoin"
+ },
  "cathrynlavery/diagram-design": {
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "first_seen": "2026-11-20",
@@ -1785,18 +1942,25 @@
     "rank": 14,
     "stars_period": 290,
     "stars_total": 21383
+   },
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 279,
+    "stars_total": 21746
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-05",
   "periods": {
    "daily": {
-    "last_date": "2026-12-04",
-    "streak": 17,
-    "times": 17
+    "last_date": "2026-12-05",
+    "streak": 18,
+    "times": 18
    }
   },
-  "times_on_board": 17,
+  "times_on_board": 18,
   "url": "https://github.com/cursor/plugins"
  },
  "debpalash/VoiceStudio": {
@@ -2814,6 +2978,13 @@
     "stars_total": 321392
    },
    {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 694,
+    "stars_total": 339872
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 3,
@@ -2825,9 +2996,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-11-11",
+    "last_date": "2026-12-05",
     "streak": 1,
-    "times": 1
+    "times": 2
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -2835,7 +3006,7 @@
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/mattpocock/skills"
  },
  "max-sixty/worktrunk": {
@@ -4019,6 +4190,31 @@
   "times_on_board": 2,
   "url": "https://github.com/ranxianglei/billion-context"
  },
+ "ravindu644/Droidspaces-OSS": {
+  "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+  "first_seen": "2026-12-05",
+  "full_name": "ravindu644/Droidspaces-OSS",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 135,
+    "stars_total": 3218
+   }
+  ],
+  "language": "Kotlin",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/ravindu644/Droidspaces-OSS"
+ },
  "shadcn/improve": {
   "description": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
   "first_seen": "2026-11-12",
@@ -4225,6 +4421,31 @@
   },
   "times_on_board": 3,
   "url": "https://github.com/thedotmack/claude-mem"
+ },
+ "thesysdev/openui": {
+  "description": "The Open Standard for Generative UI",
+  "first_seen": "2026-12-05",
+  "full_name": "thesysdev/openui",
+  "history": [
+   {
+    "date": "2026-12-05",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 231,
+    "stars_total": 17524
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-05",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-05",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/thesysdev/openui"
  },
  "toeverything/AFFiNE": {
   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",

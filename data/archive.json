@@ -1,15 +1,24 @@
 {
- "generated_at": "2026-12-04T09:51:00+08:00",
+ "generated_at": "2026-12-05T16:52:26+08:00",
  "summary": {
-  "repo_count": 90,
-  "index_rows": 421,
-  "snapshot_count": 28,
+  "repo_count": 98,
+  "index_rows": 432,
+  "snapshot_count": 29,
   "interpreted_count": 90,
   "first_date": "2026-11-11",
-  "latest_date": "2026-12-04",
-  "total_bytes": 151477
+  "latest_date": "2026-12-05",
+  "total_bytes": 154662
  },
  "snapshots": [
+  {
+   "date": "2026-12-05",
+   "period": "daily",
+   "count": 11,
+   "fetched_at": "2026-12-05T16:52:26+08:00",
+   "signals": null,
+   "bytes": 3185,
+   "path": "data/2026/2026-12-05-daily.json"
+  },
   {
    "date": "2026-12-04",
    "period": "daily",

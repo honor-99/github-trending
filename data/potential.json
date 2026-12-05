@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T09:51:00+08:00",
+ "generated_at": "2026-12-05T16:52:26+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 39,
- "excluded_count": 5,
+ "candidate_count": 33,
+ "excluded_count": 8,
  "items": [
   {
    "full_name": "kajisho5/ffmpeg-skill",
@@ -91,7 +91,6 @@
    "language": "TypeScript",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "periods": [
-    "daily",
     "monthly",
     "weekly"
    ],
@@ -101,6 +100,24 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 14,279 star，向上空间大",
     "连续 2 期在榜，热度不是一次性",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "elementalsouls/Claude-BugHunter",
+   "score": 82.7,
+   "stars_period": 24242,
+   "stars_total": 30148,
+   "growth": 4.1046,
+   "language": "Python",
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +24,242 star，相当于存量的 410.5%",
+    "刚进榜单，还没被反复曝光",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
@@ -138,25 +155,6 @@
     "本期 +1,662 star，相当于存量的 16.5%",
     "刚进榜单，还没被反复曝光",
     "体量仅 11,765 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性"
-   ]
-  },
-  {
-   "full_name": "tradermonty/claude-trading-skills",
-   "score": 73.7,
-   "stars_period": 1220,
-   "stars_total": 9047,
-   "growth": 0.1559,
-   "language": "Python",
-   "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-   "periods": [
-    "weekly"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +1,220 star，相当于存量的 15.6%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 9,047 star，向上空间大",
     "连续 2 期在榜，热度不是一次性"
    ]
   }

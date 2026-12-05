@@ -1,0 +1,109 @@
+{
+ "period": "daily",
+ "lang": null,
+ "date": "2026-12-05",
+ "fetched_at": "2026-12-05T16:52:26+08:00",
+ "source": "https://github.com/trending?since=daily",
+ "count": 11,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "mattpocock/skills",
+   "stars_period": 694,
+   "stars_total": 339872,
+   "language": "Shell",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  {
+   "rank": 2,
+   "full_name": "andrewyng/openworker",
+   "stars_period": 297,
+   "stars_total": 20571,
+   "language": "Python",
+   "url": "https://github.com/andrewyng/openworker",
+   "description": ""
+  },
+  {
+   "rank": 3,
+   "full_name": "cursor/plugins",
+   "stars_period": 279,
+   "stars_total": 21746,
+   "language": "TypeScript",
+   "url": "https://github.com/cursor/plugins",
+   "description": "Cursor plugin specification and official plugins"
+  },
+  {
+   "rank": 4,
+   "full_name": "thesysdev/openui",
+   "stars_period": 231,
+   "stars_total": 17524,
+   "language": "TypeScript",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI"
+  },
+  {
+   "rank": 5,
+   "full_name": "TauricResearch/TradingAgents",
+   "stars_period": 215,
+   "stars_total": 125350,
+   "language": "TypeScript",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "description": "TradingAgents: Towards Agentic Finance Research"
+  },
+  {
+   "rank": 6,
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars_period": 158,
+   "stars_total": 60729,
+   "language": "TypeScript",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools for coding agents"
+  },
+  {
+   "rank": 7,
+   "full_name": "ravindu644/Droidspaces-OSS",
+   "stars_period": 135,
+   "stars_total": 3218,
+   "language": "Kotlin",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+  },
+  {
+   "rank": 8,
+   "full_name": "Infisical/infisical",
+   "stars_period": 66,
+   "stars_total": 31529,
+   "language": "TypeScript",
+   "url": "https://github.com/Infisical/infisical",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+  },
+  {
+   "rank": 9,
+   "full_name": "Universidade-Livre/ciencia-da-computacao",
+   "stars_period": 59,
+   "stars_total": 21369,
+   "language": "-",
+   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+   "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!"
+  },
+  {
+   "rank": 10,
+   "full_name": "bitcoin/bitcoin",
+   "stars_period": 49,
+   "stars_total": 91134,
+   "language": "C++",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "description": "Bitcoin Core integration/staging tree"
+  },
+  {
+   "rank": 11,
+   "full_name": "BitterSecurity/Decepticon",
+   "stars_period": 28,
+   "stars_total": 7355,
+   "language": "Python",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team"
+  }
+ ]
+}
