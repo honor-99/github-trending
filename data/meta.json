@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-05T16:52:26+08:00",
+ "generated_at": "2026-12-06T16:38:11+08:00",
  "periods": {
   "daily": {
    "period": "daily",
    "label": "日榜",
-   "date": "2026-12-05",
-   "prev_date": "2026-12-04",
-   "fetched_at": "2026-12-05T16:52:26+08:00",
+   "date": "2026-12-06",
+   "prev_date": "2026-12-05",
+   "fetched_at": "2026-12-06T16:38:11+08:00",
    "source": "https://github.com/trending?since=daily",
-   "count": 11,
+   "count": 14,
    "signals": {
-    "total": 11,
-    "new": 10,
-    "continued": 1,
-    "dropped": 15
+    "total": 14,
+    "new": 8,
+    "continued": 6,
+    "dropped": 5
    },
    "items": [
     {
      "rank": 1,
-     "full_name": "mattpocock/skills",
-     "stars_period": 694,
-     "stars_total": 339872,
-     "language": "Shell",
-     "url": "https://github.com/mattpocock/skills",
-     "description": "Skills for Real Engineers. Straight from my .agents directory.",
+     "full_name": "VoltAgent/awesome-design-md",
+     "stars_period": 1600,
+     "stars_total": 135217,
+     "language": "-",
+     "url": "https://github.com/VoltAgent/awesome-design-md",
+     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
      "streak": 1,
      "status": "new",
      "prev_rank": null,
@@ -31,38 +31,38 @@
     },
     {
      "rank": 2,
-     "full_name": "andrewyng/openworker",
-     "stars_period": 297,
-     "stars_total": 20571,
-     "language": "Python",
-     "url": "https://github.com/andrewyng/openworker",
-     "description": "",
-     "streak": 1,
-     "status": "new",
-     "prev_rank": null,
-     "rank_change": null
+     "full_name": "mattpocock/skills",
+     "stars_period": 1125,
+     "stars_total": 340765,
+     "language": "Shell",
+     "url": "https://github.com/mattpocock/skills",
+     "description": "Skills for Real Engineers. Straight from my .agents directory.",
+     "streak": 2,
+     "status": "continued",
+     "prev_rank": 1,
+     "rank_change": -1
     },
     {
      "rank": 3,
-     "full_name": "cursor/plugins",
-     "stars_period": 279,
-     "stars_total": 21746,
-     "language": "TypeScript",
-     "url": "https://github.com/cursor/plugins",
-     "description": "Cursor plugin specification and official plugins",
-     "streak": 18,
-     "status": "continued",
-     "prev_rank": 14,
-     "rank_change": 11
-    },
-    {
-     "rank": 4,
      "full_name": "thesysdev/openui",
-     "stars_period": 231,
-     "stars_total": 17524,
+     "stars_period": 964,
+     "stars_total": 18554,
      "language": "TypeScript",
      "url": "https://github.com/thesysdev/openui",
      "description": "The Open Standard for Generative UI",
+     "streak": 2,
+     "status": "continued",
+     "prev_rank": 4,
+     "rank_change": 1
+    },
+    {
+     "rank": 4,
+     "full_name": "Niko1221/Strata",
+     "stars_period": 804,
+     "stars_total": 52386,
+     "language": "C++",
+     "url": "https://github.com/Niko1221/Strata",
+     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
      "streak": 1,
      "status": "new",
      "prev_rank": null,
@@ -70,25 +70,25 @@
     },
     {
      "rank": 5,
-     "full_name": "TauricResearch/TradingAgents",
-     "stars_period": 215,
-     "stars_total": 125350,
+     "full_name": "Infisical/infisical",
+     "stars_period": 499,
+     "stars_total": 32175,
      "language": "TypeScript",
-     "url": "https://github.com/TauricResearch/TradingAgents",
-     "description": "TradingAgents: Towards Agentic Finance Research",
-     "streak": 1,
-     "status": "new",
-     "prev_rank": null,
-     "rank_change": null
+     "url": "https://github.com/Infisical/infisical",
+     "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+     "streak": 2,
+     "status": "continued",
+     "prev_rank": 8,
+     "rank_change": 3
     },
     {
      "rank": 6,
-     "full_name": "ChromeDevTools/chrome-devtools-mcp",
-     "stars_period": 158,
-     "stars_total": 60729,
-     "language": "TypeScript",
-     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-     "description": "Chrome DevTools for coding agents",
+     "full_name": "Alishahryar1/free-claude-code",
+     "stars_period": 397,
+     "stars_total": 77544,
+     "language": "Python",
+     "url": "https://github.com/Alishahryar1/free-claude-code",
+     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
      "streak": 1,
      "status": "new",
      "prev_rank": null,
@@ -96,51 +96,51 @@
     },
     {
      "rank": 7,
-     "full_name": "ravindu644/Droidspaces-OSS",
-     "stars_period": 135,
-     "stars_total": 3218,
-     "language": "Kotlin",
-     "url": "https://github.com/ravindu644/Droidspaces-OSS",
-     "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-     "streak": 1,
-     "status": "new",
-     "prev_rank": null,
-     "rank_change": null
+     "full_name": "ChromeDevTools/chrome-devtools-mcp",
+     "stars_period": 345,
+     "stars_total": 61111,
+     "language": "TypeScript",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "description": "Chrome DevTools for coding agents",
+     "streak": 2,
+     "status": "continued",
+     "prev_rank": 6,
+     "rank_change": -1
     },
     {
      "rank": 8,
-     "full_name": "Infisical/infisical",
-     "stars_period": 66,
-     "stars_total": 31529,
-     "language": "TypeScript",
-     "url": "https://github.com/Infisical/infisical",
-     "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-     "streak": 1,
-     "status": "new",
-     "prev_rank": null,
-     "rank_change": null
-    },
-    {
-     "rank": 9,
-     "full_name": "Universidade-Livre/ciencia-da-computacao",
-     "stars_period": 59,
-     "stars_total": 21369,
-     "language": "-",
-     "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-     "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-     "streak": 1,
-     "status": "new",
-     "prev_rank": null,
-     "rank_change": null
-    },
-    {
-     "rank": 10,
      "full_name": "bitcoin/bitcoin",
-     "stars_period": 49,
-     "stars_total": 91134,
+     "stars_period": 307,
+     "stars_total": 91381,
      "language": "C++",
      "url": "https://github.com/bitcoin/bitcoin",
      "description": "Bitcoin Core integration/staging tree",
+     "streak": 2,
+     "status": "continued",
+     "prev_rank": 10,
+     "rank_change": 2
+    },
+    {
+     "rank": 9,
+     "full_name": "cursor/plugins",
+     "stars_period": 274,
+     "stars_total": 21987,
+     "language": "TypeScript",
+     "url": "https://github.com/cursor/plugins",
+     "description": "Cursor plugin specification and official plugins",
+     "streak": 19,
+     "status": "continued",
+     "prev_rank": 3,
+     "rank_change": -6
+    },
+    {
+     "rank": 10,
+     "full_name": "unslothai/unsloth",
+     "stars_period": 181,
+     "stars_total": 81361,
+     "language": "Python",
+     "url": "https://github.com/unslothai/unsloth",
+     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
      "streak": 1,
      "status": "new",
      "prev_rank": null,
@@ -148,12 +148,51 @@
     },
     {
      "rank": 11,
-     "full_name": "BitterSecurity/Decepticon",
-     "stars_period": 28,
-     "stars_total": 7355,
+     "full_name": "ggml-org/llama.cpp",
+     "stars_period": 173,
+     "stars_total": 137762,
+     "language": "C++",
+     "url": "https://github.com/ggml-org/llama.cpp",
+     "description": "LLM inference in C/C++",
+     "streak": 1,
+     "status": "new",
+     "prev_rank": null,
+     "rank_change": null
+    },
+    {
+     "rank": 12,
+     "full_name": "ArnasDon/wacrm",
+     "stars_period": 167,
+     "stars_total": 3359,
+     "language": "TypeScript",
+     "url": "https://github.com/ArnasDon/wacrm",
+     "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+     "streak": 1,
+     "status": "new",
+     "prev_rank": null,
+     "rank_change": null
+    },
+    {
+     "rank": 13,
+     "full_name": "jundot/omlx",
+     "stars_period": 81,
+     "stars_total": 24569,
      "language": "Python",
-     "url": "https://github.com/BitterSecurity/Decepticon",
-     "description": "Autonomous Hacking Agent for Red Team",
+     "url": "https://github.com/jundot/omlx",
+     "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+     "streak": 1,
+     "status": "new",
+     "prev_rank": null,
+     "rank_change": null
+    },
+    {
+     "rank": 14,
+     "full_name": "figma/mcp-server-guide",
+     "stars_period": 14,
+     "stars_total": 2455,
+     "language": "Python",
+     "url": "https://github.com/figma/mcp-server-guide",
+     "description": "A guide on how to use the Figma MCP server",
      "streak": 1,
      "status": "new",
      "prev_rank": null,
@@ -162,112 +201,42 @@
    ],
    "dropped": [
     {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "last_rank": 1,
-     "last_stars_total": 34506,
-     "language": "Python",
-     "url": "https://github.com/elementalsouls/Claude-BugHunter"
-    },
-    {
-     "full_name": "firecrawl/firecrawl",
+     "full_name": "andrewyng/openworker",
      "last_rank": 2,
-     "last_stars_total": 216280,
-     "language": "TypeScript",
-     "url": "https://github.com/firecrawl/firecrawl"
-    },
-    {
-     "full_name": "obra/superpowers",
-     "last_rank": 3,
-     "last_stars_total": 332283,
-     "language": "Shell",
-     "url": "https://github.com/obra/superpowers"
-    },
-    {
-     "full_name": "XiaoYouChR/Ghost-Downloader-3",
-     "last_rank": 4,
-     "last_stars_total": 24299,
+     "last_stars_total": 20571,
      "language": "Python",
-     "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+     "url": "https://github.com/andrewyng/openworker"
     },
     {
-     "full_name": "cathrynlavery/diagram-design",
+     "full_name": "TauricResearch/TradingAgents",
      "last_rank": 5,
-     "last_stars_total": 78608,
-     "language": "HTML",
-     "url": "https://github.com/cathrynlavery/diagram-design"
+     "last_stars_total": 125350,
+     "language": "TypeScript",
+     "url": "https://github.com/TauricResearch/TradingAgents"
     },
     {
-     "full_name": "zhouxiaoka/autoclip",
-     "last_rank": 6,
-     "last_stars_total": 21598,
-     "language": "Python",
-     "url": "https://github.com/zhouxiaoka/autoclip"
-    },
-    {
-     "full_name": "mvanhorn/last30days-skill",
+     "full_name": "ravindu644/Droidspaces-OSS",
      "last_rank": 7,
-     "last_stars_total": 80256,
-     "language": "Python",
-     "url": "https://github.com/mvanhorn/last30days-skill"
+     "last_stars_total": 3218,
+     "language": "Kotlin",
+     "url": "https://github.com/ravindu644/Droidspaces-OSS"
     },
     {
-     "full_name": "HKUDS/CLI-Anything",
-     "last_rank": 8,
-     "last_stars_total": 70569,
-     "language": "Python",
-     "url": "https://github.com/HKUDS/CLI-Anything"
-    },
-    {
-     "full_name": "jingyaogong/minimind",
+     "full_name": "Universidade-Livre/ciencia-da-computacao",
      "last_rank": 9,
-     "last_stars_total": 75305,
-     "language": "Python",
-     "url": "https://github.com/jingyaogong/minimind"
+     "last_stars_total": 21369,
+     "language": "-",
+     "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
     },
     {
-     "full_name": "google-labs-code/stitch-skills",
-     "last_rank": 10,
-     "last_stars_total": 16148,
-     "language": "TypeScript",
-     "url": "https://github.com/google-labs-code/stitch-skills"
-    },
-    {
-     "full_name": "toeverything/AFFiNE",
+     "full_name": "BitterSecurity/Decepticon",
      "last_rank": 11,
-     "last_stars_total": 82166,
-     "language": "TypeScript",
-     "url": "https://github.com/toeverything/AFFiNE"
-    },
-    {
-     "full_name": "mjmirza/app-store-compliance",
-     "last_rank": 12,
-     "last_stars_total": 10976,
-     "language": "Shell",
-     "url": "https://github.com/mjmirza/app-store-compliance"
-    },
-    {
-     "full_name": "Tracer-Cloud/opensre",
-     "last_rank": 13,
-     "last_stars_total": 18038,
+     "last_stars_total": 7355,
      "language": "Python",
-     "url": "https://github.com/Tracer-Cloud/opensre"
-    },
-    {
-     "full_name": "openvinotoolkit/openvino",
-     "last_rank": 15,
-     "last_stars_total": 13750,
-     "language": "C++",
-     "url": "https://github.com/openvinotoolkit/openvino"
-    },
-    {
-     "full_name": "nginx/nginx",
-     "last_rank": 16,
-     "last_stars_total": 34360,
-     "language": "C",
-     "url": "https://github.com/nginx/nginx"
+     "url": "https://github.com/BitterSecurity/Decepticon"
     }
    ],
-   "snapshot_count": 23,
+   "snapshot_count": 24,
    "first_snapshot": "2026-11-11"
   },
   "monthly": {
@@ -803,6 +772,6 @@
    "first_snapshot": "2026-11-11"
   }
  },
- "repo_count": 98,
- "index_rows": 432
+ "repo_count": 104,
+ "index_rows": 446
 }

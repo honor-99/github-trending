@@ -35,19 +35,51 @@
     "rank": 6,
     "stars_period": 415,
     "stars_total": 69269
+   },
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 397,
+    "stars_total": 77544
    }
   ],
   "language": "Python",
-  "last_seen": "2026-11-13",
+  "last_seen": "2026-12-06",
   "periods": {
    "daily": {
-    "last_date": "2026-11-13",
+    "last_date": "2026-12-06",
+    "streak": 1,
+    "times": 2
+   }
+  },
+  "times_on_board": 2,
+  "url": "https://github.com/Alishahryar1/free-claude-code"
+ },
+ "ArnasDon/wacrm": {
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "first_seen": "2026-12-06",
+  "full_name": "ArnasDon/wacrm",
+  "history": [
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 167,
+    "stars_total": 3359
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-06",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-06",
     "streak": 1,
     "times": 1
    }
   },
   "times_on_board": 1,
-  "url": "https://github.com/Alishahryar1/free-claude-code"
+  "url": "https://github.com/ArnasDon/wacrm"
  },
  "BitterSecurity/Decepticon": {
   "description": "Autonomous Hacking Agent for Red Team",
@@ -101,6 +133,13 @@
     "stars_total": 60729
    },
    {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 345,
+    "stars_total": 61111
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 11,
@@ -119,9 +158,9 @@
   "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-12-05",
-    "streak": 1,
-    "times": 3
+    "last_date": "2026-12-06",
+    "streak": 2,
+    "times": 4
    },
    "weekly": {
     "last_date": "2026-11-30",
@@ -129,7 +168,7 @@
     "times": 2
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
  },
  "CopilotKit/OpenBot": {
@@ -495,18 +534,25 @@
     "rank": 8,
     "stars_period": 66,
     "stars_total": 31529
+   },
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 499,
+    "stars_total": 32175
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "periods": {
    "daily": {
-    "last_date": "2026-12-05",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-06",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/Infisical/infisical"
  },
  "Jakeschincariol/instagram-agent-skill": {
@@ -622,6 +668,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/NationalSecurityAgency/ghidra"
+ },
+ "Niko1221/Strata": {
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "first_seen": "2026-12-06",
+  "full_name": "Niko1221/Strata",
+  "history": [
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 804,
+    "stars_total": 52386
+   }
+  ],
+  "language": "C++",
+  "last_seen": "2026-12-06",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-06",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Niko1221/Strata"
  },
  "Nutlope/hallmark": {
   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
@@ -934,6 +1005,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+ },
+ "VoltAgent/awesome-design-md": {
+  "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+  "first_seen": "2026-12-06",
+  "full_name": "VoltAgent/awesome-design-md",
+  "history": [
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1600,
+    "stars_total": 135217
+   }
+  ],
+  "language": "-",
+  "last_seen": "2026-12-06",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-06",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/VoltAgent/awesome-design-md"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
   "description": "The only downloader you need. 下载器的集大成者。",
@@ -1638,18 +1734,25 @@
     "rank": 10,
     "stars_period": 49,
     "stars_total": 91134
+   },
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 307,
+    "stars_total": 91381
    }
   ],
   "language": "C++",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "periods": {
    "daily": {
-    "last_date": "2026-12-05",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-06",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/bitcoin/bitcoin"
  },
  "cathrynlavery/diagram-design": {
@@ -1949,18 +2052,25 @@
     "rank": 3,
     "stars_period": 279,
     "stars_total": 21746
+   },
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 274,
+    "stars_total": 21987
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "periods": {
    "daily": {
-    "last_date": "2026-12-05",
-    "streak": 18,
-    "times": 18
+    "last_date": "2026-12-06",
+    "streak": 19,
+    "times": 19
    }
   },
-  "times_on_board": 18,
+  "times_on_board": 19,
   "url": "https://github.com/cursor/plugins"
  },
  "debpalash/VoiceStudio": {
@@ -2195,6 +2305,31 @@
   "times_on_board": 18,
   "url": "https://github.com/elementalsouls/Claude-BugHunter"
  },
+ "figma/mcp-server-guide": {
+  "description": "A guide on how to use the Figma MCP server",
+  "first_seen": "2026-12-06",
+  "full_name": "figma/mcp-server-guide",
+  "history": [
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 14,
+    "stars_total": 2455
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-06",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-06",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/figma/mcp-server-guide"
+ },
  "firecrawl/firecrawl": {
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "first_seen": "2026-11-20",
@@ -2393,18 +2528,25 @@
     "rank": 9,
     "stars_period": 176,
     "stars_total": 134539
+   },
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 173,
+    "stars_total": 137762
    }
   ],
   "language": "C++",
-  "last_seen": "2026-11-13",
+  "last_seen": "2026-12-06",
   "periods": {
    "daily": {
-    "last_date": "2026-11-13",
+    "last_date": "2026-12-06",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/ggml-org/llama.cpp"
  },
  "google-deepmind/mujoco": {
@@ -2909,6 +3051,31 @@
   "times_on_board": 1,
   "url": "https://github.com/jquery/jquery"
  },
+ "jundot/omlx": {
+  "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+  "first_seen": "2026-12-06",
+  "full_name": "jundot/omlx",
+  "history": [
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 81,
+    "stars_total": 24569
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-06",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-06",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/jundot/omlx"
+ },
  "kajisho5/ffmpeg-skill": {
   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "first_seen": "2026-11-17",
@@ -2985,6 +3152,13 @@
     "stars_total": 339872
    },
    {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1125,
+    "stars_total": 340765
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 3,
@@ -2996,9 +3170,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-05",
-    "streak": 1,
-    "times": 2
+    "last_date": "2026-12-06",
+    "streak": 2,
+    "times": 3
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -3006,7 +3180,7 @@
     "times": 1
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/mattpocock/skills"
  },
  "max-sixty/worktrunk": {
@@ -4433,18 +4607,25 @@
     "rank": 4,
     "stars_period": 231,
     "stars_total": 17524
+   },
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 964,
+    "stars_total": 18554
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "periods": {
    "daily": {
-    "last_date": "2026-12-05",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-06",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/thesysdev/openui"
  },
  "toeverything/AFFiNE": {
@@ -4645,6 +4826,31 @@
   },
   "times_on_board": 4,
   "url": "https://github.com/tradermonty/claude-trading-skills"
+ },
+ "unslothai/unsloth": {
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "first_seen": "2026-12-06",
+  "full_name": "unslothai/unsloth",
+  "history": [
+   {
+    "date": "2026-12-06",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 181,
+    "stars_total": 81361
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-06",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-06",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/unslothai/unsloth"
  },
  "vercel-labs/agent-browser": {
   "description": "Browser automation CLI for AI agents",
