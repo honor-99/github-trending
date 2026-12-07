@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-06T16:38:11+08:00",
+ "generated_at": "2026-12-07T17:34:58+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 44,
+ "project_count": 42,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 31,
-   "share": 0.705,
-   "stars_period_total": 264471,
-   "avg_stars_period": 8531,
+   "repo_count": 27,
+   "share": 0.643,
+   "stars_period_total": 283714,
+   "avg_stars_period": 10508,
    "languages": [
     "-",
     "CSS",
     "Go",
+    "HTML",
     "JavaScript",
-    "Python",
-    "Rust"
+    "Python"
    ],
    "repos": [
     {
@@ -37,16 +37,6 @@
       "monthly"
      ],
      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 24242,
-     "stars_total": 30148,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
     },
     {
      "full_name": "pbakaus/impeccable",
@@ -99,6 +89,16 @@
      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
     },
     {
+     "full_name": "stablyai/orca",
+     "stars_period": 15240,
+     "stars_total": 161763,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
      "full_name": "thedotmack/claude-mem",
      "stars_period": 14470,
      "stars_total": 120912,
@@ -129,6 +129,27 @@
      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
     },
     {
+     "full_name": "kajisho5/ffmpeg-skill",
+     "stars_period": 8776,
+     "stars_total": 13029,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
+    },
+    {
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 7983,
+     "stars_total": 36081,
+     "language": "Python",
+     "periods": [
+      "monthly",
+      "weekly"
+     ],
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+    },
+    {
      "full_name": "Jakeschincariol/instagram-agent-skill",
      "stars_period": 6570,
      "stars_total": 10698,
@@ -139,30 +160,69 @@
      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
     },
     {
-     "full_name": "mvanhorn/last30days-skill",
-     "stars_period": 4898,
-     "stars_total": 77464,
-     "language": "Python",
+     "full_name": "backnotprop/plannotator",
+     "stars_period": 6094,
+     "stars_total": 15876,
+     "language": "TypeScript",
      "periods": [
-      "weekly"
+      "monthly"
      ],
-     "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
     },
     {
-     "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 3016,
-     "stars_total": 12645,
-     "language": "Python",
+     "full_name": "VoltAgent/awesome-design-md",
+     "stars_period": 5939,
+     "stars_total": 136269,
+     "language": "-",
      "periods": [
-      "monthly",
       "weekly"
      ],
-     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
+     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+     "full_name": "obra/superpowers",
+     "stars_period": 5642,
+     "stars_total": 334140,
+     "language": "Shell",
+     "periods": [
+      "weekly"
+     ],
+     "description": "An agentic skills framework & software development methodology that works."
+    },
+    {
+     "full_name": "cathrynlavery/diagram-design",
+     "stars_period": 4658,
+     "stars_total": 80098,
+     "language": "HTML",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. "
+    },
+    {
+     "full_name": "mvanhorn/last30days-skill",
+     "stars_period": 4233,
+     "stars_total": 81642,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+    },
+    {
+     "full_name": "zhouxiaoka/autoclip",
+     "stars_period": 4162,
+     "stars_total": 22845,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和"
     },
     {
      "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 2387,
-     "stars_total": 14279,
+     "stars_period": 2853,
+     "stars_total": 17071,
      "language": "TypeScript",
      "periods": [
       "monthly",
@@ -171,120 +231,29 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
-     "full_name": "n8n-io/nod",
-     "stars_period": 2065,
-     "stars_total": 5240,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on you"
-    },
-    {
-     "full_name": "alibaba/open-code-review",
-     "stars_period": 1958,
-     "stars_total": 57235,
-     "language": "Go",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
-    },
-    {
-     "full_name": "meta/astryx",
-     "stars_period": 1803,
-     "stars_total": 33870,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "An open source design system that's fully customizable and agent ready"
-    },
-    {
-     "full_name": "GoogleChrome/modern-web-guidance-src",
-     "stars_period": 1662,
-     "stars_total": 11765,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Keep your coding agent up to date with the latest web best practices"
-    },
-    {
-     "full_name": "VoltAgent/awesome-design-md",
-     "stars_period": 1600,
-     "stars_total": 135217,
-     "language": "-",
-     "periods": [
-      "daily"
-     ],
-     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
-    },
-    {
-     "full_name": "obsidianmd/obsidian-skills",
-     "stars_period": 1465,
-     "stars_total": 55030,
-     "language": "Shell",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
-    },
-    {
-     "full_name": "backnotprop/plannotator",
-     "stars_period": 1370,
-     "stars_total": 15695,
-     "language": "TypeScript",
-     "periods": [
-      "monthly",
-      "weekly"
-     ],
-     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
-    },
-    {
-     "full_name": "tradermonty/claude-trading-skills",
-     "stars_period": 1220,
-     "stars_total": 9047,
+     "full_name": "RinDig/icm-architect",
+     "stars_period": 2723,
+     "stars_total": 7779,
      "language": "Python",
      "periods": [
-      "weekly"
-     ],
-     "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
-    },
-    {
-     "full_name": "mattpocock/skills",
-     "stars_period": 1125,
-     "stars_total": 340765,
-     "language": "Shell",
-     "periods": [
       "daily"
      ],
-     "description": "Skills for Real Engineers. Straight from my .agents directory."
+     "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
     },
     {
-     "full_name": "dream-num/univer",
-     "stars_period": 1068,
-     "stars_total": 32144,
+     "full_name": "cursor/plugins",
+     "stars_period": 1798,
+     "stars_total": 22197,
      "language": "TypeScript",
      "periods": [
       "weekly"
      ],
-     "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Buil"
-    },
-    {
-     "full_name": "ag-ui-protocol/ag-ui",
-     "stars_period": 1035,
-     "stars_total": 22164,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
+     "description": "Cursor plugin specification and official plugins"
     },
     {
      "full_name": "Infisical/infisical",
-     "stars_period": 499,
-     "stars_total": 32175,
+     "stars_period": 702,
+     "stars_total": 32792,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -292,56 +261,46 @@
      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
     },
     {
-     "full_name": "Alishahryar1/free-claude-code",
-     "stars_period": 397,
-     "stars_total": 77544,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and n"
-    },
-    {
      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-     "stars_period": 345,
-     "stars_total": 61111,
+     "stars_period": 405,
+     "stars_total": 61545,
      "language": "TypeScript",
      "periods": [
-      "daily",
-      "weekly"
+      "daily"
      ],
      "description": "Chrome DevTools for coding agents"
     },
     {
-     "full_name": "cursor/plugins",
-     "stars_period": 274,
-     "stars_total": 21987,
+     "full_name": "yc-software/qm",
+     "stars_period": 405,
+     "stars_total": 16463,
      "language": "TypeScript",
      "periods": [
-      "daily"
+      "weekly"
      ],
-     "description": "Cursor plugin specification and official plugins"
+     "description": "Multiplayer agent harness for teams"
     },
     {
-     "full_name": "figma/mcp-server-guide",
-     "stars_period": 14,
-     "stars_total": 2455,
+     "full_name": "BitterSecurity/Decepticon",
+     "stars_period": 73,
+     "stars_total": 8132,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "A guide on how to use the Figma MCP server"
+     "description": "Autonomous Hacking Agent for Red Team"
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 9,
-   "share": 0.205,
-   "stars_period_total": 41995,
-   "avg_stars_period": 4666,
+   "repo_count": 11,
+   "share": 0.262,
+   "stars_period_total": 64616,
+   "avg_stars_period": 5874,
    "languages": [
     "C++",
+    "HTML",
     "Python",
     "Rust",
     "TypeScript"
@@ -368,6 +327,16 @@
      "description": "Browser automation CLI for AI agents"
     },
     {
+     "full_name": "kajisho5/ffmpeg-skill",
+     "stars_period": 8776,
+     "stars_total": 13029,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
+    },
+    {
      "full_name": "Jakeschincariol/instagram-agent-skill",
      "stars_period": 6570,
      "stars_total": 10698,
@@ -378,20 +347,39 @@
      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
     },
     {
-     "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 3016,
-     "stars_total": 12645,
-     "language": "Python",
+     "full_name": "backnotprop/plannotator",
+     "stars_period": 6094,
+     "stars_total": 15876,
+     "language": "TypeScript",
      "periods": [
-      "monthly",
+      "monthly"
+     ],
+     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
+    },
+    {
+     "full_name": "cathrynlavery/diagram-design",
+     "stars_period": 4658,
+     "stars_total": 80098,
+     "language": "HTML",
+     "periods": [
       "weekly"
      ],
-     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
+     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. "
+    },
+    {
+     "full_name": "zhouxiaoka/autoclip",
+     "stars_period": 4162,
+     "stars_total": 22845,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和"
     },
     {
      "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 2387,
-     "stars_total": 14279,
+     "stars_period": 2853,
+     "stars_total": 17071,
      "language": "TypeScript",
      "periods": [
       "monthly",
@@ -400,20 +388,19 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
-     "full_name": "backnotprop/plannotator",
-     "stars_period": 1370,
-     "stars_total": 15695,
-     "language": "TypeScript",
+     "full_name": "kunkundi/crossdesk",
+     "stars_period": 2822,
+     "stars_total": 12233,
+     "language": "C++",
      "periods": [
-      "monthly",
       "weekly"
      ],
-     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
+     "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
      "full_name": "Niko1221/Strata",
-     "stars_period": 804,
-     "stars_total": 52386,
+     "stars_period": 1170,
+     "stars_total": 55155,
      "language": "C++",
      "periods": [
       "daily"
@@ -421,37 +408,112 @@
      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
     },
     {
-     "full_name": "Alishahryar1/free-claude-code",
-     "stars_period": 397,
-     "stars_total": 77544,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and n"
-    },
-    {
      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-     "stars_period": 345,
-     "stars_total": 61111,
+     "stars_period": 405,
+     "stars_total": 61545,
      "language": "TypeScript",
      "periods": [
-      "daily",
-      "weekly"
+      "daily"
      ],
      "description": "Chrome DevTools for coding agents"
     }
    ]
   },
   {
-   "name": "LLM / 模型与推理",
+   "name": "其他 / 未归类",
    "repo_count": 7,
-   "share": 0.159,
-   "stars_period_total": 52564,
-   "avg_stars_period": 7509,
+   "share": 0.167,
+   "stars_period_total": 49689,
+   "avg_stars_period": 7098,
    "languages": [
     "C++",
-    "Go",
+    "Lean",
+    "Python",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "sherlock-project/sherlock",
+     "stars_period": 24620,
+     "stars_total": 119656,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Hunt down social media accounts by username across social networks"
+    },
+    {
+     "full_name": "milind-soni/OpenMausBot",
+     "stars_period": 20304,
+     "stars_total": 29366,
+     "language": "TypeScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Open-source Grok Bot alternative with a virtual machine that bots can use"
+    },
+    {
+     "full_name": "p-e-w/heretic",
+     "stars_period": 2057,
+     "stars_total": 46159,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+    },
+    {
+     "full_name": "thesysdev/openui",
+     "stars_period": 1056,
+     "stars_total": 19872,
+     "language": "TypeScript",
+     "periods": [
+      "daily",
+      "weekly"
+     ],
+     "description": "The Open Standard for Generative UI"
+    },
+    {
+     "full_name": "anthropics/formal-math",
+     "stars_period": 949,
+     "stars_total": 2175,
+     "language": "Lean",
+     "periods": [
+      "weekly"
+     ],
+     "description": ""
+    },
+    {
+     "full_name": "andrewyng/openworker",
+     "stars_period": 427,
+     "stars_total": 21706,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": ""
+    },
+    {
+     "full_name": "bitcoin/bitcoin",
+     "stars_period": 276,
+     "stars_total": 91921,
+     "language": "C++",
+     "periods": [
+      "daily",
+      "weekly"
+     ],
+     "description": "Bitcoin Core integration/staging tree"
+    }
+   ]
+  },
+  {
+   "name": "LLM / 模型与推理",
+   "repo_count": 6,
+   "share": 0.143,
+   "stars_period_total": 51623,
+   "avg_stars_period": 8604,
+   "languages": [
+    "C++",
     "JavaScript",
     "Python"
    ],
@@ -477,19 +539,9 @@
      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
     },
     {
-     "full_name": "alibaba/open-code-review",
-     "stars_period": 1958,
-     "stars_total": 57235,
-     "language": "Go",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
-    },
-    {
      "full_name": "Niko1221/Strata",
-     "stars_period": 804,
-     "stars_total": 52386,
+     "stars_period": 1170,
+     "stars_total": 55155,
      "language": "C++",
      "periods": [
       "daily"
@@ -498,8 +550,8 @@
     },
     {
      "full_name": "unslothai/unsloth",
-     "stars_period": 181,
-     "stars_total": 81361,
+     "stars_period": 476,
+     "stars_total": 81853,
      "language": "Python",
      "periods": [
       "daily"
@@ -507,129 +559,72 @@
      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
     {
-     "full_name": "ggml-org/llama.cpp",
-     "stars_period": 173,
-     "stars_total": 137762,
-     "language": "C++",
-     "periods": [
-      "daily"
-     ],
-     "description": "LLM inference in C/C++"
-    },
-    {
      "full_name": "jundot/omlx",
-     "stars_period": 81,
-     "stars_total": 24569,
+     "stars_period": 306,
+     "stars_total": 24872,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
-    }
-   ]
-  },
-  {
-   "name": "其他 / 未归类",
-   "repo_count": 6,
-   "share": 0.136,
-   "stars_period_total": 47636,
-   "avg_stars_period": 7939,
-   "languages": [
-    "C++",
-    "Objective-C",
-    "Python",
-    "Ruby",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "sherlock-project/sherlock",
-     "stars_period": 24620,
-     "stars_total": 119656,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Hunt down social media accounts by username across social networks"
     },
     {
-     "full_name": "milind-soni/OpenMausBot",
-     "stars_period": 20304,
-     "stars_total": 29366,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Open-source Grok Bot alternative with a virtual machine that bots can use"
-    },
-    {
-     "full_name": "we-promise/sure",
-     "stars_period": 1190,
-     "stars_total": 18449,
-     "language": "Ruby",
-     "periods": [
-      "weekly"
-     ],
-     "description": "The personal finance app for everyone (by everyone)"
-    },
-    {
-     "full_name": "thesysdev/openui",
-     "stars_period": 964,
-     "stars_total": 18554,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "The Open Standard for Generative UI"
-    },
-    {
-     "full_name": "bitcoin/bitcoin",
-     "stars_period": 307,
-     "stars_total": 91381,
+     "full_name": "jesdga95/basalt",
+     "stars_period": 304,
+     "stars_total": 3687,
      "language": "C++",
      "periods": [
       "daily"
      ],
-     "description": "Bitcoin Core integration/staging tree"
-    },
-    {
-     "full_name": "pookjw/HermesEnabler",
-     "stars_period": 251,
-     "stars_total": 2638,
-     "language": "Objective-C",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Enable Hermès Watch Faces on any Apple Watch devices"
+     "description": "Local inference engine optimized for NVIDIA Blackwell"
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
-   "repo_count": 4,
-   "share": 0.091,
-   "stars_period_total": 5498,
-   "avg_stars_period": 1374,
+   "repo_count": 5,
+   "share": 0.119,
+   "stars_period_total": 31337,
+   "avg_stars_period": 6267,
    "languages": [
     "Python",
     "TypeScript"
    ],
    "repos": [
     {
+     "full_name": "stablyai/orca",
+     "stars_period": 15240,
+     "stars_total": 161763,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
      "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 3016,
-     "stars_total": 12645,
+     "stars_period": 8776,
+     "stars_total": 13029,
      "language": "Python",
      "periods": [
-      "monthly",
-      "weekly"
+      "monthly"
      ],
      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
     },
     {
+     "full_name": "zhouxiaoka/autoclip",
+     "stars_period": 4162,
+     "stars_total": 22845,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和"
+    },
+    {
      "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 2387,
-     "stars_total": 14279,
+     "stars_period": 2853,
+     "stars_total": 17071,
      "language": "TypeScript",
      "periods": [
       "monthly",
@@ -639,86 +634,22 @@
     },
     {
      "full_name": "jundot/omlx",
-     "stars_period": 81,
-     "stars_total": 24569,
+     "stars_period": 306,
+     "stars_total": 24872,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
-    },
-    {
-     "full_name": "figma/mcp-server-guide",
-     "stars_period": 14,
-     "stars_total": 2455,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "A guide on how to use the Figma MCP server"
-    }
-   ]
-  },
-  {
-   "name": "前端 / 设计系统",
-   "repo_count": 4,
-   "share": 0.091,
-   "stars_period_total": 4452,
-   "avg_stars_period": 1113,
-   "languages": [
-    "-",
-    "Python",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "meta/astryx",
-     "stars_period": 1803,
-     "stars_total": 33870,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "An open source design system that's fully customizable and agent ready"
-    },
-    {
-     "full_name": "VoltAgent/awesome-design-md",
-     "stars_period": 1600,
-     "stars_total": 135217,
-     "language": "-",
-     "periods": [
-      "daily"
-     ],
-     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
-    },
-    {
-     "full_name": "ag-ui-protocol/ag-ui",
-     "stars_period": 1035,
-     "stars_total": 22164,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
-    },
-    {
-     "full_name": "figma/mcp-server-guide",
-     "stars_period": 14,
-     "stars_total": 2455,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "A guide on how to use the Figma MCP server"
     }
    ]
   },
   {
    "name": "安全 / 逆向",
    "repo_count": 3,
-   "share": 0.068,
-   "stars_period_total": 72456,
-   "avg_stars_period": 24152,
+   "share": 0.071,
+   "stars_period_total": 56197,
+   "avg_stars_period": 18732,
    "languages": [
     "JavaScript",
     "Python",
@@ -736,16 +667,6 @@
      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
     },
     {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 24242,
-     "stars_total": 30148,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
-    },
-    {
      "full_name": "pbakaus/impeccable",
      "stars_period": 22149,
      "stars_total": 119592,
@@ -754,15 +675,26 @@
       "monthly"
      ],
      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+    },
+    {
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 7983,
+     "stars_total": 36081,
+     "language": "Python",
+     "periods": [
+      "monthly",
+      "weekly"
+     ],
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
    "repo_count": 3,
-   "share": 0.068,
-   "stars_period_total": 23994,
-   "avg_stars_period": 7998,
+   "share": 0.071,
+   "stars_period_total": 23329,
+   "avg_stars_period": 7776,
    "languages": [
     "Python"
    ],
@@ -789,24 +721,23 @@
     },
     {
      "full_name": "mvanhorn/last30days-skill",
-     "stars_period": 4898,
-     "stars_total": 77464,
+     "stars_period": 4233,
+     "stars_total": 81642,
      "language": "Python",
      "periods": [
       "weekly"
      ],
-     "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
     }
    ]
   },
   {
    "name": "自动化 / 效率",
-   "repo_count": 3,
-   "share": 0.068,
-   "stars_period_total": 11337,
-   "avg_stars_period": 3779,
+   "repo_count": 2,
+   "share": 0.048,
+   "stars_period_total": 10307,
+   "avg_stars_period": 5154,
    "languages": [
-    "Python",
     "Rust",
     "TypeScript"
    ],
@@ -822,19 +753,9 @@
      "description": "Browser automation CLI for AI agents"
     },
     {
-     "full_name": "tradermonty/claude-trading-skills",
-     "stars_period": 1220,
-     "stars_total": 9047,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
-    },
-    {
      "full_name": "ArnasDon/wacrm",
-     "stars_period": 167,
-     "stars_total": 3359,
+     "stars_period": 357,
+     "stars_total": 3749,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -845,12 +766,11 @@
   },
   {
    "name": "音视频 / 多模态",
-   "repo_count": 2,
-   "share": 0.045,
-   "stars_period_total": 17553,
-   "avg_stars_period": 8776,
+   "repo_count": 1,
+   "share": 0.024,
+   "stars_period_total": 17156,
+   "avg_stars_period": 17156,
    "languages": [
-    "Python",
     "TypeScript"
    ],
    "repos": [
@@ -863,44 +783,45 @@
       "monthly"
      ],
      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
-    },
+    }
+   ]
+  },
+  {
+   "name": "前端 / 设计系统",
+   "repo_count": 1,
+   "share": 0.024,
+   "stars_period_total": 5939,
+   "avg_stars_period": 5939,
+   "languages": [
+    "-"
+   ],
+   "repos": [
     {
-     "full_name": "Alishahryar1/free-claude-code",
-     "stars_period": 397,
-     "stars_total": 77544,
-     "language": "Python",
+     "full_name": "VoltAgent/awesome-design-md",
+     "stars_period": 5939,
+     "stars_total": 136269,
+     "language": "-",
      "periods": [
-      "daily"
+      "weekly"
      ],
-     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and n"
+     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
     }
    ]
   },
   {
    "name": "数据 / 爬虫",
-   "repo_count": 2,
-   "share": 0.045,
-   "stars_period_total": 2125,
-   "avg_stars_period": 1062,
+   "repo_count": 1,
+   "share": 0.024,
+   "stars_period_total": 357,
+   "avg_stars_period": 357,
    "languages": [
-    "Go",
     "TypeScript"
    ],
    "repos": [
     {
-     "full_name": "alibaba/open-code-review",
-     "stars_period": 1958,
-     "stars_total": 57235,
-     "language": "Go",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
-    },
-    {
      "full_name": "ArnasDon/wacrm",
-     "stars_period": 167,
-     "stars_total": 3359,
+     "stars_period": 357,
+     "stars_total": 3749,
      "language": "TypeScript",
      "periods": [
       "daily"

@@ -1,30 +1,9 @@
 {
- "generated_at": "2026-12-06T16:38:11+08:00",
+ "generated_at": "2026-12-07T17:34:58+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 37,
- "excluded_count": 7,
+ "candidate_count": 38,
+ "excluded_count": 4,
  "items": [
-  {
-   "full_name": "kajisho5/ffmpeg-skill",
-   "score": 95.2,
-   "stars_period": 3016,
-   "stars_total": 12645,
-   "growth": 0.3132,
-   "language": "Python",
-   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-   "periods": [
-    "monthly",
-    "weekly"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +3,016 star，相当于存量的 31.3%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 12,645 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
    "score": 94.4,
@@ -45,21 +24,117 @@
    ]
   },
   {
-   "full_name": "n8n-io/nod",
-   "score": 93.2,
-   "stars_period": 2065,
-   "stars_total": 5240,
-   "growth": 0.6504,
-   "language": "TypeScript",
-   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+   "full_name": "kajisho5/ffmpeg-skill",
+   "score": 94.0,
+   "stars_period": 8776,
+   "stars_total": 13029,
+   "growth": 2.0635,
+   "language": "Python",
+   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +8,776 star，相当于存量的 206.3%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 13,029 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "RinDig/icm-architect",
+   "score": 92.7,
+   "stars_period": 2723,
+   "stars_total": 7779,
+   "growth": 0.5386,
+   "language": "Python",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "periods": [
+    "daily"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +2,723 star，相当于存量的 53.9%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 7,779 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "anthropics/formal-math",
+   "score": 91.9,
+   "stars_period": 949,
+   "stars_total": 2175,
+   "growth": 0.7741,
+   "language": "Lean",
+   "description": "",
    "periods": [
     "weekly"
    ],
    "streak": 1,
    "reasons": [
-    "本期 +2,065 star，相当于存量的 65.0%",
+    "本期 +949 star，相当于存量的 77.4%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 5,240 star，向上空间大",
+    "体量仅 2,175 star，向上空间大"
+   ]
+  },
+  {
+   "full_name": "backnotprop/plannotator",
+   "score": 90.6,
+   "stars_period": 6094,
+   "stars_total": 15876,
+   "growth": 0.623,
+   "language": "TypeScript",
+   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +6,094 star，相当于存量的 62.3%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 15,876 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "kunkundi/crossdesk",
+   "score": 90.0,
+   "stars_period": 2822,
+   "stars_total": 12233,
+   "growth": 0.2999,
+   "language": "C++",
+   "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "periods": [
+    "weekly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +2,822 star，相当于存量的 30.0%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 12,233 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "google-labs-code/stitch-skills",
+   "score": 87.0,
+   "stars_period": 2853,
+   "stars_total": 17071,
+   "growth": 0.2007,
+   "language": "TypeScript",
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "periods": [
+    "monthly",
+    "weekly"
+   ],
+   "streak": 3,
+   "reasons": [
+    "本期 +2,853 star，相当于存量的 20.1%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 17,071 star，向上空间大",
+    "连续 3 期在榜，热度不是一次性",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
@@ -80,82 +155,6 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 29,366 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "google-labs-code/stitch-skills",
-   "score": 82.9,
-   "stars_period": 2387,
-   "stars_total": 14279,
-   "growth": 0.2007,
-   "language": "TypeScript",
-   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "periods": [
-    "monthly",
-    "weekly"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +2,387 star，相当于存量的 20.1%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 14,279 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "elementalsouls/Claude-BugHunter",
-   "score": 82.7,
-   "stars_period": 24242,
-   "stars_total": 30148,
-   "growth": 4.1046,
-   "language": "Python",
-   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +24,242 star，相当于存量的 410.5%",
-    "刚进榜单，还没被反复曝光",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "AgriciDaniel/claude-seo",
-   "score": 79.9,
-   "stars_period": 8860,
-   "stars_total": 33610,
-   "growth": 0.358,
-   "language": "Python",
-   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +8,860 star，相当于存量的 35.8%",
-    "刚进榜单，还没被反复曝光",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "GoogleChrome/modern-web-guidance-src",
-   "score": 75.3,
-   "stars_period": 1662,
-   "stars_total": 11765,
-   "growth": 0.1645,
-   "language": "TypeScript",
-   "description": "Keep your coding agent up to date with the latest web best practices",
-   "periods": [
-    "weekly"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +1,662 star，相当于存量的 16.5%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 11,765 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性"
    ]
   }
  ]
