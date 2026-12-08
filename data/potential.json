@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T17:34:58+08:00",
+ "generated_at": "2026-12-08T19:42:56+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
  "candidate_count": 38,
- "excluded_count": 4,
+ "excluded_count": 14,
  "items": [
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
@@ -39,25 +39,6 @@
     "本期 +8,776 star，相当于存量的 206.3%",
     "刚进榜单，还没被反复曝光",
     "体量仅 13,029 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "RinDig/icm-architect",
-   "score": 92.7,
-   "stars_period": 2723,
-   "stars_total": 7779,
-   "growth": 0.5386,
-   "language": "Python",
-   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "periods": [
-    "daily"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +2,723 star，相当于存量的 53.9%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 7,779 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
@@ -115,6 +96,25 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 12,233 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "RinDig/icm-architect",
+   "score": 87.9,
+   "stars_period": 1704,
+   "stars_total": 9561,
+   "growth": 0.2169,
+   "language": "Python",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +1,704 star，相当于存量的 21.7%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 9,561 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
    ]
   },
   {
