@@ -113,18 +113,25 @@
     "rank": 4,
     "stars_period": 713,
     "stars_total": 8894
+   },
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 602,
+    "stars_total": 9508
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 2,
-    "times": 3
+    "last_date": "2026-12-09",
+    "streak": 3,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/BitterSecurity/Decepticon"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
@@ -175,6 +182,13 @@
     "stars_total": 61980
    },
    {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 577,
+    "stars_total": 62600
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 11,
@@ -193,9 +207,9 @@
   "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 4,
-    "times": 6
+    "last_date": "2026-12-09",
+    "streak": 5,
+    "times": 7
    },
    "weekly": {
     "last_date": "2026-11-30",
@@ -203,7 +217,7 @@
     "times": 2
    }
   },
-  "times_on_board": 8,
+  "times_on_board": 9,
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
  },
  "CopilotKit/OpenBot": {
@@ -775,6 +789,31 @@
   "times_on_board": 2,
   "url": "https://github.com/Nutlope/hallmark"
  },
+ "PurpleDoubleD/locally-uncensored": {
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "first_seen": "2026-12-09",
+  "full_name": "PurpleDoubleD/locally-uncensored",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 463,
+    "stars_total": 5767
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-09",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-09",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+ },
  "QwenLM/qwen-code": {
   "description": "An open-source AI coding agent that lives in your terminal.",
   "first_seen": "2026-11-13",
@@ -1246,6 +1285,31 @@
   },
   "times_on_board": 15,
   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+ },
+ "XiaomingX/ai-money-maker-handbook": {
+  "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+  "first_seen": "2026-12-09",
+  "full_name": "XiaomingX/ai-money-maker-handbook",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 217,
+    "stars_total": 9328
+   }
+  ],
+  "language": "CSS",
+  "last_seen": "2026-12-09",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-09",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
  },
  "ZhuLinsen/daily_stock_analysis": {
   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -2342,18 +2406,25 @@
     "rank": 15,
     "stars_period": 40,
     "stars_total": 79003
+   },
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 196,
+    "stars_total": 79199
    }
   ],
   "language": "Java",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-09",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/elastic/elasticsearch"
  },
  "elementalsouls/Claude-BugHunter": {
@@ -2516,6 +2587,31 @@
   },
   "times_on_board": 19,
   "url": "https://github.com/elementalsouls/Claude-BugHunter"
+ },
+ "ethanplusai/sellbird": {
+  "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+  "first_seen": "2026-12-09",
+  "full_name": "ethanplusai/sellbird",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 241,
+    "stars_total": 9369
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-09",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-09",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/ethanplusai/sellbird"
  },
  "figma/mcp-server-guide": {
   "description": "A guide on how to use the Figma MCP server",
@@ -3183,6 +3279,31 @@
   "times_on_board": 2,
   "url": "https://github.com/heygen-com/hyperframes"
  },
+ "hindsightai/hindsight": {
+  "description": "Hindsight: Agent Memory That Learns",
+  "first_seen": "2026-12-09",
+  "full_name": "hindsightai/hindsight",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1563,
+    "stars_total": 66953
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-09",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-09",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/hindsightai/hindsight"
+ },
  "homeassistant-ai/ha-mcp": {
   "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
   "first_seen": "2026-11-11",
@@ -3540,6 +3661,31 @@
   "times_on_board": 1,
   "url": "https://github.com/kunkundi/crossdesk"
  },
+ "langbot-app/LangBot": {
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "first_seen": "2026-12-09",
+  "full_name": "langbot-app/LangBot",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 282,
+    "stars_total": 20286
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-09",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-09",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/langbot-app/LangBot"
+ },
  "magnitudedev/magnitude": {
   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
   "first_seen": "2026-12-08",
@@ -3551,18 +3697,25 @@
     "rank": 2,
     "stars_period": 1416,
     "stars_total": 12378
+   },
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1585,
+    "stars_total": 14030
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-09",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/magnitudedev/magnitude"
  },
  "mattpocock/skills": {
@@ -3872,6 +4025,31 @@
   },
   "times_on_board": 15,
   "url": "https://github.com/mjmirza/app-store-compliance"
+ },
+ "mksglu/context-mode": {
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "first_seen": "2026-12-09",
+  "full_name": "mksglu/context-mode",
+  "history": [
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 117,
+    "stars_total": 35216
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-09",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-09",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/mksglu/context-mode"
  },
  "morluto/rea": {
   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
@@ -4872,18 +5050,25 @@
     "rank": 21,
     "stars_period": 2,
     "stars_total": 26134
+   },
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 168,
+    "stars_total": 26299
    }
   ],
   "language": "Go",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-09",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/rancher/rancher"
  },
  "ranxianglei/billion-context": {
@@ -4984,18 +5169,25 @@
     "rank": 11,
     "stars_period": 135,
     "stars_total": 83178
+   },
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 470,
+    "stars_total": 83628
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-09",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/ruvnet/ruflo"
  },
  "shadcn/improve": {
@@ -5512,18 +5704,25 @@
     "rank": 7,
     "stars_period": 464,
     "stars_total": 82347
+   },
+   {
+    "date": "2026-12-09",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 344,
+    "stars_total": 82687
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-09",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/unslothai/unsloth"
  },
  "vercel-labs/agent-browser": {
