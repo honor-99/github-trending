@@ -636,6 +636,31 @@
   "times_on_board": 1,
   "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
  },
+ "MiniMax-AI/minimax-code": {
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "first_seen": "2026-12-10",
+  "full_name": "MiniMax-AI/minimax-code",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 200,
+    "stars_total": 2858
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-10",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-10",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/MiniMax-AI/minimax-code"
+ },
  "NVIDIA/SkillEvaluator": {
   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
   "first_seen": "2026-11-16",
@@ -757,6 +782,31 @@
   "times_on_board": 2,
   "url": "https://github.com/Niko1221/Strata"
  },
+ "NousResearch/hermes-agent": {
+  "description": "The agent that grows with you",
+  "first_seen": "2026-12-10",
+  "full_name": "NousResearch/hermes-agent",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 376,
+    "stars_total": 269976
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-10",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-10",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/NousResearch/hermes-agent"
+ },
  "Nutlope/hallmark": {
   "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
   "first_seen": "2026-11-11",
@@ -800,18 +850,25 @@
     "rank": 6,
     "stars_period": 463,
     "stars_total": 5767
+   },
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1094,
+    "stars_total": 6963
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-10",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/PurpleDoubleD/locally-uncensored"
  },
  "QwenLM/qwen-code": {
@@ -1297,18 +1354,25 @@
     "rank": 10,
     "stars_period": 217,
     "stars_total": 9328
+   },
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1193,
+    "stars_total": 10672
    }
   ],
   "language": "CSS",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-10",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
  },
  "ZhuLinsen/daily_stock_analysis": {
@@ -2413,18 +2477,25 @@
     "rank": 11,
     "stars_period": 196,
     "stars_total": 79199
+   },
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 233,
+    "stars_total": 79357
    }
   ],
   "language": "Java",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-10",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/elastic/elasticsearch"
  },
  "elementalsouls/Claude-BugHunter": {
@@ -2785,6 +2856,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/fluxcd/flux2"
+ },
+ "forcedotcom/sf-skills": {
+  "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+  "first_seen": "2026-12-10",
+  "full_name": "forcedotcom/sf-skills",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 4,
+    "stars_total": 1272
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-10",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-10",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/forcedotcom/sf-skills"
  },
  "getarcaneapp/arcane": {
   "description": "Modern Docker Management, Designed for Everyone",
@@ -3290,18 +3386,25 @@
     "rank": 2,
     "stars_period": 1563,
     "stars_total": 66953
+   },
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 2236,
+    "stars_total": 69286
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-10",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/hindsightai/hindsight"
  },
  "homeassistant-ai/ha-mcp": {
@@ -3636,6 +3739,31 @@
   "times_on_board": 4,
   "url": "https://github.com/kajisho5/ffmpeg-skill"
  },
+ "koala73/worldmonitor": {
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "first_seen": "2026-12-10",
+  "full_name": "koala73/worldmonitor",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 104,
+    "stars_total": 92081
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-10",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-10",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/koala73/worldmonitor"
+ },
  "kunkundi/crossdesk": {
   "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
   "first_seen": "2026-12-07",
@@ -3662,7 +3790,7 @@
   "url": "https://github.com/kunkundi/crossdesk"
  },
  "langbot-app/LangBot": {
-  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "first_seen": "2026-12-09",
   "full_name": "langbot-app/LangBot",
   "history": [
@@ -3672,18 +3800,25 @@
     "rank": 8,
     "stars_period": 282,
     "stars_total": 20286
+   },
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 845,
+    "stars_total": 21315
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-10",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/langbot-app/LangBot"
  },
  "magnitudedev/magnitude": {
@@ -3704,18 +3839,25 @@
     "rank": 1,
     "stars_period": 1585,
     "stars_total": 14030
+   },
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1750,
+    "stars_total": 15895
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-10",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/magnitudedev/magnitude"
  },
  "mattpocock/skills": {
@@ -4037,18 +4179,25 @@
     "rank": 13,
     "stars_period": 117,
     "stars_total": 35216
+   },
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 438,
+    "stars_total": 35720
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-10",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/mksglu/context-mode"
  },
  "morluto/rea": {
@@ -5927,6 +6076,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/yetone/magpie"
+ },
+ "zed-industries/gpui": {
+  "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+  "first_seen": "2026-12-10",
+  "full_name": "zed-industries/gpui",
+  "history": [
+   {
+    "date": "2026-12-10",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 918,
+    "stars_total": 4197
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-10",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-10",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/zed-industries/gpui"
  },
  "zeux/meshoptimizer": {
   "description": "Mesh optimization library that makes meshes smaller and faster to render",

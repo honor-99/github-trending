@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T20:27:14+08:00",
+ "generated_at": "2026-12-10T23:09:24+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 39,
+ "candidate_count": 38,
  "excluded_count": 6,
  "items": [
   {
@@ -80,6 +80,24 @@
    ]
   },
   {
+   "full_name": "zed-industries/gpui",
+   "score": 90.5,
+   "stars_period": 918,
+   "stars_total": 4197,
+   "growth": 0.28,
+   "language": "Rust",
+   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "periods": [
+    "daily"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +918 star，相当于存量的 28.0%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 4,197 star，向上空间大"
+   ]
+  },
+  {
    "full_name": "kunkundi/crossdesk",
    "score": 90.0,
    "stars_period": 2822,
@@ -135,24 +153,6 @@
     "本期 +20,304 star，相当于存量的 224.1%",
     "刚进榜单，还没被反复曝光",
     "体量仅 29,366 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "AgriciDaniel/claude-seo",
-   "score": 79.9,
-   "stars_period": 8860,
-   "stars_total": 33610,
-   "growth": 0.358,
-   "language": "Python",
-   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +8,860 star，相当于存量的 35.8%",
-    "刚进榜单，还没被反复曝光",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }
