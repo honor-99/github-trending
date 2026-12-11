@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-10T23:09:24+08:00",
+ "generated_at": "2026-12-12T00:11:13+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
  "candidate_count": 38,
- "excluded_count": 6,
+ "excluded_count": 8,
  "items": [
+  {
+   "full_name": "zed-industries/gpui",
+   "score": 96.1,
+   "stars_period": 1078,
+   "stars_total": 5210,
+   "growth": 0.2609,
+   "language": "Rust",
+   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +1,078 star，相当于存量的 26.1%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 5,210 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
+   ]
+  },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
    "score": 94.4,
@@ -77,24 +96,6 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 15,876 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "zed-industries/gpui",
-   "score": 90.5,
-   "stars_period": 918,
-   "stars_total": 4197,
-   "growth": 0.28,
-   "language": "Rust",
-   "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-   "periods": [
-    "daily"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +918 star，相当于存量的 28.0%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 4,197 star，向上空间大"
    ]
   },
   {

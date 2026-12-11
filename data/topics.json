@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T23:09:24+08:00",
+ "generated_at": "2026-12-12T00:11:13+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 44,
+ "project_count": 46,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 30,
-   "share": 0.682,
-   "stars_period_total": 284908,
-   "avg_stars_period": 9497,
+   "repo_count": 32,
+   "share": 0.696,
+   "stars_period_total": 284946,
+   "avg_stars_period": 8905,
    "languages": [
     "-",
     "CSS",
@@ -34,6 +34,7 @@
      "stars_total": 80626,
      "language": "JavaScript",
      "periods": [
+      "daily",
       "monthly"
      ],
      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
@@ -231,16 +232,6 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
-     "full_name": "hindsightai/hindsight",
-     "stars_period": 2236,
-     "stars_total": 69286,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Hindsight: Agent Memory That Learns"
-    },
-    {
      "full_name": "cursor/plugins",
      "stars_period": 1798,
      "stars_total": 22197,
@@ -251,29 +242,49 @@
      "description": "Cursor plugin specification and official plugins"
     },
     {
-     "full_name": "PurpleDoubleD/locally-uncensored",
-     "stars_period": 1094,
-     "stars_total": 6963,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker,"
-    },
-    {
      "full_name": "langbot-app/LangBot",
-     "stars_period": 845,
-     "stars_total": 21315,
+     "stars_period": 1555,
+     "stars_total": 22794,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, "
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 "
+    },
+    {
+     "full_name": "hindsightai/hindsight",
+     "stars_period": 1288,
+     "stars_total": 70528,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Hindsight: Agent Memory That Learns"
+    },
+    {
+     "full_name": "koala73/worldmonitor",
+     "stars_period": 673,
+     "stars_total": 92764,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+     "full_name": "DietrichGebert/ponytail",
+     "stars_period": 645,
+     "stars_total": 209056,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
     },
     {
      "full_name": "mksglu/context-mode",
-     "stars_period": 438,
-     "stars_total": 35720,
+     "stars_period": 469,
+     "stars_total": 36357,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -291,43 +302,53 @@
      "description": "Multiplayer agent harness for teams"
     },
     {
-     "full_name": "NousResearch/hermes-agent",
-     "stars_period": 376,
-     "stars_total": 269976,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "The agent that grows with you"
-    },
-    {
-     "full_name": "koala73/worldmonitor",
-     "stars_period": 104,
-     "stars_total": 92081,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-    },
-    {
      "full_name": "forcedotcom/sf-skills",
-     "stars_period": 4,
-     "stars_total": 1272,
+     "stars_period": 213,
+     "stars_total": 1458,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+    },
+    {
+     "full_name": "KKKKhazix/khazix-skills",
+     "stars_period": 175,
+     "stars_total": 23382,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+    },
+    {
+     "full_name": "weave-os/router",
+     "stars_period": 93,
+     "stars_total": 5911,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+    },
+    {
+     "full_name": "MervinPraison/PraisonAI",
+     "stars_period": 24,
+     "stars_total": 9980,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 11,
-   "share": 0.25,
-   "stars_period_total": 64573,
-   "avg_stars_period": 5870,
+   "repo_count": 10,
+   "share": 0.217,
+   "stars_period_total": 63510,
+   "avg_stars_period": 6351,
    "languages": [
     "C++",
     "HTML",
@@ -429,19 +450,9 @@
      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
-     "full_name": "PurpleDoubleD/locally-uncensored",
-     "stars_period": 1094,
-     "stars_total": 6963,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker,"
-    },
-    {
      "full_name": "mksglu/context-mode",
-     "stars_period": 438,
-     "stars_total": 35720,
+     "stars_period": 469,
+     "stars_total": 36357,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -452,17 +463,17 @@
   },
   {
    "name": "其他 / 未归类",
-   "repo_count": 9,
-   "share": 0.205,
-   "stars_period_total": 53237,
-   "avg_stars_period": 5915,
+   "repo_count": 10,
+   "share": 0.217,
+   "stars_period_total": 53920,
+   "avg_stars_period": 5392,
    "languages": [
     "C++",
-    "Java",
     "Lean",
+    "Lua",
     "Python",
     "Rust",
-    "TypeScript"
+    "Swift"
    ],
    "repos": [
     {
@@ -506,6 +517,16 @@
      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
     },
     {
+     "full_name": "zed-industries/gpui",
+     "stars_period": 1078,
+     "stars_total": 5210,
+     "language": "Rust",
+     "periods": [
+      "daily"
+     ],
+     "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+    },
+    {
      "full_name": "anthropics/formal-math",
      "stars_period": 949,
      "stars_total": 2175,
@@ -514,16 +535,6 @@
       "weekly"
      ],
      "description": ""
-    },
-    {
-     "full_name": "zed-industries/gpui",
-     "stars_period": 918,
-     "stars_total": 4197,
-     "language": "Rust",
-     "periods": [
-      "daily"
-     ],
-     "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
     },
     {
      "full_name": "bitcoin/bitcoin",
@@ -536,33 +547,43 @@
      "description": "Bitcoin Core integration/staging tree"
     },
     {
-     "full_name": "elastic/elasticsearch",
-     "stars_period": 233,
-     "stars_total": 79357,
-     "language": "Java",
+     "full_name": "xtool-org/xtool",
+     "stars_period": 531,
+     "stars_total": 17287,
+     "language": "Swift",
      "periods": [
       "daily"
      ],
-     "description": "Free and Open Source, Distributed, RESTful Search Engine"
+     "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
     },
     {
      "full_name": "MiniMax-AI/minimax-code",
-     "stars_period": 200,
-     "stars_total": 2858,
+     "stars_period": 413,
+     "stars_total": 3258,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+    },
+    {
+     "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "stars_period": 12,
+     "stars_total": 2057,
+     "language": "Lua",
+     "periods": [
+      "daily"
+     ],
+     "description": ""
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
-   "repo_count": 6,
-   "share": 0.136,
-   "stars_period_total": 32229,
-   "avg_stars_period": 5372,
+   "repo_count": 5,
+   "share": 0.109,
+   "stars_period_total": 31704,
+   "avg_stars_period": 6341,
    "languages": [
     "Python",
     "TypeScript"
@@ -610,19 +631,9 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
-     "full_name": "PurpleDoubleD/locally-uncensored",
-     "stars_period": 1094,
-     "stars_total": 6963,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker,"
-    },
-    {
      "full_name": "koala73/worldmonitor",
-     "stars_period": 104,
-     "stars_total": 92081,
+     "stars_period": 673,
+     "stars_total": 92764,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -632,75 +643,11 @@
    ]
   },
   {
-   "name": "LLM / 模型与推理",
-   "repo_count": 5,
-   "share": 0.114,
-   "stars_period_total": 52400,
-   "avg_stars_period": 10480,
-   "languages": [
-    "JavaScript",
-    "Python",
-    "Rust"
-   ],
-   "repos": [
-    {
-     "full_name": "Ebony-Vinyl/dsh-our-free-model",
-     "stars_period": 40507,
-     "stars_total": 91416,
-     "language": "JavaScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
-    },
-    {
-     "full_name": "AgriciDaniel/claude-seo",
-     "stars_period": 8860,
-     "stars_total": 33610,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
-    },
-    {
-     "full_name": "magnitudedev/magnitude",
-     "stars_period": 1750,
-     "stars_total": 15895,
-     "language": "Rust",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel,"
-    },
-    {
-     "full_name": "langbot-app/LangBot",
-     "stars_period": 845,
-     "stars_total": 21315,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, "
-    },
-    {
-     "full_name": "mksglu/context-mode",
-     "stars_period": 438,
-     "stars_total": 35720,
-     "language": "JavaScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
-    }
-   ]
-  },
-  {
    "name": "学习 / 知识管理",
    "repo_count": 5,
-   "share": 0.114,
-   "stars_period_total": 26758,
-   "avg_stars_period": 5352,
+   "share": 0.109,
+   "stars_period_total": 25929,
+   "avg_stars_period": 5186,
    "languages": [
     "CSS",
     "Python"
@@ -737,31 +684,84 @@
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
     },
     {
-     "full_name": "hindsightai/hindsight",
-     "stars_period": 2236,
-     "stars_total": 69286,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Hindsight: Agent Memory That Learns"
-    },
-    {
      "full_name": "XiaomingX/ai-money-maker-handbook",
-     "stars_period": 1193,
-     "stars_total": 10672,
+     "stars_period": 1312,
+     "stars_total": 11953,
      "language": "CSS",
      "periods": [
       "daily"
      ],
      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some ex"
+    },
+    {
+     "full_name": "hindsightai/hindsight",
+     "stars_period": 1288,
+     "stars_total": 70528,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Hindsight: Agent Memory That Learns"
+    }
+   ]
+  },
+  {
+   "name": "LLM / 模型与推理",
+   "repo_count": 4,
+   "share": 0.087,
+   "stars_period_total": 51391,
+   "avg_stars_period": 12848,
+   "languages": [
+    "JavaScript",
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "Ebony-Vinyl/dsh-our-free-model",
+     "stars_period": 40507,
+     "stars_total": 91416,
+     "language": "JavaScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
+    },
+    {
+     "full_name": "AgriciDaniel/claude-seo",
+     "stars_period": 8860,
+     "stars_total": 33610,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
+    },
+    {
+     "full_name": "langbot-app/LangBot",
+     "stars_period": 1555,
+     "stars_total": 22794,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 "
+    },
+    {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 469,
+     "stars_total": 36357,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
     }
    ]
   },
   {
    "name": "安全 / 逆向",
    "repo_count": 3,
-   "share": 0.068,
+   "share": 0.065,
    "stars_period_total": 56197,
    "avg_stars_period": 18732,
    "languages": [
@@ -776,6 +776,7 @@
      "stars_total": 80626,
      "language": "JavaScript",
      "periods": [
+      "daily",
       "monthly"
      ],
      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
@@ -806,9 +807,9 @@
   {
    "name": "自动化 / 效率",
    "repo_count": 2,
-   "share": 0.045,
-   "stars_period_total": 10795,
-   "avg_stars_period": 5398,
+   "share": 0.043,
+   "stars_period_total": 11505,
+   "avg_stars_period": 5752,
    "languages": [
     "Python",
     "Rust"
@@ -826,20 +827,20 @@
     },
     {
      "full_name": "langbot-app/LangBot",
-     "stars_period": 845,
-     "stars_total": 21315,
+     "stars_period": 1555,
+     "stars_total": 22794,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, "
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 "
     }
    ]
   },
   {
    "name": "音视频 / 多模态",
    "repo_count": 1,
-   "share": 0.023,
+   "share": 0.022,
    "stars_period_total": 17156,
    "avg_stars_period": 17156,
    "languages": [
@@ -861,7 +862,7 @@
   {
    "name": "前端 / 设计系统",
    "repo_count": 1,
-   "share": 0.023,
+   "share": 0.022,
    "stars_period_total": 5939,
    "avg_stars_period": 5939,
    "languages": [

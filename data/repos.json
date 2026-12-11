@@ -302,6 +302,31 @@
   "times_on_board": 2,
   "url": "https://github.com/DeanChensj/jiangshan-map"
  },
+ "DietrichGebert/ponytail": {
+  "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "first_seen": "2026-12-12",
+  "full_name": "DietrichGebert/ponytail",
+  "history": [
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 645,
+    "stars_total": 209056
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-12",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-12",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/DietrichGebert/ponytail"
+ },
  "Donchitos/Claude-Code-Game-Studios": {
   "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
   "first_seen": "2026-11-11",
@@ -636,6 +661,56 @@
   "times_on_board": 1,
   "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
  },
+ "KKKKhazix/khazix-skills": {
+  "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+  "first_seen": "2026-12-12",
+  "full_name": "KKKKhazix/khazix-skills",
+  "history": [
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 175,
+    "stars_total": 23382
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-12",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/KKKKhazix/khazix-skills"
+ },
+ "MervinPraison/PraisonAI": {
+  "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+  "first_seen": "2026-12-12",
+  "full_name": "MervinPraison/PraisonAI",
+  "history": [
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 24,
+    "stars_total": 9980
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-12",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-12",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/MervinPraison/PraisonAI"
+ },
  "MiniMax-AI/minimax-code": {
   "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
   "first_seen": "2026-12-10",
@@ -647,18 +722,25 @@
     "rank": 10,
     "stars_period": 200,
     "stars_total": 2858
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 413,
+    "stars_total": 3258
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-12",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/MiniMax-AI/minimax-code"
  },
  "NVIDIA/SkillEvaluator": {
@@ -838,6 +920,31 @@
   },
   "times_on_board": 2,
   "url": "https://github.com/Nutlope/hallmark"
+ },
+ "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+  "description": "",
+  "first_seen": "2026-12-12",
+  "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "history": [
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 15,
+    "stars_period": 12,
+    "stars_total": 2057
+   }
+  ],
+  "language": "Lua",
+  "last_seen": "2026-12-12",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-12",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
  },
  "PurpleDoubleD/locally-uncensored": {
   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
@@ -1361,18 +1468,25 @@
     "rank": 3,
     "stars_period": 1193,
     "stars_total": 10672
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1312,
+    "stars_total": 11953
    }
   ],
   "language": "CSS",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-12",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
  },
  "ZhuLinsen/daily_stock_analysis": {
@@ -2171,9 +2285,16 @@
  },
  "cloudflare/security-audit-skill": {
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-  "first_seen": "2026-11-11",
+  "first_seen": "2026-12-12",
   "full_name": "cloudflare/security-audit-skill",
   "history": [
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 453,
+    "stars_total": 84735
+   },
    {
     "date": "2026-11-11",
     "period": "monthly",
@@ -2199,6 +2320,11 @@
   "language": "JavaScript",
   "last_seen": "2026-11-11",
   "periods": {
+   "daily": {
+    "last_date": "2026-12-12",
+    "streak": 1,
+    "times": 1
+   },
    "monthly": {
     "last_date": "2026-12-01",
     "streak": 2,
@@ -2210,7 +2336,7 @@
     "times": 1
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/cloudflare/security-audit-skill"
  },
  "cursor/plugins": {
@@ -2868,18 +2994,25 @@
     "rank": 12,
     "stars_period": 4,
     "stars_total": 1272
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 213,
+    "stars_total": 1458
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-12",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/forcedotcom/sf-skills"
  },
  "getarcaneapp/arcane": {
@@ -3393,18 +3526,25 @@
     "rank": 1,
     "stars_period": 2236,
     "stars_total": 69286
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1288,
+    "stars_total": 70528
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-12",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/hindsightai/hindsight"
  },
  "homeassistant-ai/ha-mcp": {
@@ -3750,18 +3890,25 @@
     "rank": 11,
     "stars_period": 104,
     "stars_total": 92081
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 673,
+    "stars_total": 92764
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-12",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/koala73/worldmonitor"
  },
  "kunkundi/crossdesk": {
@@ -3790,7 +3937,7 @@
   "url": "https://github.com/kunkundi/crossdesk"
  },
  "langbot-app/LangBot": {
-  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "first_seen": "2026-12-09",
   "full_name": "langbot-app/LangBot",
   "history": [
@@ -3807,18 +3954,25 @@
     "rank": 6,
     "stars_period": 845,
     "stars_total": 21315
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1555,
+    "stars_total": 22794
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-12",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/langbot-app/LangBot"
  },
  "magnitudedev/magnitude": {
@@ -4186,18 +4340,25 @@
     "rank": 7,
     "stars_period": 438,
     "stars_total": 35720
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 469,
+    "stars_total": 36357
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-12",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/mksglu/context-mode"
  },
  "morluto/rea": {
@@ -6027,6 +6188,56 @@
   "times_on_board": 6,
   "url": "https://github.com/we-promise/sure"
  },
+ "weave-os/router": {
+  "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+  "first_seen": "2026-12-12",
+  "full_name": "weave-os/router",
+  "history": [
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 93,
+    "stars_total": 5911
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-12",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-12",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/weave-os/router"
+ },
+ "xtool-org/xtool": {
+  "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+  "first_seen": "2026-12-12",
+  "full_name": "xtool-org/xtool",
+  "history": [
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 531,
+    "stars_total": 17287
+   }
+  ],
+  "language": "Swift",
+  "last_seen": "2026-12-12",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-12",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/xtool-org/xtool"
+ },
  "yc-software/qm": {
   "description": "Multiplayer agent harness for teams",
   "first_seen": "2026-12-07",
@@ -6088,18 +6299,25 @@
     "rank": 5,
     "stars_period": 918,
     "stars_total": 4197
+   },
+   {
+    "date": "2026-12-12",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1078,
+    "stars_total": 5210
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-12",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/zed-industries/gpui"
  },
  "zeux/meshoptimizer": {
