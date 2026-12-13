@@ -24,6 +24,31 @@
   "times_on_board": 1,
   "url": "https://github.com/AgriciDaniel/claude-seo"
  },
+ "AlexsJones/llmfit": {
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "first_seen": "2026-12-13",
+  "full_name": "AlexsJones/llmfit",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 193,
+    "stars_total": 40029
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-13",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-13",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/AlexsJones/llmfit"
+ },
  "Alishahryar1/free-claude-code": {
   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
   "first_seen": "2026-11-13",
@@ -313,18 +338,25 @@
     "rank": 6,
     "stars_period": 645,
     "stars_total": 209056
+   },
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1323,
+    "stars_total": 211375
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "periods": {
    "daily": {
-    "last_date": "2026-12-12",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-13",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/DietrichGebert/ponytail"
  },
  "Donchitos/Claude-Code-Game-Studios": {
@@ -686,6 +718,31 @@
   "times_on_board": 1,
   "url": "https://github.com/KKKKhazix/khazix-skills"
  },
+ "KeygraphHQ/shannon": {
+  "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "first_seen": "2026-12-13",
+  "full_name": "KeygraphHQ/shannon",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 78,
+    "stars_total": 53157
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-13",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-13",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/KeygraphHQ/shannon"
+ },
  "MervinPraison/PraisonAI": {
   "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
   "first_seen": "2026-12-12",
@@ -697,18 +754,25 @@
     "rank": 14,
     "stars_period": 24,
     "stars_total": 9980
+   },
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 27,
+    "stars_total": 10176
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "periods": {
    "daily": {
-    "last_date": "2026-12-12",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-13",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/MervinPraison/PraisonAI"
  },
  "MiniMax-AI/minimax-code": {
@@ -875,18 +939,25 @@
     "rank": 8,
     "stars_period": 376,
     "stars_total": 269976
+   },
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 579,
+    "stars_total": 271426
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-13",
   "periods": {
    "daily": {
-    "last_date": "2026-12-10",
+    "last_date": "2026-12-13",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/NousResearch/hermes-agent"
  },
  "Nutlope/hallmark": {
@@ -1526,6 +1597,31 @@
   "times_on_board": 2,
   "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
  },
+ "abhinavxd/libredesk": {
+  "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+  "first_seen": "2026-12-13",
+  "full_name": "abhinavxd/libredesk",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 169,
+    "stars_total": 3891
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-13",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-13",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/abhinavxd/libredesk"
+ },
  "addyosmani/agent-skills": {
   "description": "Production-grade engineering skills for AI coding agents.",
   "first_seen": "2026-11-11",
@@ -1945,6 +2041,31 @@
   "times_on_board": 4,
   "url": "https://github.com/anthropics/skills"
  },
+ "antoniaci/blackbird": {
+  "description": "An OSINT tool to search for accounts by username and email in social networks.",
+  "first_seen": "2026-12-13",
+  "full_name": "antoniaci/blackbird",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 61,
+    "stars_total": 10608
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-13",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-13",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/antoniaci/blackbird"
+ },
  "appwrite/appwrite": {
   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
   "first_seen": "2026-11-19",
@@ -2296,6 +2417,13 @@
     "stars_total": 84735
    },
    {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 835,
+    "stars_total": 86708
+   },
+   {
     "date": "2026-11-11",
     "period": "monthly",
     "rank": 3,
@@ -2321,9 +2449,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-12",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-13",
+    "streak": 2,
+    "times": 2
    },
    "monthly": {
     "last_date": "2026-12-01",
@@ -2336,7 +2464,7 @@
     "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/cloudflare/security-audit-skill"
  },
  "cursor/plugins": {
@@ -3897,18 +4025,25 @@
     "rank": 5,
     "stars_period": 673,
     "stars_total": 92764
+   },
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 606,
+    "stars_total": 93868
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "periods": {
    "daily": {
-    "last_date": "2026-12-12",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-13",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/koala73/worldmonitor"
  },
  "kunkundi/crossdesk": {
@@ -4347,18 +4482,25 @@
     "rank": 8,
     "stars_period": 469,
     "stars_total": 36357
+   },
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1067,
+    "stars_total": 38522
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "periods": {
    "daily": {
-    "last_date": "2026-12-12",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-13",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/mksglu/context-mode"
  },
  "morluto/rea": {
@@ -5574,6 +5716,31 @@
   "times_on_board": 3,
   "url": "https://github.com/sherlock-project/sherlock"
  },
+ "shiyu-coder/Kronos": {
+  "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+  "first_seen": "2026-12-13",
+  "full_name": "shiyu-coder/Kronos",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 65,
+    "stars_total": 48916
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-13",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-13",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/shiyu-coder/Kronos"
+ },
  "solidjs/solid": {
   "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
   "first_seen": "2026-11-19",
@@ -5988,6 +6155,31 @@
   },
   "times_on_board": 4,
   "url": "https://github.com/tradermonty/claude-trading-skills"
+ },
+ "twobirdsfly/Hentai-Park": {
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "first_seen": "2026-12-13",
+  "full_name": "twobirdsfly/Hentai-Park",
+  "history": [
+   {
+    "date": "2026-12-13",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1651,
+    "stars_total": 10965
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-13",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-13",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/twobirdsfly/Hentai-Park"
  },
  "unslothai/unsloth": {
   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",

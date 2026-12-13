@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-12T00:11:13+08:00",
+ "generated_at": "2026-12-13T22:14:52+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 46,
+ "project_count": 43,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 32,
-   "share": 0.696,
-   "stars_period_total": 284946,
-   "avg_stars_period": 8905,
+   "repo_count": 28,
+   "share": 0.651,
+   "stars_period_total": 283413,
+   "avg_stars_period": 10122,
    "languages": [
     "-",
     "CSS",
@@ -242,39 +242,9 @@
      "description": "Cursor plugin specification and official plugins"
     },
     {
-     "full_name": "langbot-app/LangBot",
-     "stars_period": 1555,
-     "stars_total": 22794,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 "
-    },
-    {
-     "full_name": "hindsightai/hindsight",
-     "stars_period": 1288,
-     "stars_total": 70528,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Hindsight: Agent Memory That Learns"
-    },
-    {
-     "full_name": "koala73/worldmonitor",
-     "stars_period": 673,
-     "stars_total": 92764,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-    },
-    {
      "full_name": "DietrichGebert/ponytail",
-     "stars_period": 645,
-     "stars_total": 209056,
+     "stars_period": 1323,
+     "stars_total": 211375,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -283,13 +253,33 @@
     },
     {
      "full_name": "mksglu/context-mode",
-     "stars_period": 469,
-     "stars_total": 36357,
+     "stars_period": 1067,
+     "stars_total": 38522,
      "language": "JavaScript",
      "periods": [
       "daily"
      ],
      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
+     "full_name": "koala73/worldmonitor",
+     "stars_period": 606,
+     "stars_total": 93868,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+     "full_name": "NousResearch/hermes-agent",
+     "stars_period": 579,
+     "stars_total": 271426,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "The agent that grows with you"
     },
     {
      "full_name": "yc-software/qm",
@@ -302,39 +292,9 @@
      "description": "Multiplayer agent harness for teams"
     },
     {
-     "full_name": "forcedotcom/sf-skills",
-     "stars_period": 213,
-     "stars_total": 1458,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
-    },
-    {
-     "full_name": "KKKKhazix/khazix-skills",
-     "stars_period": 175,
-     "stars_total": 23382,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
-    },
-    {
-     "full_name": "weave-os/router",
-     "stars_period": 93,
-     "stars_total": 5911,
-     "language": "Go",
-     "periods": [
-      "daily"
-     ],
-     "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
-    },
-    {
      "full_name": "MervinPraison/PraisonAI",
-     "stars_period": 24,
-     "stars_total": 9980,
+     "stars_period": 27,
+     "stars_total": 10176,
      "language": "Python",
      "periods": [
       "daily"
@@ -345,10 +305,10 @@
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 10,
-   "share": 0.217,
-   "stars_period_total": 63510,
-   "avg_stars_period": 6351,
+   "repo_count": 11,
+   "share": 0.256,
+   "stars_period_total": 65759,
+   "avg_stars_period": 5978,
    "languages": [
     "C++",
     "HTML",
@@ -450,9 +410,19 @@
      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。"
     },
     {
+     "full_name": "twobirdsfly/Hentai-Park",
+     "stars_period": 1651,
+     "stars_total": 10965,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
+    },
+    {
      "full_name": "mksglu/context-mode",
-     "stars_period": 469,
-     "stars_total": 36357,
+     "stars_period": 1067,
+     "stars_total": 38522,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -463,17 +433,16 @@
   },
   {
    "name": "其他 / 未归类",
-   "repo_count": 10,
-   "share": 0.217,
-   "stars_period_total": 53920,
-   "avg_stars_period": 5392,
+   "repo_count": 8,
+   "share": 0.186,
+   "stars_period_total": 52120,
+   "avg_stars_period": 6515,
    "languages": [
     "C++",
+    "Go",
     "Lean",
-    "Lua",
     "Python",
-    "Rust",
-    "Swift"
+    "TypeScript"
    ],
    "repos": [
     {
@@ -517,16 +486,6 @@
      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
     },
     {
-     "full_name": "zed-industries/gpui",
-     "stars_period": 1078,
-     "stars_total": 5210,
-     "language": "Rust",
-     "periods": [
-      "daily"
-     ],
-     "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-    },
-    {
      "full_name": "anthropics/formal-math",
      "stars_period": 949,
      "stars_total": 2175,
@@ -547,43 +506,100 @@
      "description": "Bitcoin Core integration/staging tree"
     },
     {
-     "full_name": "xtool-org/xtool",
-     "stars_period": 531,
-     "stars_total": 17287,
-     "language": "Swift",
+     "full_name": "abhinavxd/libredesk",
+     "stars_period": 169,
+     "stars_total": 3891,
+     "language": "Go",
      "periods": [
       "daily"
      ],
-     "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+     "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
     },
     {
-     "full_name": "MiniMax-AI/minimax-code",
-     "stars_period": 413,
-     "stars_total": 3258,
+     "full_name": "shiyu-coder/Kronos",
+     "stars_period": 65,
+     "stars_total": 48916,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Kronos: A Foundation Model for the Language of Financial Markets"
+    }
+   ]
+  },
+  {
+   "name": "安全 / 逆向",
+   "repo_count": 5,
+   "share": 0.116,
+   "stars_period_total": 57926,
+   "avg_stars_period": 11585,
+   "languages": [
+    "JavaScript",
+    "Python",
+    "Rust",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "cloudflare/security-audit-skill",
+     "stars_period": 26065,
+     "stars_total": 80626,
+     "language": "JavaScript",
+     "periods": [
+      "daily",
+      "monthly"
+     ],
+     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+    },
+    {
+     "full_name": "pbakaus/impeccable",
+     "stars_period": 22149,
+     "stars_total": 119592,
+     "language": "Rust",
+     "periods": [
+      "monthly"
+     ],
+     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+    },
+    {
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 7983,
+     "stars_total": 36081,
+     "language": "Python",
+     "periods": [
+      "monthly",
+      "weekly"
+     ],
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+    },
+    {
+     "full_name": "twobirdsfly/Hentai-Park",
+     "stars_period": 1651,
+     "stars_total": 10965,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
     },
     {
-     "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-     "stars_period": 12,
-     "stars_total": 2057,
-     "language": "Lua",
+     "full_name": "KeygraphHQ/shannon",
+     "stars_period": 78,
+     "stars_total": 53157,
+     "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": ""
+     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabi"
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
    "repo_count": 5,
-   "share": 0.109,
-   "stars_period_total": 31704,
-   "avg_stars_period": 6341,
+   "share": 0.116,
+   "stars_period_total": 31637,
+   "avg_stars_period": 6327,
    "languages": [
     "Python",
     "TypeScript"
@@ -632,8 +648,8 @@
     },
     {
      "full_name": "koala73/worldmonitor",
-     "stars_period": 673,
-     "stars_total": 92764,
+     "stars_period": 606,
+     "stars_total": 93868,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -643,13 +659,66 @@
    ]
   },
   {
-   "name": "学习 / 知识管理",
-   "repo_count": 5,
-   "share": 0.109,
-   "stars_period_total": 25929,
-   "avg_stars_period": 5186,
+   "name": "LLM / 模型与推理",
+   "repo_count": 4,
+   "share": 0.093,
+   "stars_period_total": 50627,
+   "avg_stars_period": 12657,
    "languages": [
-    "CSS",
+    "JavaScript",
+    "Python",
+    "Rust"
+   ],
+   "repos": [
+    {
+     "full_name": "Ebony-Vinyl/dsh-our-free-model",
+     "stars_period": 40507,
+     "stars_total": 91416,
+     "language": "JavaScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
+    },
+    {
+     "full_name": "AgriciDaniel/claude-seo",
+     "stars_period": 8860,
+     "stars_total": 33610,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
+    },
+    {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 1067,
+     "stars_total": 38522,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
+     "full_name": "AlexsJones/llmfit",
+     "stars_period": 193,
+     "stars_total": 40029,
+     "language": "Rust",
+     "periods": [
+      "daily"
+     ],
+     "description": "Hundreds of models & providers. One command to find what runs on your hardware."
+    }
+   ]
+  },
+  {
+   "name": "学习 / 知识管理",
+   "repo_count": 3,
+   "share": 0.07,
+   "stars_period_total": 23329,
+   "avg_stars_period": 7776,
+   "languages": [
     "Python"
    ],
    "repos": [
@@ -682,134 +751,47 @@
       "weekly"
      ],
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
-    },
-    {
-     "full_name": "XiaomingX/ai-money-maker-handbook",
-     "stars_period": 1312,
-     "stars_total": 11953,
-     "language": "CSS",
-     "periods": [
-      "daily"
-     ],
-     "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some ex"
-    },
-    {
-     "full_name": "hindsightai/hindsight",
-     "stars_period": 1288,
-     "stars_total": 70528,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Hindsight: Agent Memory That Learns"
     }
    ]
   },
   {
-   "name": "LLM / 模型与推理",
-   "repo_count": 4,
-   "share": 0.087,
-   "stars_period_total": 51391,
-   "avg_stars_period": 12848,
+   "name": "音视频 / 多模态",
+   "repo_count": 2,
+   "share": 0.047,
+   "stars_period_total": 18807,
+   "avg_stars_period": 9404,
    "languages": [
-    "JavaScript",
-    "Python"
+    "TypeScript"
    ],
    "repos": [
     {
-     "full_name": "Ebony-Vinyl/dsh-our-free-model",
-     "stars_period": 40507,
-     "stars_total": 91416,
-     "language": "JavaScript",
+     "full_name": "heygen-com/hyperframes",
+     "stars_period": 17156,
+     "stars_total": 93374,
+     "language": "TypeScript",
      "periods": [
       "monthly"
      ],
-     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
+     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
     },
     {
-     "full_name": "AgriciDaniel/claude-seo",
-     "stars_period": 8860,
-     "stars_total": 33610,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
-    },
-    {
-     "full_name": "langbot-app/LangBot",
-     "stars_period": 1555,
-     "stars_total": 22794,
-     "language": "Python",
+     "full_name": "twobirdsfly/Hentai-Park",
+     "stars_period": 1651,
+     "stars_total": 10965,
+     "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 "
-    },
-    {
-     "full_name": "mksglu/context-mode",
-     "stars_period": 469,
-     "stars_total": 36357,
-     "language": "JavaScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
-    }
-   ]
-  },
-  {
-   "name": "安全 / 逆向",
-   "repo_count": 3,
-   "share": 0.065,
-   "stars_period_total": 56197,
-   "avg_stars_period": 18732,
-   "languages": [
-    "JavaScript",
-    "Python",
-    "Rust"
-   ],
-   "repos": [
-    {
-     "full_name": "cloudflare/security-audit-skill",
-     "stars_period": 26065,
-     "stars_total": 80626,
-     "language": "JavaScript",
-     "periods": [
-      "daily",
-      "monthly"
-     ],
-     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-     "full_name": "pbakaus/impeccable",
-     "stars_period": 22149,
-     "stars_total": 119592,
-     "language": "Rust",
-     "periods": [
-      "monthly"
-     ],
-     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 7983,
-     "stars_total": 36081,
-     "language": "Python",
-     "periods": [
-      "monthly",
-      "weekly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
     }
    ]
   },
   {
    "name": "自动化 / 效率",
    "repo_count": 2,
-   "share": 0.043,
-   "stars_period_total": 11505,
-   "avg_stars_period": 5752,
+   "share": 0.047,
+   "stars_period_total": 10011,
+   "avg_stars_period": 5006,
    "languages": [
     "Python",
     "Rust"
@@ -826,43 +808,21 @@
      "description": "Browser automation CLI for AI agents"
     },
     {
-     "full_name": "langbot-app/LangBot",
-     "stars_period": 1555,
-     "stars_total": 22794,
+     "full_name": "antoniaci/blackbird",
+     "stars_period": 61,
+     "stars_total": 10608,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 "
-    }
-   ]
-  },
-  {
-   "name": "音视频 / 多模态",
-   "repo_count": 1,
-   "share": 0.022,
-   "stars_period_total": 17156,
-   "avg_stars_period": 17156,
-   "languages": [
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "heygen-com/hyperframes",
-     "stars_period": 17156,
-     "stars_total": 93374,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
+     "description": "An OSINT tool to search for accounts by username and email in social networks."
     }
    ]
   },
   {
    "name": "前端 / 设计系统",
    "repo_count": 1,
-   "share": 0.022,
+   "share": 0.023,
    "stars_period_total": 5939,
    "avg_stars_period": 5939,
    "languages": [
