@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-13T22:14:52+08:00",
+ "generated_at": "2026-12-14T23:23:27+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 32,
- "excluded_count": 11,
+ "candidate_count": 40,
+ "excluded_count": 8,
  "items": [
+  {
+   "full_name": "twobirdsfly/Hentai-Park",
+   "score": 94.4,
+   "stars_period": 3388,
+   "stars_total": 14495,
+   "growth": 0.305,
+   "language": "TypeScript",
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +3,388 star，相当于存量的 30.5%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 14,495 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
    "score": 94.4,
@@ -20,6 +40,25 @@
     "本期 +6,570 star，相当于存量的 159.2%",
     "刚进榜单，还没被反复曝光",
     "体量仅 10,698 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "score": 94.2,
+   "stars_period": 3397,
+   "stars_total": 7015,
+   "growth": 0.9389,
+   "language": "C++",
+   "description": "Local inference engine optimized for NVIDIA Blackwell",
+   "periods": [
+    "weekly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +3,397 star，相当于存量的 93.9%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 7,015 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
@@ -43,116 +82,78 @@
    ]
   },
   {
-   "full_name": "anthropics/formal-math",
-   "score": 91.9,
-   "stars_period": 949,
-   "stars_total": 2175,
-   "growth": 0.7741,
-   "language": "Lean",
-   "description": "",
+   "full_name": "PurpleDoubleD/locally-uncensored",
+   "score": 92.9,
+   "stars_period": 3362,
+   "stars_total": 8940,
+   "growth": 0.6027,
+   "language": "TypeScript",
+   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
    "periods": [
     "weekly"
    ],
    "streak": 1,
    "reasons": [
-    "本期 +949 star，相当于存量的 77.4%",
+    "本期 +3,362 star，相当于存量的 60.3%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 2,175 star，向上空间大"
-   ]
-  },
-  {
-   "full_name": "backnotprop/plannotator",
-   "score": 90.6,
-   "stars_period": 6094,
-   "stars_total": 15876,
-   "growth": 0.623,
-   "language": "TypeScript",
-   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +6,094 star，相当于存量的 62.3%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 15,876 star，向上空间大",
+    "体量仅 8,940 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
   {
-   "full_name": "kunkundi/crossdesk",
-   "score": 90.0,
-   "stars_period": 2822,
-   "stars_total": 12233,
-   "growth": 0.2999,
-   "language": "C++",
-   "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "full_name": "RinDig/icm-architect",
+   "score": 92.5,
+   "stars_period": 5251,
+   "stars_total": 12227,
+   "growth": 0.7527,
+   "language": "Python",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
    "periods": [
     "weekly"
    ],
    "streak": 1,
    "reasons": [
-    "本期 +2,822 star，相当于存量的 30.0%",
+    "本期 +5,251 star，相当于存量的 75.3%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 12,233 star，向上空间大",
+    "体量仅 12,227 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
   {
    "full_name": "google-labs-code/stitch-skills",
-   "score": 87.0,
-   "stars_period": 2853,
-   "stars_total": 17071,
-   "growth": 0.2007,
+   "score": 91.3,
+   "stars_period": 6043,
+   "stars_total": 14850,
+   "growth": 0.6862,
    "language": "TypeScript",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "periods": [
-    "monthly",
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +6,043 star，相当于存量的 68.6%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 14,850 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "score": 90.6,
+   "stars_period": 3924,
+   "stars_total": 13271,
+   "growth": 0.4198,
+   "language": "Python",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "periods": [
     "weekly"
    ],
-   "streak": 3,
-   "reasons": [
-    "本期 +2,853 star，相当于存量的 20.1%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 17,071 star，向上空间大",
-    "连续 3 期在榜，热度不是一次性",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "milind-soni/OpenMausBot",
-   "score": 83.2,
-   "stars_period": 20304,
-   "stars_total": 29366,
-   "growth": 2.2406,
-   "language": "TypeScript",
-   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-   "periods": [
-    "monthly"
-   ],
    "streak": 1,
    "reasons": [
-    "本期 +20,304 star，相当于存量的 224.1%",
+    "本期 +3,924 star，相当于存量的 42.0%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 29,366 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "AgriciDaniel/claude-seo",
-   "score": 79.9,
-   "stars_period": 8860,
-   "stars_total": 33610,
-   "growth": 0.358,
-   "language": "Python",
-   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +8,860 star，相当于存量的 35.8%",
-    "刚进榜单，还没被反复曝光",
+    "体量仅 13,271 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }

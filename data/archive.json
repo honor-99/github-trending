@@ -1,15 +1,33 @@
 {
- "generated_at": "2026-12-13T22:14:52+08:00",
+ "generated_at": "2026-12-14T23:23:27+08:00",
  "summary": {
-  "repo_count": 147,
-  "index_rows": 546,
-  "snapshot_count": 37,
+  "repo_count": 153,
+  "index_rows": 577,
+  "snapshot_count": 39,
   "interpreted_count": 90,
   "first_date": "2026-11-11",
-  "latest_date": "2026-12-13",
-  "total_bytes": 194522
+  "latest_date": "2026-12-14",
+  "total_bytes": 205744
  },
  "snapshots": [
+  {
+   "date": "2026-12-14",
+   "period": "weekly",
+   "count": 18,
+   "fetched_at": "2026-12-14T23:23:27+08:00",
+   "signals": null,
+   "bytes": 6592,
+   "path": "data/2026/2026-12-14-weekly.json"
+  },
+  {
+   "date": "2026-12-14",
+   "period": "daily",
+   "count": 13,
+   "fetched_at": "2026-12-14T23:23:25+08:00",
+   "signals": null,
+   "bytes": 4630,
+   "path": "data/2026/2026-12-14-daily.json"
+  },
   {
    "date": "2026-12-13",
    "period": "daily",

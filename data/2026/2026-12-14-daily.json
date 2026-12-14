@@ -1,0 +1,127 @@
+{
+ "period": "daily",
+ "lang": null,
+ "date": "2026-12-14",
+ "fetched_at": "2026-12-14T23:23:25+08:00",
+ "source": "https://github.com/trending?since=daily",
+ "count": 13,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "twobirdsfly/Hentai-Park",
+   "stars_period": 3388,
+   "stars_total": 14495,
+   "language": "TypeScript",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+  },
+  {
+   "rank": 2,
+   "full_name": "heygen-com/hyperframes",
+   "stars_period": 2731,
+   "stars_total": 103182,
+   "language": "TypeScript",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+  },
+  {
+   "rank": 3,
+   "full_name": "mksglu/context-mode",
+   "stars_period": 1524,
+   "stars_total": 40025,
+   "language": "JavaScript",
+   "url": "https://github.com/mksglu/context-mode",
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+  },
+  {
+   "rank": 4,
+   "full_name": "abhinavxd/libredesk",
+   "stars_period": 773,
+   "stars_total": 4725,
+   "language": "Go",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+  },
+  {
+   "rank": 5,
+   "full_name": "NousResearch/hermes-agent",
+   "stars_period": 676,
+   "stars_total": 272077,
+   "language": "Python",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "description": "The agent that grows with you"
+  },
+  {
+   "rank": 6,
+   "full_name": "KeygraphHQ/shannon",
+   "stars_period": 672,
+   "stars_total": 53862,
+   "language": "TypeScript",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+  },
+  {
+   "rank": 7,
+   "full_name": "AlexsJones/llmfit",
+   "stars_period": 553,
+   "stars_total": 40603,
+   "language": "Rust",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "description": "Hundreds of models & providers. One command to find what runs on your hardware."
+  },
+  {
+   "rank": 8,
+   "full_name": "Alishahryar1/free-claude-code",
+   "stars_period": 500,
+   "stars_total": 79750,
+   "language": "Python",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+  },
+  {
+   "rank": 9,
+   "full_name": "Genymobile/scrcpy",
+   "stars_period": 165,
+   "stars_total": 157585,
+   "language": "C",
+   "url": "https://github.com/Genymobile/scrcpy",
+   "description": "Display and control your Android device"
+  },
+  {
+   "rank": 10,
+   "full_name": "horizon-rust/horizon",
+   "stars_period": 131,
+   "stars_total": 12471,
+   "language": "Rust",
+   "url": "https://github.com/horizon-rust/horizon",
+   "description": "Minecraft 26.3 rewritten in Rust."
+  },
+  {
+   "rank": 11,
+   "full_name": "openai/skills",
+   "stars_period": 99,
+   "stars_total": 29710,
+   "language": "Python",
+   "url": "https://github.com/openai/skills",
+   "description": "Skills Catalog for Codex"
+  },
+  {
+   "rank": 12,
+   "full_name": "openai/openai-cookbook",
+   "stars_period": 70,
+   "stars_total": 77984,
+   "language": "Jupyter Notebook",
+   "url": "https://github.com/openai/openai-cookbook",
+   "description": "Examples and guides for using the OpenAI API"
+  },
+  {
+   "rank": 13,
+   "full_name": "qbittorrent/qBittorrent",
+   "stars_period": 40,
+   "stars_total": 42515,
+   "language": "C++",
+   "url": "https://github.com/qbittorrent/qBittorrent",
+   "description": "qBittorrent BitTorrent client"
+  }
+ ]
+}

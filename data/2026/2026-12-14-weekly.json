@@ -1,0 +1,172 @@
+{
+ "period": "weekly",
+ "lang": null,
+ "date": "2026-12-14",
+ "fetched_at": "2026-12-14T23:23:27+08:00",
+ "source": "https://github.com/trending?since=weekly",
+ "count": 18,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "stablyai/orca",
+   "stars_period": 19830,
+   "stars_total": 182257,
+   "language": "TypeScript",
+   "url": "https://github.com/stablyai/orca",
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+  },
+  {
+   "rank": 2,
+   "full_name": "Niko1221/Strata",
+   "stars_period": 9653,
+   "stars_total": 63245,
+   "language": "C++",
+   "url": "https://github.com/Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+  },
+  {
+   "rank": 3,
+   "full_name": "magnitudedev/magnitude",
+   "stars_period": 8800,
+   "stars_total": 19425,
+   "language": "Rust",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+  },
+  {
+   "rank": 4,
+   "full_name": "hindsightai/hindsight",
+   "stars_period": 7709,
+   "stars_total": 73047,
+   "language": "Python",
+   "url": "https://github.com/hindsightai/hindsight",
+   "description": "Hindsight: Agent Memory That Learns"
+  },
+  {
+   "rank": 5,
+   "full_name": "tt-a1i/archify",
+   "stars_period": 5253,
+   "stars_total": 110103,
+   "language": "JavaScript",
+   "url": "https://github.com/tt-a1i/archify",
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+  },
+  {
+   "rank": 6,
+   "full_name": "RinDig/icm-architect",
+   "stars_period": 5251,
+   "stars_total": 12227,
+   "language": "Python",
+   "url": "https://github.com/RinDig/icm-architect",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+  },
+  {
+   "rank": 7,
+   "full_name": "langbot-app/LangBot",
+   "stars_period": 4981,
+   "stars_total": 24688,
+   "language": "Python",
+   "url": "https://github.com/langbot-app/LangBot",
+   "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+  },
+  {
+   "rank": 8,
+   "full_name": "thesysdev/openui",
+   "stars_period": 4643,
+   "stars_total": 23610,
+   "language": "TypeScript",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI"
+  },
+  {
+   "rank": 9,
+   "full_name": "BitterSecurity/Decepticon",
+   "stars_period": 3924,
+   "stars_total": 13271,
+   "language": "Python",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team"
+  },
+  {
+   "rank": 10,
+   "full_name": "mksglu/context-mode",
+   "stars_period": 3596,
+   "stars_total": 40025,
+   "language": "JavaScript",
+   "url": "https://github.com/mksglu/context-mode",
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+  },
+  {
+   "rank": 11,
+   "full_name": "jesdga95/basalt",
+   "stars_period": 3397,
+   "stars_total": 7015,
+   "language": "C++",
+   "url": "https://github.com/jesdga95/basalt",
+   "description": "Local inference engine optimized for NVIDIA Blackwell"
+  },
+  {
+   "rank": 12,
+   "full_name": "PurpleDoubleD/locally-uncensored",
+   "stars_period": 3362,
+   "stars_total": 8940,
+   "language": "TypeScript",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+  },
+  {
+   "rank": 13,
+   "full_name": "unslothai/unsloth",
+   "stars_period": 2418,
+   "stars_total": 83978,
+   "language": "Python",
+   "url": "https://github.com/unslothai/unsloth",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+  },
+  {
+   "rank": 14,
+   "full_name": "andrewyng/openworker",
+   "stars_period": 2385,
+   "stars_total": 23542,
+   "language": "Python",
+   "url": "https://github.com/andrewyng/openworker",
+   "description": ""
+  },
+  {
+   "rank": 15,
+   "full_name": "koala73/worldmonitor",
+   "stars_period": 2340,
+   "stars_total": 94684,
+   "language": "TypeScript",
+   "url": "https://github.com/koala73/worldmonitor",
+   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+  },
+  {
+   "rank": 16,
+   "full_name": "ethanplusai/sellbird",
+   "stars_period": 2271,
+   "stars_total": 11138,
+   "language": "Python",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
+  },
+  {
+   "rank": 17,
+   "full_name": "xtool-org/xtool",
+   "stars_period": 1582,
+   "stars_total": 18155,
+   "language": "Swift",
+   "url": "https://github.com/xtool-org/xtool",
+   "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+  },
+  {
+   "rank": 18,
+   "full_name": "forcedotcom/sf-skills",
+   "stars_period": 404,
+   "stars_total": 1621,
+   "language": "Python",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+  }
+ ]
+}
