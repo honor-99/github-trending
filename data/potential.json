@@ -1,29 +1,9 @@
 {
- "generated_at": "2026-12-14T23:23:27+08:00",
+ "generated_at": "2026-12-16T04:05:32+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 40,
- "excluded_count": 8,
+ "candidate_count": 39,
+ "excluded_count": 6,
  "items": [
-  {
-   "full_name": "twobirdsfly/Hentai-Park",
-   "score": 94.4,
-   "stars_period": 3388,
-   "stars_total": 14495,
-   "growth": 0.305,
-   "language": "TypeScript",
-   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-   "periods": [
-    "daily"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +3,388 star，相当于存量的 30.5%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 14,495 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
    "score": 94.4,
@@ -139,22 +119,40 @@
    ]
   },
   {
-   "full_name": "BitterSecurity/Decepticon",
+   "full_name": "backnotprop/plannotator",
    "score": 90.6,
-   "stars_period": 3924,
-   "stars_total": 13271,
-   "growth": 0.4198,
-   "language": "Python",
-   "description": "Autonomous Hacking Agent for Red Team",
+   "stars_period": 6094,
+   "stars_total": 15876,
+   "growth": 0.623,
+   "language": "TypeScript",
+   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
    "periods": [
-    "weekly"
+    "monthly"
    ],
    "streak": 1,
    "reasons": [
-    "本期 +3,924 star，相当于存量的 42.0%",
+    "本期 +6,094 star，相当于存量的 62.3%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 13,271 star，向上空间大",
+    "体量仅 15,876 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "danieldaeschle/rusty-teams",
+   "score": 90.3,
+   "stars_period": 616,
+   "stars_total": 1720,
+   "growth": 0.558,
+   "language": "Rust",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "periods": [
+    "daily"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +616 star，相当于存量的 55.8%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 1,720 star，向上空间大"
    ]
   }
  ]

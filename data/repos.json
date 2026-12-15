@@ -161,6 +161,13 @@
     "stars_total": 9508
    },
    {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1689,
+    "stars_total": 15616
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 9,
@@ -172,9 +179,9 @@
   "last_seen": "2026-12-14",
   "periods": {
    "daily": {
-    "last_date": "2026-12-09",
-    "streak": 3,
-    "times": 4
+    "last_date": "2026-12-16",
+    "streak": 1,
+    "times": 5
    },
    "weekly": {
     "last_date": "2026-12-14",
@@ -182,7 +189,7 @@
     "times": 1
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/BitterSecurity/Decepticon"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
@@ -1023,18 +1030,25 @@
     "rank": 5,
     "stars_period": 676,
     "stars_total": 272077
+   },
+   {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 671,
+    "stars_total": 272902
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "periods": {
    "daily": {
-    "last_date": "2026-12-14",
-    "streak": 2,
-    "times": 3
+    "last_date": "2026-12-16",
+    "streak": 3,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/NousResearch/hermes-agent"
  },
  "Nutlope/hallmark": {
@@ -2750,6 +2764,31 @@
   "times_on_board": 20,
   "url": "https://github.com/cursor/plugins"
  },
+ "danieldaeschle/rusty-teams": {
+  "description": "A fast, native Microsoft Teams chat client.",
+  "first_seen": "2026-12-16",
+  "full_name": "danieldaeschle/rusty-teams",
+  "history": [
+   {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 616,
+    "stars_total": 1720
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-16",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-16",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/danieldaeschle/rusty-teams"
+ },
  "debpalash/VoiceStudio": {
   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "first_seen": "2026-11-11",
@@ -3761,6 +3800,13 @@
     "stars_total": 103182
    },
    {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 3188,
+    "stars_total": 106445
+   },
+   {
     "date": "2026-11-11",
     "period": "monthly",
     "rank": 7,
@@ -3779,9 +3825,9 @@
   "last_seen": "2026-12-01",
   "periods": {
    "daily": {
-    "last_date": "2026-12-14",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-16",
+    "streak": 2,
+    "times": 2
    },
    "monthly": {
     "last_date": "2026-12-01",
@@ -3789,7 +3835,7 @@
     "times": 2
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/heygen-com/hyperframes"
  },
  "hindsightai/hindsight": {
@@ -3886,18 +3932,25 @@
     "rank": 10,
     "stars_period": 131,
     "stars_total": 12471
+   },
+   {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1215,
+    "stars_total": 13826
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "periods": {
    "daily": {
-    "last_date": "2026-12-14",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-16",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/horizon-rust/horizon"
  },
  "jackwener/OpenCLI": {
@@ -4417,6 +4470,13 @@
     "stars_total": 340765
    },
    {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 904,
+    "stars_total": 348106
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 3,
@@ -4428,9 +4488,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-06",
-    "streak": 2,
-    "times": 3
+    "last_date": "2026-12-16",
+    "streak": 1,
+    "times": 4
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -4438,7 +4498,7 @@
     "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/mattpocock/skills"
  },
  "max-sixty/worktrunk": {
@@ -4739,6 +4799,13 @@
     "stars_total": 40025
    },
    {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 970,
+    "stars_total": 41064
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 10,
@@ -4750,9 +4817,9 @@
   "last_seen": "2026-12-14",
   "periods": {
    "daily": {
-    "last_date": "2026-12-14",
-    "streak": 5,
-    "times": 5
+    "last_date": "2026-12-16",
+    "streak": 6,
+    "times": 6
    },
    "weekly": {
     "last_date": "2026-12-14",
@@ -4760,7 +4827,7 @@
     "times": 1
    }
   },
-  "times_on_board": 6,
+  "times_on_board": 7,
   "url": "https://github.com/mksglu/context-mode"
  },
  "morluto/rea": {
@@ -5320,6 +5387,13 @@
     "stars_total": 332283
    },
    {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 589,
+    "stars_total": 338417
+   },
+   {
     "date": "2026-12-07",
     "period": "weekly",
     "rank": 4,
@@ -5331,9 +5405,9 @@
   "last_seen": "2026-12-07",
   "periods": {
    "daily": {
-    "last_date": "2026-12-04",
-    "streak": 17,
-    "times": 17
+    "last_date": "2026-12-16",
+    "streak": 1,
+    "times": 18
    },
    "weekly": {
     "last_date": "2026-12-07",
@@ -5341,7 +5415,7 @@
     "times": 1
    }
   },
-  "times_on_board": 18,
+  "times_on_board": 19,
   "url": "https://github.com/obra/superpowers"
  },
  "obsidianmd/obsidian-skills": {
@@ -5425,6 +5499,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/openai/openai-cookbook"
+ },
+ "openai/plugins": {
+  "description": "OpenAI Plugins",
+  "first_seen": "2026-12-16",
+  "full_name": "openai/plugins",
+  "history": [
+   {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 232,
+    "stars_total": 9084
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-16",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-16",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/openai/plugins"
  },
  "openai/skills": {
   "description": "Skills Catalog for Codex",
@@ -6062,18 +6161,25 @@
     "rank": 10,
     "stars_period": 65,
     "stars_total": 48916
+   },
+   {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 109,
+    "stars_total": 49402
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-16",
   "periods": {
    "daily": {
-    "last_date": "2026-12-13",
+    "last_date": "2026-12-16",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/shiyu-coder/Kronos"
  },
  "solidjs/solid": {
@@ -6548,18 +6654,25 @@
     "rank": 1,
     "stars_period": 3388,
     "stars_total": 14495
+   },
+   {
+    "date": "2026-12-16",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 2655,
+    "stars_total": 17217
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "periods": {
    "daily": {
-    "last_date": "2026-12-14",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-16",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/twobirdsfly/Hentai-Park"
  },
  "unslothai/unsloth": {

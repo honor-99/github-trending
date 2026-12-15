@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-14T23:23:27+08:00",
+ "generated_at": "2026-12-16T04:05:32+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 48,
+ "project_count": 45,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
    "repo_count": 29,
-   "share": 0.604,
-   "stars_period_total": 300882,
-   "avg_stars_period": 10375,
+   "share": 0.644,
+   "stars_period_total": 299439,
+   "avg_stars_period": 10325,
    "languages": [
     "CSS",
     "Go",
     "JavaScript",
     "Python",
     "Rust",
-    "TypeScript"
+    "Shell"
    ],
    "repos": [
     {
@@ -209,16 +209,6 @@
      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
     },
     {
-     "full_name": "BitterSecurity/Decepticon",
-     "stars_period": 3924,
-     "stars_total": 13271,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Autonomous Hacking Agent for Red Team"
-    },
-    {
      "full_name": "PurpleDoubleD/locally-uncensored",
      "stars_period": 3362,
      "stars_total": 8940,
@@ -230,8 +220,8 @@
     },
     {
      "full_name": "heygen-com/hyperframes",
-     "stars_period": 2731,
-     "stars_total": 103182,
+     "stars_period": 3188,
+     "stars_total": 106445,
      "language": "TypeScript",
      "periods": [
       "daily",
@@ -260,9 +250,20 @@
      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, wr"
     },
     {
+     "full_name": "BitterSecurity/Decepticon",
+     "stars_period": 1689,
+     "stars_total": 15616,
+     "language": "Python",
+     "periods": [
+      "daily",
+      "weekly"
+     ],
+     "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
      "full_name": "mksglu/context-mode",
-     "stars_period": 1524,
-     "stars_total": 40025,
+     "stars_period": 970,
+     "stars_total": 41064,
      "language": "JavaScript",
      "periods": [
       "daily",
@@ -271,9 +272,19 @@
      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
     },
     {
+     "full_name": "mattpocock/skills",
+     "stars_period": 904,
+     "stars_total": 348106,
+     "language": "Shell",
+     "periods": [
+      "daily"
+     ],
+     "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
      "full_name": "NousResearch/hermes-agent",
-     "stars_period": 676,
-     "stars_total": 272077,
+     "stars_period": 671,
+     "stars_total": 272902,
      "language": "Python",
      "periods": [
       "daily"
@@ -281,14 +292,14 @@
      "description": "The agent that grows with you"
     },
     {
-     "full_name": "Alishahryar1/free-claude-code",
-     "stars_period": 500,
-     "stars_total": 79750,
-     "language": "Python",
+     "full_name": "obra/superpowers",
+     "stars_period": 589,
+     "stars_total": 338417,
+     "language": "Shell",
      "periods": [
       "daily"
      ],
-     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and n"
+     "description": "An agentic skills framework & software development methodology that works."
     },
     {
      "full_name": "forcedotcom/sf-skills",
@@ -299,25 +310,15 @@
       "weekly"
      ],
      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
-    },
-    {
-     "full_name": "openai/skills",
-     "stars_period": 99,
-     "stars_total": 29710,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Skills Catalog for Codex"
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 12,
-   "share": 0.25,
-   "stars_period_total": 58631,
-   "avg_stars_period": 4886,
+   "repo_count": 11,
+   "share": 0.244,
+   "stars_period_total": 57877,
+   "avg_stars_period": 5262,
    "languages": [
     "C++",
     "JavaScript",
@@ -387,16 +388,6 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
-     "full_name": "twobirdsfly/Hentai-Park",
-     "stars_period": 3388,
-     "stars_total": 14495,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
-    },
-    {
      "full_name": "PurpleDoubleD/locally-uncensored",
      "stars_period": 3362,
      "stars_total": 8940,
@@ -408,8 +399,8 @@
     },
     {
      "full_name": "heygen-com/hyperframes",
-     "stars_period": 2731,
-     "stars_total": 103182,
+     "stars_period": 3188,
+     "stars_total": 106445,
      "language": "TypeScript",
      "periods": [
       "daily",
@@ -418,9 +409,19 @@
      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
     },
     {
+     "full_name": "twobirdsfly/Hentai-Park",
+     "stars_period": 2655,
+     "stars_total": 17217,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
+    },
+    {
      "full_name": "mksglu/context-mode",
-     "stars_period": 1524,
-     "stars_total": 40025,
+     "stars_period": 970,
+     "stars_total": 41064,
      "language": "JavaScript",
      "periods": [
       "daily",
@@ -429,33 +430,23 @@
      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
     },
     {
-     "full_name": "Alishahryar1/free-claude-code",
-     "stars_period": 500,
-     "stars_total": 79750,
-     "language": "Python",
+     "full_name": "danieldaeschle/rusty-teams",
+     "stars_period": 616,
+     "stars_total": 1720,
+     "language": "Rust",
      "periods": [
       "daily"
      ],
-     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and n"
-    },
-    {
-     "full_name": "qbittorrent/qBittorrent",
-     "stars_period": 40,
-     "stars_total": 42515,
-     "language": "C++",
-     "periods": [
-      "daily"
-     ],
-     "description": "qBittorrent BitTorrent client"
+     "description": "A fast, native Microsoft Teams chat client."
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
-   "repo_count": 9,
-   "share": 0.188,
-   "stars_period_total": 80693,
-   "avg_stars_period": 8966,
+   "repo_count": 8,
+   "share": 0.178,
+   "stars_period_total": 79586,
+   "avg_stars_period": 9948,
    "languages": [
     "C++",
     "JavaScript",
@@ -535,40 +526,29 @@
     },
     {
      "full_name": "mksglu/context-mode",
-     "stars_period": 1524,
-     "stars_total": 40025,
+     "stars_period": 970,
+     "stars_total": 41064,
      "language": "JavaScript",
      "periods": [
       "daily",
       "weekly"
      ],
      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
-    },
-    {
-     "full_name": "AlexsJones/llmfit",
-     "stars_period": 553,
-     "stars_total": 40603,
-     "language": "Rust",
-     "periods": [
-      "daily"
-     ],
-     "description": "Hundreds of models & providers. One command to find what runs on your hardware."
     }
    ]
   },
   {
    "name": "其他 / 未归类",
-   "repo_count": 9,
-   "share": 0.188,
-   "stars_period_total": 54673,
-   "avg_stars_period": 6075,
+   "repo_count": 8,
+   "share": 0.178,
+   "stars_period_total": 55090,
+   "avg_stars_period": 6886,
    "languages": [
-    "C",
-    "Go",
-    "Jupyter Notebook",
+    "JavaScript",
     "Python",
     "Rust",
-    "Swift"
+    "Swift",
+    "TypeScript"
    ],
    "repos": [
     {
@@ -622,29 +602,9 @@
      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
     },
     {
-     "full_name": "abhinavxd/libredesk",
-     "stars_period": 773,
-     "stars_total": 4725,
-     "language": "Go",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
-    },
-    {
-     "full_name": "Genymobile/scrcpy",
-     "stars_period": 165,
-     "stars_total": 157585,
-     "language": "C",
-     "periods": [
-      "daily"
-     ],
-     "description": "Display and control your Android device"
-    },
-    {
      "full_name": "horizon-rust/horizon",
-     "stars_period": 131,
-     "stars_total": 12471,
+     "stars_period": 1215,
+     "stars_total": 13826,
      "language": "Rust",
      "periods": [
       "daily"
@@ -652,86 +612,31 @@
      "description": "Minecraft 26.3 rewritten in Rust."
     },
     {
-     "full_name": "openai/openai-cookbook",
-     "stars_period": 70,
-     "stars_total": 77984,
-     "language": "Jupyter Notebook",
-     "periods": [
-      "daily"
-     ],
-     "description": "Examples and guides for using the OpenAI API"
-    }
-   ]
-  },
-  {
-   "name": "安全 / 逆向",
-   "repo_count": 5,
-   "share": 0.104,
-   "stars_period_total": 76516,
-   "avg_stars_period": 15303,
-   "languages": [
-    "JavaScript",
-    "Python",
-    "Rust",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "cloudflare/security-audit-skill",
-     "stars_period": 26065,
-     "stars_total": 80626,
+     "full_name": "openai/plugins",
+     "stars_period": 232,
+     "stars_total": 9084,
      "language": "JavaScript",
      "periods": [
-      "monthly"
+      "daily"
      ],
-     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+     "description": "OpenAI Plugins"
     },
     {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 24242,
-     "stars_total": 30148,
+     "full_name": "shiyu-coder/Kronos",
+     "stars_period": 109,
+     "stars_total": 49402,
      "language": "Python",
      "periods": [
-      "monthly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
-    },
-    {
-     "full_name": "pbakaus/impeccable",
-     "stars_period": 22149,
-     "stars_total": 119592,
-     "language": "Rust",
-     "periods": [
-      "monthly"
-     ],
-     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
-     "full_name": "twobirdsfly/Hentai-Park",
-     "stars_period": 3388,
-     "stars_total": 14495,
-     "language": "TypeScript",
-     "periods": [
       "daily"
      ],
-     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
-    },
-    {
-     "full_name": "KeygraphHQ/shannon",
-     "stars_period": 672,
-     "stars_total": 53862,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabi"
+     "description": "Kronos: A Foundation Model for the Language of Financial Markets"
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
    "repo_count": 5,
-   "share": 0.104,
+   "share": 0.111,
    "stars_period_total": 40351,
    "avg_stars_period": 8070,
    "languages": [
@@ -792,64 +697,64 @@
    ]
   },
   {
-   "name": "音视频 / 多模态",
+   "name": "安全 / 逆向",
    "repo_count": 4,
-   "share": 0.083,
-   "stars_period_total": 11872,
-   "avg_stars_period": 2968,
+   "share": 0.089,
+   "stars_period_total": 75111,
+   "avg_stars_period": 18778,
    "languages": [
     "JavaScript",
     "Python",
+    "Rust",
     "TypeScript"
    ],
    "repos": [
     {
-     "full_name": "tt-a1i/archify",
-     "stars_period": 5253,
-     "stars_total": 110103,
+     "full_name": "cloudflare/security-audit-skill",
+     "stars_period": 26065,
+     "stars_total": 80626,
      "language": "JavaScript",
      "periods": [
-      "weekly"
+      "monthly"
      ],
-     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A"
+     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+    },
+    {
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 24242,
+     "stars_total": 30148,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+    },
+    {
+     "full_name": "pbakaus/impeccable",
+     "stars_period": 22149,
+     "stars_total": 119592,
+     "language": "Rust",
+     "periods": [
+      "monthly"
+     ],
+     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
      "full_name": "twobirdsfly/Hentai-Park",
-     "stars_period": 3388,
-     "stars_total": 14495,
+     "stars_period": 2655,
+     "stars_total": 17217,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
-    },
-    {
-     "full_name": "heygen-com/hyperframes",
-     "stars_period": 2731,
-     "stars_total": 103182,
-     "language": "TypeScript",
-     "periods": [
-      "daily",
-      "monthly"
-     ],
-     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
-    },
-    {
-     "full_name": "Alishahryar1/free-claude-code",
-     "stars_period": 500,
-     "stars_total": 79750,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and n"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
    "repo_count": 3,
-   "share": 0.062,
+   "share": 0.067,
    "stars_period_total": 26805,
    "avg_stars_period": 8935,
    "languages": [
@@ -891,7 +796,7 @@
   {
    "name": "自动化 / 效率",
    "repo_count": 3,
-   "share": 0.062,
+   "share": 0.067,
    "stars_period_total": 17202,
    "avg_stars_period": 5734,
    "languages": [
@@ -928,6 +833,50 @@
       "weekly"
      ],
      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, wr"
+    }
+   ]
+  },
+  {
+   "name": "音视频 / 多模态",
+   "repo_count": 3,
+   "share": 0.067,
+   "stars_period_total": 11096,
+   "avg_stars_period": 3699,
+   "languages": [
+    "JavaScript",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "tt-a1i/archify",
+     "stars_period": 5253,
+     "stars_total": 110103,
+     "language": "JavaScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A"
+    },
+    {
+     "full_name": "heygen-com/hyperframes",
+     "stars_period": 3188,
+     "stars_total": 106445,
+     "language": "TypeScript",
+     "periods": [
+      "daily",
+      "monthly"
+     ],
+     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
+    },
+    {
+     "full_name": "twobirdsfly/Hentai-Park",
+     "stars_period": 2655,
+     "stars_total": 17217,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
     }
    ]
   }
