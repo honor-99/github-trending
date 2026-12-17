@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T04:05:32+08:00",
+ "generated_at": "2026-12-17T14:57:25+08:00",
  "basis": "所有日/周/月快照里出现过的项目去重并集，按累计 star 总量降序（取最近一次上榜时的值）",
  "sort_key": "stars_total",
- "project_count": 155,
- "index_rows": 588,
- "snapshot_count": 40,
+ "project_count": 161,
+ "index_rows": 600,
+ "snapshot_count": 41,
  "first_date": "2026-11-11",
- "latest_date": "2026-12-16",
+ "latest_date": "2026-12-17",
  "period_counts": {
-  "daily": 32,
+  "daily": 33,
   "weekly": 6,
   "monthly": 2
  },
@@ -42,10 +42,10 @@
    "url": "https://github.com/mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
-   "stars_total": 348106,
-   "stars_total_date": "2026-12-16",
-   "stars_period_sum": 13820,
-   "appearances": 5,
+   "stars_total": 349975,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 15133,
+   "appearances": 6,
    "best_rank": 1,
    "periods": [
     "daily",
@@ -56,7 +56,7 @@
     "周榜"
    ],
    "times_by_period": {
-    "daily": 4,
+    "daily": 5,
     "weekly": 1
    },
    "first_seen": "2026-11-11",
@@ -502,6 +502,32 @@
    "place": 20
   },
   {
+   "full_name": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "language": "TypeScript",
+   "stars_total": 109043,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 47573,
+   "appearances": 5,
+   "best_rank": 1,
+   "periods": [
+    "daily",
+    "monthly"
+   ],
+   "period_labels": [
+    "日榜",
+    "月榜"
+   ],
+   "times_by_period": {
+    "daily": 3,
+    "monthly": 2
+   },
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-01",
+   "place": 21
+  },
+  {
    "full_name": "debpalash/VoiceStudio",
    "url": "https://github.com/debpalash/VoiceStudio",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
@@ -522,32 +548,6 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 21
-  },
-  {
-   "full_name": "heygen-com/hyperframes",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "language": "TypeScript",
-   "stars_total": 106445,
-   "stars_total_date": "2026-12-16",
-   "stars_period_sum": 45455,
-   "appearances": 4,
-   "best_rank": 1,
-   "periods": [
-    "daily",
-    "monthly"
-   ],
-   "period_labels": [
-    "日榜",
-    "月榜"
-   ],
-   "times_by_period": {
-    "daily": 2,
-    "monthly": 2
-   },
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-01",
    "place": 22
   },
   {
@@ -1110,6 +1110,29 @@
    "place": 45
   },
   {
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "language": "HTML",
+   "stars_total": 71647,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 753,
+   "appearances": 1,
+   "best_rank": 6,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 1
+   },
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "place": 46
+  },
+  {
    "full_name": "HKUDS/CLI-Anything",
    "url": "https://github.com/HKUDS/CLI-Anything",
    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
@@ -1130,7 +1153,7 @@
    },
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-04",
-   "place": 46
+   "place": 47
   },
   {
    "full_name": "prometheus/prometheus",
@@ -1153,7 +1176,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 47
+   "place": 48
   },
   {
    "full_name": "TheAlgorithms/Java",
@@ -1176,7 +1199,7 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "place": 48
+   "place": 49
   },
   {
    "full_name": "HKUDS/DeepTutor",
@@ -1199,7 +1222,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-01",
-   "place": 49
+   "place": 50
   },
   {
    "full_name": "Nutlope/hallmark",
@@ -1222,7 +1245,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-01",
-   "place": 50
+   "place": 51
   },
   {
    "full_name": "Niko1221/Strata",
@@ -1248,7 +1271,7 @@
    },
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-14",
-   "place": 51
+   "place": 52
   },
   {
    "full_name": "ChromeDevTools/chrome-devtools-mcp",
@@ -1274,7 +1297,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "place": 52
+   "place": 53
   },
   {
    "full_name": "jquery/jquery",
@@ -1297,7 +1320,7 @@
    },
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
-   "place": 53
+   "place": 54
   },
   {
    "full_name": "appwrite/appwrite",
@@ -1320,7 +1343,7 @@
    },
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
-   "place": 54
+   "place": 55
   },
   {
    "full_name": "alibaba/open-code-review",
@@ -1346,7 +1369,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "place": 55
+   "place": 56
   },
   {
    "full_name": "obsidianmd/obsidian-skills",
@@ -1369,7 +1392,7 @@
    },
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
-   "place": 56
+   "place": 57
   },
   {
    "full_name": "vercel-labs/agent-browser",
@@ -1398,7 +1421,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-16",
-   "place": 57
+   "place": 58
   },
   {
    "full_name": "KeygraphHQ/shannon",
@@ -1421,7 +1444,7 @@
    },
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-14",
-   "place": 58
+   "place": 59
   },
   {
    "full_name": "prettier/prettier",
@@ -1444,7 +1467,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 59
+   "place": 60
   },
   {
    "full_name": "tashfeenahmed/freellmapi",
@@ -1467,7 +1490,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 60
+   "place": 61
   },
   {
    "full_name": "shiyu-coder/Kronos",
@@ -1490,7 +1513,7 @@
    },
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-16",
-   "place": 61
+   "place": 62
   },
   {
    "full_name": "anthropics/claude-plugins-official",
@@ -1513,7 +1536,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 62
+   "place": 63
   },
   {
    "full_name": "p-e-w/heretic",
@@ -1536,7 +1559,7 @@
    },
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "place": 63
+   "place": 64
   },
   {
    "full_name": "yetone/magpie",
@@ -1559,7 +1582,7 @@
    },
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
-   "place": 64
+   "place": 65
   },
   {
    "full_name": "qbittorrent/qBittorrent",
@@ -1582,7 +1605,7 @@
    },
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "place": 65
+   "place": 66
   },
   {
    "full_name": "mksglu/context-mode",
@@ -1608,7 +1631,30 @@
    },
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-14",
-   "place": 66
+   "place": 67
+  },
+  {
+   "full_name": "gofiber/fiber",
+   "url": "https://github.com/gofiber/fiber",
+   "description": "⚡️ Express inspired web framework written in Go",
+   "language": "Go",
+   "stars_total": 40776,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 33,
+   "appearances": 1,
+   "best_rank": 11,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 1
+   },
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "place": 68
   },
   {
    "full_name": "AlexsJones/llmfit",
@@ -1631,7 +1677,30 @@
    },
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-14",
-   "place": 67
+   "place": 69
+  },
+  {
+   "full_name": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "language": "Go",
+   "stars_total": 40585,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 48,
+   "appearances": 1,
+   "best_rank": 10,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 1
+   },
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "place": 70
   },
   {
    "full_name": "Donchitos/Claude-Code-Game-Studios",
@@ -1654,7 +1723,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 68
+   "place": 71
   },
   {
    "full_name": "solidjs/solid",
@@ -1677,7 +1746,7 @@
    },
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
-   "place": 69
+   "place": 72
   },
   {
    "full_name": "elementalsouls/Claude-BugHunter",
@@ -1706,7 +1775,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-07",
-   "place": 70
+   "place": 73
   },
   {
    "full_name": "anthropics/knowledge-work-plugins",
@@ -1729,7 +1798,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 71
+   "place": 74
   },
   {
    "full_name": "nginx/nginx",
@@ -1752,7 +1821,7 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-04",
-   "place": 72
+   "place": 75
   },
   {
    "full_name": "meta/astryx",
@@ -1778,7 +1847,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-30",
-   "place": 73
+   "place": 76
   },
   {
    "full_name": "AgriciDaniel/claude-seo",
@@ -1801,7 +1870,7 @@
    },
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
-   "place": 74
+   "place": 77
   },
   {
    "full_name": "Infisical/infisical",
@@ -1824,7 +1893,7 @@
    },
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-07",
-   "place": 75
+   "place": 78
   },
   {
    "full_name": "jackwener/OpenCLI",
@@ -1847,7 +1916,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 76
+   "place": 79
   },
   {
    "full_name": "dream-num/univer",
@@ -1873,7 +1942,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "place": 77
+   "place": 80
   },
   {
    "full_name": "helm/helm",
@@ -1896,7 +1965,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 78
+   "place": 81
   },
   {
    "full_name": "goharbor/harbor",
@@ -1919,7 +1988,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 79
+   "place": 82
   },
   {
    "full_name": "QwenLM/qwen-code",
@@ -1942,7 +2011,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
-   "place": 80
+   "place": 83
   },
   {
    "full_name": "openai/skills",
@@ -1965,7 +2034,7 @@
    },
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "place": 81
+   "place": 84
   },
   {
    "full_name": "grafana/loki",
@@ -1988,7 +2057,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 82
+   "place": 85
   },
   {
    "full_name": "milind-soni/OpenMausBot",
@@ -2014,7 +2083,7 @@
    },
    "first_seen": "2026-12-01",
    "last_seen": "2026-11-16",
-   "place": 83
+   "place": 86
   },
   {
    "full_name": "rancher/rancher",
@@ -2037,7 +2106,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-09",
-   "place": 84
+   "place": 87
   },
   {
    "full_name": "jundot/omlx",
@@ -2060,7 +2129,7 @@
    },
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07",
-   "place": 85
+   "place": 88
   },
   {
    "full_name": "langbot-app/LangBot",
@@ -2086,7 +2155,7 @@
    },
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-14",
-   "place": 86
+   "place": 89
   },
   {
    "full_name": "XiaoYouChR/Ghost-Downloader-3",
@@ -2109,7 +2178,7 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-04",
-   "place": 87
+   "place": 90
   },
   {
    "full_name": "thesysdev/openui",
@@ -2135,7 +2204,7 @@
    },
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-14",
-   "place": 88
+   "place": 91
   },
   {
    "full_name": "andrewyng/openworker",
@@ -2161,7 +2230,7 @@
    },
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-14",
-   "place": 89
+   "place": 92
   },
   {
    "full_name": "KKKKhazix/khazix-skills",
@@ -2184,7 +2253,7 @@
    },
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
-   "place": 90
+   "place": 93
   },
   {
    "full_name": "zhouxiaoka/autoclip",
@@ -2210,7 +2279,7 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-07",
-   "place": 91
+   "place": 94
   },
   {
    "full_name": "cursor/plugins",
@@ -2236,7 +2305,7 @@
    },
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-07",
-   "place": 92
+   "place": 95
   },
   {
    "full_name": "ag-ui-protocol/ag-ui",
@@ -2262,7 +2331,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "place": 93
+   "place": 96
   },
   {
    "full_name": "vercel-labs/agent-desktop",
@@ -2285,7 +2354,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 94
+   "place": 97
   },
   {
    "full_name": "Universidade-Livre/ciencia-da-computacao",
@@ -2308,7 +2377,7 @@
    },
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
-   "place": 95
+   "place": 98
   },
   {
    "full_name": "anthropics/claude-quickstarts",
@@ -2331,7 +2400,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 96
+   "place": 99
   },
   {
    "full_name": "google/elephant-goldfish-model",
@@ -2354,7 +2423,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
-   "place": 97
+   "place": 100
   },
   {
    "full_name": "magnitudedev/magnitude",
@@ -2380,7 +2449,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-14",
-   "place": 98
+   "place": 101
   },
   {
    "full_name": "we-promise/sure",
@@ -2406,7 +2475,33 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-30",
-   "place": 99
+   "place": 102
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars_total": 18293,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 9643,
+   "appearances": 7,
+   "best_rank": 1,
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "period_labels": [
+    "日榜",
+    "周榜"
+   ],
+   "times_by_period": {
+    "daily": 6,
+    "weekly": 1
+   },
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-14",
+   "place": 103
   },
   {
    "full_name": "xtool-org/xtool",
@@ -2432,7 +2527,7 @@
    },
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-14",
-   "place": 100
+   "place": 104
   },
   {
    "full_name": "google-deepmind/mujoco",
@@ -2458,7 +2553,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-16",
-   "place": 101
+   "place": 105
   },
   {
    "full_name": "Tracer-Cloud/opensre",
@@ -2481,7 +2576,7 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-04",
-   "place": 102
+   "place": 106
   },
   {
    "full_name": "twobirdsfly/Hentai-Park",
@@ -2504,7 +2599,7 @@
    },
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-16",
-   "place": 103
+   "place": 107
   },
   {
    "full_name": "google-labs-code/stitch-skills",
@@ -2533,7 +2628,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-07",
-   "place": 104
+   "place": 108
   },
   {
    "full_name": "yc-software/qm",
@@ -2556,7 +2651,7 @@
    },
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "place": 105
+   "place": 109
   },
   {
    "full_name": "ggml-org/ggml",
@@ -2579,7 +2674,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
-   "place": 106
+   "place": 110
   },
   {
    "full_name": "The-PR-Agent/pr-agent",
@@ -2602,7 +2697,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 107
+   "place": 111
   },
   {
    "full_name": "backnotprop/plannotator",
@@ -2631,43 +2726,17 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "place": 108
-  },
-  {
-   "full_name": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "description": "Autonomous Hacking Agent for Red Team",
-   "language": "Python",
-   "stars_total": 15616,
-   "stars_total_date": "2026-12-16",
-   "stars_period_sum": 7029,
-   "appearances": 6,
-   "best_rank": 3,
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "period_labels": [
-    "日榜",
-    "周榜"
-   ],
-   "times_by_period": {
-    "daily": 5,
-    "weekly": 1
-   },
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
-   "place": 109
+   "place": 112
   },
   {
    "full_name": "horizon-rust/horizon",
    "url": "https://github.com/horizon-rust/horizon",
    "description": "Minecraft 26.3 rewritten in Rust.",
    "language": "Rust",
-   "stars_total": 13826,
-   "stars_total_date": "2026-12-16",
-   "stars_period_sum": 1346,
-   "appearances": 2,
+   "stars_total": 14964,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 2386,
+   "appearances": 3,
    "best_rank": 4,
    "periods": [
     "daily"
@@ -2676,11 +2745,11 @@
     "日榜"
    ],
    "times_by_period": {
-    "daily": 2
+    "daily": 3
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
-   "place": 110
+   "last_seen": "2026-12-17",
+   "place": 113
   },
   {
    "full_name": "openvinotoolkit/openvino",
@@ -2703,7 +2772,7 @@
    },
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-04",
-   "place": 111
+   "place": 114
   },
   {
    "full_name": "kajisho5/ffmpeg-skill",
@@ -2732,7 +2801,7 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-30",
-   "place": 112
+   "place": 115
   },
   {
    "full_name": "max-sixty/worktrunk",
@@ -2755,7 +2824,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 113
+   "place": 116
   },
   {
    "full_name": "openai/codex-security",
@@ -2778,7 +2847,7 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-13",
-   "place": 114
+   "place": 117
   },
   {
    "full_name": "kunkundi/crossdesk",
@@ -2801,7 +2870,7 @@
    },
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "place": 115
+   "place": 118
   },
   {
    "full_name": "RinDig/icm-architect",
@@ -2827,7 +2896,7 @@
    },
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-14",
-   "place": 116
+   "place": 119
   },
   {
    "full_name": "XiaomingX/ai-money-maker-handbook",
@@ -2850,7 +2919,7 @@
    },
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-12",
-   "place": 117
+   "place": 120
   },
   {
    "full_name": "GoogleChrome/modern-web-guidance-src",
@@ -2876,7 +2945,7 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-30",
-   "place": 118
+   "place": 121
   },
   {
    "full_name": "CopilotKit/OpenBot",
@@ -2899,7 +2968,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
-   "place": 119
+   "place": 122
   },
   {
    "full_name": "NVIDIA/auto-ontology",
@@ -2922,7 +2991,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 120
+   "place": 123
   },
   {
    "full_name": "ethanplusai/sellbird",
@@ -2948,7 +3017,30 @@
    },
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-14",
-   "place": 121
+   "place": 124
+  },
+  {
+   "full_name": "jamwithai/production-agentic-rag-course",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "description": "",
+   "language": "Python",
+   "stars_total": 11039,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 173,
+   "appearances": 1,
+   "best_rank": 9,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 1
+   },
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "place": 125
   },
   {
    "full_name": "mjmirza/app-store-compliance",
@@ -2971,7 +3063,7 @@
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-04",
-   "place": 122
+   "place": 126
   },
   {
    "full_name": "shadcn/improve",
@@ -2994,7 +3086,7 @@
    },
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
-   "place": 123
+   "place": 127
   },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
@@ -3017,7 +3109,7 @@
    },
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
-   "place": 124
+   "place": 128
   },
   {
    "full_name": "antoniaci/blackbird",
@@ -3040,7 +3132,30 @@
    },
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "place": 125
+   "place": 129
+  },
+  {
+   "full_name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "language": "JavaScript",
+   "stars_total": 10442,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 852,
+   "appearances": 2,
+   "best_rank": 7,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 2
+   },
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "place": 130
   },
   {
    "full_name": "MervinPraison/PraisonAI",
@@ -3063,7 +3178,7 @@
    },
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
-   "place": 126
+   "place": 131
   },
   {
    "full_name": "getarcaneapp/arcane",
@@ -3086,7 +3201,7 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19",
-   "place": 127
+   "place": 132
   },
   {
    "full_name": "zeux/meshoptimizer",
@@ -3109,30 +3224,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 128
-  },
-  {
-   "full_name": "openai/plugins",
-   "url": "https://github.com/openai/plugins",
-   "description": "OpenAI Plugins",
-   "language": "JavaScript",
-   "stars_total": 9084,
-   "stars_total_date": "2026-12-16",
-   "stars_period_sum": 232,
-   "appearances": 1,
-   "best_rank": 10,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 1
-   },
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "place": 129
+   "place": 133
   },
   {
    "full_name": "tradermonty/claude-trading-skills",
@@ -3158,7 +3250,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "place": 130
+   "place": 134
   },
   {
    "full_name": "PurpleDoubleD/locally-uncensored",
@@ -3184,7 +3276,7 @@
    },
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-14",
-   "place": 131
+   "place": 135
   },
   {
    "full_name": "fluxcd/flux2",
@@ -3207,7 +3299,7 @@
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "place": 132
+   "place": 136
   },
   {
    "full_name": "DeanChensj/jiangshan-map",
@@ -3230,7 +3322,7 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19",
-   "place": 133
+   "place": 137
   },
   {
    "full_name": "homeassistant-ai/ha-mcp",
@@ -3253,7 +3345,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-12",
-   "place": 134
+   "place": 138
   },
   {
    "full_name": "tokio-rs/topcoat",
@@ -3276,7 +3368,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 135
+   "place": 139
   },
   {
    "full_name": "jesdga95/basalt",
@@ -3302,7 +3394,7 @@
    },
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-14",
-   "place": 136
+   "place": 140
   },
   {
    "full_name": "ranxianglei/billion-context",
@@ -3328,7 +3420,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 137
+   "place": 141
   },
   {
    "full_name": "anomalyco/hex",
@@ -3351,7 +3443,7 @@
    },
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
-   "place": 138
+   "place": 142
   },
   {
    "full_name": "weave-os/router",
@@ -3374,7 +3466,7 @@
    },
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
-   "place": 139
+   "place": 143
   },
   {
    "full_name": "n8n-io/nod",
@@ -3397,7 +3489,7 @@
    },
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
-   "place": 140
+   "place": 144
   },
   {
    "full_name": "zed-industries/gpui",
@@ -3420,7 +3512,7 @@
    },
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-12",
-   "place": 141
+   "place": 145
   },
   {
    "full_name": "abhinavxd/libredesk",
@@ -3443,7 +3535,7 @@
    },
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-14",
-   "place": 142
+   "place": 146
   },
   {
    "full_name": "google-research/paper-orchestra",
@@ -3466,7 +3558,7 @@
    },
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-19",
-   "place": 143
+   "place": 147
   },
   {
    "full_name": "NVIDIA/SkillEvaluator",
@@ -3489,7 +3581,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-19",
-   "place": 144
+   "place": 148
   },
   {
    "full_name": "ArnasDon/wacrm",
@@ -3512,7 +3604,30 @@
    },
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07",
-   "place": 145
+   "place": 149
+  },
+  {
+   "full_name": "vllm-project/vllm-ascend",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "language": "Python",
+   "stars_total": 3413,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 6,
+   "appearances": 1,
+   "best_rank": 12,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 1
+   },
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "place": 150
   },
   {
    "full_name": "MiniMax-AI/minimax-code",
@@ -3535,7 +3650,7 @@
    },
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-12",
-   "place": 146
+   "place": 151
   },
   {
    "full_name": "ravindu644/Droidspaces-OSS",
@@ -3558,7 +3673,7 @@
    },
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
-   "place": 147
+   "place": 152
   },
   {
    "full_name": "Tencent/LoopForge",
@@ -3581,7 +3696,30 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-18",
-   "place": 148
+   "place": 153
+  },
+  {
+   "full_name": "danieldaeschle/rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "language": "Rust",
+   "stars_total": 2749,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 1441,
+   "appearances": 2,
+   "best_rank": 5,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 2
+   },
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "place": 154
   },
   {
    "full_name": "pookjw/HermesEnabler",
@@ -3607,7 +3745,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-30",
-   "place": 149
+   "place": 155
   },
   {
    "full_name": "figma/mcp-server-guide",
@@ -3630,7 +3768,7 @@
    },
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06",
-   "place": 150
+   "place": 156
   },
   {
    "full_name": "anthropics/formal-math",
@@ -3653,7 +3791,7 @@
    },
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "place": 151
+   "place": 157
   },
   {
    "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -3676,7 +3814,30 @@
    },
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
-   "place": 152
+   "place": 158
+  },
+  {
+   "full_name": "Zaneris/passenger",
+   "url": "https://github.com/Zaneris/passenger",
+   "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+   "language": "C#",
+   "stars_total": 1975,
+   "stars_total_date": "2026-12-17",
+   "stars_period_sum": 523,
+   "appearances": 1,
+   "best_rank": 8,
+   "periods": [
+    "daily"
+   ],
+   "period_labels": [
+    "日榜"
+   ],
+   "times_by_period": {
+    "daily": 1
+   },
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "place": 159
   },
   {
    "full_name": "ashhart/TensorFold",
@@ -3699,30 +3860,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
-   "place": 153
-  },
-  {
-   "full_name": "danieldaeschle/rusty-teams",
-   "url": "https://github.com/danieldaeschle/rusty-teams",
-   "description": "A fast, native Microsoft Teams chat client.",
-   "language": "Rust",
-   "stars_total": 1720,
-   "stars_total_date": "2026-12-16",
-   "stars_period_sum": 616,
-   "appearances": 1,
-   "best_rank": 8,
-   "periods": [
-    "daily"
-   ],
-   "period_labels": [
-    "日榜"
-   ],
-   "times_by_period": {
-    "daily": 1
-   },
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "place": 154
+   "place": 160
   },
   {
    "full_name": "forcedotcom/sf-skills",
@@ -3748,7 +3886,7 @@
    },
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-14",
-   "place": 155
+   "place": 161
   }
  ]
 }

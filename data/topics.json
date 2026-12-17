@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-16T04:05:32+08:00",
+ "generated_at": "2026-12-17T14:57:25+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 45,
+ "project_count": 47,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 29,
-   "share": 0.644,
-   "stars_period_total": 299439,
-   "avg_stars_period": 10325,
+   "repo_count": 30,
+   "share": 0.638,
+   "stars_period_total": 302518,
+   "avg_stars_period": 10084,
    "languages": [
+    "C#",
     "CSS",
     "Go",
+    "HTML",
     "JavaScript",
-    "Python",
-    "Rust",
-    "Shell"
+    "Python"
    ],
    "repos": [
     {
@@ -209,6 +209,16 @@
      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
     },
     {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 3596,
+     "stars_total": 40025,
+     "language": "JavaScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
      "full_name": "PurpleDoubleD/locally-uncensored",
      "stars_period": 3362,
      "stars_total": 8940,
@@ -219,15 +229,15 @@
      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker,"
     },
     {
-     "full_name": "heygen-com/hyperframes",
-     "stars_period": 3188,
-     "stars_total": 106445,
-     "language": "TypeScript",
+     "full_name": "BitterSecurity/Decepticon",
+     "stars_period": 2614,
+     "stars_total": 18293,
+     "language": "Python",
      "periods": [
       "daily",
-      "monthly"
+      "weekly"
      ],
-     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
+     "description": "Autonomous Hacking Agent for Red Team"
     },
     {
      "full_name": "koala73/worldmonitor",
@@ -250,31 +260,20 @@
      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, wr"
     },
     {
-     "full_name": "BitterSecurity/Decepticon",
-     "stars_period": 1689,
-     "stars_total": 15616,
-     "language": "Python",
+     "full_name": "heygen-com/hyperframes",
+     "stars_period": 2118,
+     "stars_total": 109043,
+     "language": "TypeScript",
      "periods": [
       "daily",
-      "weekly"
+      "monthly"
      ],
-     "description": "Autonomous Hacking Agent for Red Team"
-    },
-    {
-     "full_name": "mksglu/context-mode",
-     "stars_period": 970,
-     "stars_total": 41064,
-     "language": "JavaScript",
-     "periods": [
-      "daily",
-      "weekly"
-     ],
-     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
     },
     {
      "full_name": "mattpocock/skills",
-     "stars_period": 904,
-     "stars_total": 348106,
+     "stars_period": 1313,
+     "stars_total": 349975,
      "language": "Shell",
      "periods": [
       "daily"
@@ -282,24 +281,24 @@
      "description": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-     "full_name": "NousResearch/hermes-agent",
-     "stars_period": 671,
-     "stars_total": 272902,
-     "language": "Python",
+     "full_name": "shanraisshan/claude-code-best-practice",
+     "stars_period": 753,
+     "stars_total": 71647,
+     "language": "HTML",
      "periods": [
       "daily"
      ],
-     "description": "The agent that grows with you"
+     "description": "from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
-     "full_name": "obra/superpowers",
-     "stars_period": 589,
-     "stars_total": 338417,
-     "language": "Shell",
+     "full_name": "Zaneris/passenger",
+     "stars_period": 523,
+     "stars_total": 1975,
+     "language": "C#",
      "periods": [
       "daily"
      ],
-     "description": "An agentic skills framework & software development methodology that works."
+     "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memo"
     },
     {
      "full_name": "forcedotcom/sf-skills",
@@ -310,16 +309,27 @@
       "weekly"
      ],
      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+    },
+    {
+     "full_name": "jamwithai/production-agentic-rag-course",
+     "stars_period": 173,
+     "stars_total": 11039,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": ""
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
    "repo_count": 11,
-   "share": 0.244,
-   "stars_period_total": 57877,
-   "avg_stars_period": 5262,
+   "share": 0.234,
+   "stars_period_total": 57510,
+   "avg_stars_period": 5228,
    "languages": [
+    "C#",
     "C++",
     "JavaScript",
     "Python",
@@ -388,6 +398,16 @@
      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
     },
     {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 3596,
+     "stars_total": 40025,
+     "language": "JavaScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
      "full_name": "PurpleDoubleD/locally-uncensored",
      "stars_period": 3362,
      "stars_total": 8940,
@@ -399,8 +419,8 @@
     },
     {
      "full_name": "heygen-com/hyperframes",
-     "stars_period": 3188,
-     "stars_total": 106445,
+     "stars_period": 2118,
+     "stars_total": 109043,
      "language": "TypeScript",
      "periods": [
       "daily",
@@ -409,44 +429,33 @@
      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
     },
     {
-     "full_name": "twobirdsfly/Hentai-Park",
-     "stars_period": 2655,
-     "stars_total": 17217,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
-    },
-    {
-     "full_name": "mksglu/context-mode",
-     "stars_period": 970,
-     "stars_total": 41064,
-     "language": "JavaScript",
-     "periods": [
-      "daily",
-      "weekly"
-     ],
-     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
-    },
-    {
      "full_name": "danieldaeschle/rusty-teams",
-     "stars_period": 616,
-     "stars_total": 1720,
+     "stars_period": 825,
+     "stars_total": 2749,
      "language": "Rust",
      "periods": [
       "daily"
      ],
      "description": "A fast, native Microsoft Teams chat client."
+    },
+    {
+     "full_name": "Zaneris/passenger",
+     "stars_period": 523,
+     "stars_total": 1975,
+     "language": "C#",
+     "periods": [
+      "daily"
+     ],
+     "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memo"
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
-   "repo_count": 8,
-   "share": 0.178,
-   "stars_period_total": 79586,
-   "avg_stars_period": 9948,
+   "repo_count": 10,
+   "share": 0.213,
+   "stars_period_total": 82391,
+   "avg_stars_period": 8239,
    "languages": [
     "C++",
     "JavaScript",
@@ -505,6 +514,16 @@
      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
     },
     {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 3596,
+     "stars_total": 40025,
+     "language": "JavaScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
      "full_name": "jesdga95/basalt",
      "stars_period": 3397,
      "stars_total": 7015,
@@ -525,25 +544,35 @@
      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
     {
-     "full_name": "mksglu/context-mode",
-     "stars_period": 970,
-     "stars_total": 41064,
-     "language": "JavaScript",
+     "full_name": "jamwithai/production-agentic-rag-course",
+     "stars_period": 173,
+     "stars_total": 11039,
+     "language": "Python",
      "periods": [
-      "daily",
-      "weekly"
+      "daily"
      ],
-     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+     "description": ""
+    },
+    {
+     "full_name": "vllm-project/vllm-ascend",
+     "stars_period": 6,
+     "stars_total": 3413,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Community maintained hardware plugin for vLLM on Huawei Ascend"
     }
    ]
   },
   {
    "name": "其他 / 未归类",
    "repo_count": 8,
-   "share": 0.178,
-   "stars_period_total": 55090,
-   "avg_stars_period": 6886,
+   "share": 0.17,
+   "stars_period_total": 55227,
+   "avg_stars_period": 6903,
    "languages": [
+    "Go",
     "JavaScript",
     "Python",
     "Rust",
@@ -603,8 +632,8 @@
     },
     {
      "full_name": "horizon-rust/horizon",
-     "stars_period": 1215,
-     "stars_total": 13826,
+     "stars_period": 1040,
+     "stars_total": 14964,
      "language": "Rust",
      "periods": [
       "daily"
@@ -613,8 +642,8 @@
     },
     {
      "full_name": "openai/plugins",
-     "stars_period": 232,
-     "stars_total": 9084,
+     "stars_period": 620,
+     "stars_total": 10442,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -622,24 +651,26 @@
      "description": "OpenAI Plugins"
     },
     {
-     "full_name": "shiyu-coder/Kronos",
-     "stars_period": 109,
-     "stars_total": 49402,
-     "language": "Python",
+     "full_name": "gofiber/fiber",
+     "stars_period": 33,
+     "stars_total": 40776,
+     "language": "Go",
      "periods": [
       "daily"
      ],
-     "description": "Kronos: A Foundation Model for the Language of Financial Markets"
+     "description": "⚡️ Express inspired web framework written in Go"
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
-   "repo_count": 5,
-   "share": 0.111,
-   "stars_period_total": 40351,
-   "avg_stars_period": 8070,
+   "repo_count": 7,
+   "share": 0.149,
+   "stars_period_total": 40922,
+   "avg_stars_period": 5846,
    "languages": [
+    "C#",
+    "Go",
     "Python",
     "TypeScript"
    ],
@@ -693,20 +724,40 @@
       "weekly"
      ],
      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+     "full_name": "Zaneris/passenger",
+     "stars_period": 523,
+     "stars_total": 1975,
+     "language": "C#",
+     "periods": [
+      "daily"
+     ],
+     "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memo"
+    },
+    {
+     "full_name": "aquasecurity/trivy",
+     "stars_period": 48,
+     "stars_total": 40585,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
     }
    ]
   },
   {
    "name": "安全 / 逆向",
    "repo_count": 4,
-   "share": 0.089,
-   "stars_period_total": 75111,
-   "avg_stars_period": 18778,
+   "share": 0.085,
+   "stars_period_total": 72504,
+   "avg_stars_period": 18126,
    "languages": [
+    "Go",
     "JavaScript",
     "Python",
-    "Rust",
-    "TypeScript"
+    "Rust"
    ],
    "repos": [
     {
@@ -740,23 +791,23 @@
      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
-     "full_name": "twobirdsfly/Hentai-Park",
-     "stars_period": 2655,
-     "stars_total": 17217,
-     "language": "TypeScript",
+     "full_name": "aquasecurity/trivy",
+     "stars_period": 48,
+     "stars_total": 40585,
+     "language": "Go",
      "periods": [
       "daily"
      ],
-     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
+     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
-   "repo_count": 3,
-   "share": 0.067,
-   "stars_period_total": 26805,
-   "avg_stars_period": 8935,
+   "repo_count": 4,
+   "share": 0.085,
+   "stars_period_total": 26978,
+   "avg_stars_period": 6744,
    "languages": [
     "Python"
    ],
@@ -790,13 +841,23 @@
       "monthly"
      ],
      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+    },
+    {
+     "full_name": "jamwithai/production-agentic-rag-course",
+     "stars_period": 173,
+     "stars_total": 11039,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": ""
     }
    ]
   },
   {
    "name": "自动化 / 效率",
    "repo_count": 3,
-   "share": 0.067,
+   "share": 0.064,
    "stars_period_total": 17202,
    "avg_stars_period": 5734,
    "languages": [
@@ -838,10 +899,10 @@
   },
   {
    "name": "音视频 / 多模态",
-   "repo_count": 3,
-   "share": 0.067,
-   "stars_period_total": 11096,
-   "avg_stars_period": 3699,
+   "repo_count": 2,
+   "share": 0.043,
+   "stars_period_total": 7371,
+   "avg_stars_period": 3686,
    "languages": [
     "JavaScript",
     "TypeScript"
@@ -859,24 +920,14 @@
     },
     {
      "full_name": "heygen-com/hyperframes",
-     "stars_period": 3188,
-     "stars_total": 106445,
+     "stars_period": 2118,
+     "stars_total": 109043,
      "language": "TypeScript",
      "periods": [
       "daily",
       "monthly"
      ],
      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
-    },
-    {
-     "full_name": "twobirdsfly/Hentai-Park",
-     "stars_period": 2655,
-     "stars_total": 17217,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
     }
    ]
   }

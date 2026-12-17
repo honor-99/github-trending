@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-16T04:05:32+08:00",
+ "generated_at": "2026-12-17T14:57:25+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 39,
- "excluded_count": 6,
+ "candidate_count": 40,
+ "excluded_count": 7,
  "items": [
+  {
+   "full_name": "danieldaeschle/rusty-teams",
+   "score": 96.5,
+   "stars_period": 825,
+   "stars_total": 2749,
+   "growth": 0.4288,
+   "language": "Rust",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +825 star，相当于存量的 42.9%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 2,749 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
+   ]
+  },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
    "score": 94.4,
@@ -135,24 +154,6 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 15,876 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "danieldaeschle/rusty-teams",
-   "score": 90.3,
-   "stars_period": 616,
-   "stars_total": 1720,
-   "growth": 0.558,
-   "language": "Rust",
-   "description": "A fast, native Microsoft Teams chat client.",
-   "periods": [
-    "daily"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +616 star，相当于存量的 55.8%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 1,720 star，向上空间大"
    ]
   }
  ]
