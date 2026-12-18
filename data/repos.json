@@ -175,6 +175,13 @@
     "stars_total": 18293
    },
    {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1419,
+    "stars_total": 19412
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 9,
@@ -186,9 +193,9 @@
   "last_seen": "2026-12-14",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 2,
-    "times": 6
+    "last_date": "2026-12-18",
+    "streak": 3,
+    "times": 7
    },
    "weekly": {
     "last_date": "2026-12-14",
@@ -196,7 +203,7 @@
     "times": 1
    }
   },
-  "times_on_board": 7,
+  "times_on_board": 8,
   "url": "https://github.com/BitterSecurity/Decepticon"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
@@ -1683,7 +1690,7 @@
   "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
  },
  "Zaneris/passenger": {
-  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+  "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
   "first_seen": "2026-12-17",
   "full_name": "Zaneris/passenger",
   "history": [
@@ -1693,18 +1700,25 @@
     "rank": 8,
     "stars_period": 523,
     "stars_total": 1975
+   },
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 386,
+    "stars_total": 2212
    }
   ],
   "language": "C#",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-18",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/Zaneris/passenger"
  },
  "ZhuLinsen/daily_stock_analysis": {
@@ -2268,18 +2282,25 @@
     "rank": 10,
     "stars_period": 48,
     "stars_total": 40585
+   },
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 369,
+    "stars_total": 40893
    }
   ],
   "language": "Go",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-18",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/aquasecurity/trivy"
  },
  "ashhart/TensorFold": {
@@ -2658,6 +2679,31 @@
   "times_on_board": 5,
   "url": "https://github.com/cloudflare/security-audit-skill"
  },
+ "commaai/openpilot": {
+  "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "first_seen": "2026-12-18",
+  "full_name": "commaai/openpilot",
+  "history": [
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 218,
+    "stars_total": 65500
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-18",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-18",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/commaai/openpilot"
+ },
  "cursor/plugins": {
   "description": "Cursor plugin specification and official plugins",
   "first_seen": "2026-11-18",
@@ -2839,18 +2885,25 @@
     "rank": 5,
     "stars_period": 825,
     "stars_total": 2749
+   },
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 670,
+    "stars_total": 3124
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-18",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/danieldaeschle/rusty-teams"
  },
  "debpalash/VoiceStudio": {
@@ -3497,18 +3550,25 @@
     "rank": 11,
     "stars_period": 33,
     "stars_total": 40776
+   },
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 385,
+    "stars_total": 41032
    }
   ],
   "language": "Go",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-18",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/gofiber/fiber"
  },
  "goharbor/harbor": {
@@ -3572,6 +3632,31 @@
   },
   "times_on_board": 2,
   "url": "https://github.com/google-deepmind/mujoco"
+ },
+ "google-gemini/gemini-skills": {
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "first_seen": "2026-12-18",
+  "full_name": "google-gemini/gemini-skills",
+  "history": [
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 265,
+    "stars_total": 6165
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-18",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-18",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/google-gemini/gemini-skills"
  },
  "google-labs-code/stitch-skills": {
   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
@@ -4612,6 +4697,13 @@
     "stars_total": 349975
    },
    {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1347,
+    "stars_total": 351150
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 3,
@@ -4623,9 +4715,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 2,
-    "times": 5
+    "last_date": "2026-12-18",
+    "streak": 3,
+    "times": 6
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -4633,7 +4725,7 @@
     "times": 1
    }
   },
-  "times_on_board": 6,
+  "times_on_board": 7,
   "url": "https://github.com/mattpocock/skills"
  },
  "max-sixty/worktrunk": {
@@ -5529,6 +5621,13 @@
     "stars_total": 338417
    },
    {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 571,
+    "stars_total": 339946
+   },
+   {
     "date": "2026-12-07",
     "period": "weekly",
     "rank": 4,
@@ -5540,9 +5639,9 @@
   "last_seen": "2026-12-07",
   "periods": {
    "daily": {
-    "last_date": "2026-12-16",
+    "last_date": "2026-12-18",
     "streak": 1,
-    "times": 18
+    "times": 19
    },
    "weekly": {
     "last_date": "2026-12-07",
@@ -5550,7 +5649,7 @@
     "times": 1
    }
   },
-  "times_on_board": 19,
+  "times_on_board": 20,
   "url": "https://github.com/obra/superpowers"
  },
  "obsidianmd/obsidian-skills": {
@@ -5653,18 +5752,25 @@
     "rank": 7,
     "stars_period": 620,
     "stars_total": 10442
+   },
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1248,
+    "stars_total": 11533
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-18",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/openai/plugins"
  },
  "openai/skills": {
@@ -6254,18 +6360,25 @@
     "rank": 6,
     "stars_period": 753,
     "stars_total": 71647
+   },
+   {
+    "date": "2026-12-18",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1265,
+    "stars_total": 72793
    }
   ],
   "language": "HTML",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-18",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/shanraisshan/claude-code-best-practice"
  },
  "sherlock-project/sherlock": {
