@@ -1,0 +1,127 @@
+{
+ "period": "daily",
+ "lang": null,
+ "date": "2026-12-19",
+ "fetched_at": "2026-12-19T13:58:47+08:00",
+ "source": "https://github.com/trending?since=daily",
+ "count": 13,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "mattpocock/skills",
+   "stars_period": 1243,
+   "stars_total": 352256,
+   "language": "Shell",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  {
+   "rank": 2,
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "stars_period": 1184,
+   "stars_total": 73732,
+   "language": "HTML",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect"
+  },
+  {
+   "rank": 3,
+   "full_name": "openai/plugins",
+   "stars_period": 1136,
+   "stars_total": 12084,
+   "language": "JavaScript",
+   "url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins"
+  },
+  {
+   "rank": 4,
+   "full_name": "commaai/openpilot",
+   "stars_period": 719,
+   "stars_total": 65901,
+   "language": "Python",
+   "url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+  },
+  {
+   "rank": 5,
+   "full_name": "google-gemini/gemini-skills",
+   "stars_period": 718,
+   "stars_total": 6666,
+   "language": "Python",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions"
+  },
+  {
+   "rank": 6,
+   "full_name": "obra/superpowers",
+   "stars_period": 712,
+   "stars_total": 340530,
+   "language": "Shell",
+   "url": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works."
+  },
+  {
+   "rank": 7,
+   "full_name": "Leonxlnx/cinetic",
+   "stars_period": 677,
+   "stars_total": 4260,
+   "language": "TypeScript",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+  },
+  {
+   "rank": 8,
+   "full_name": "aquasecurity/trivy",
+   "stars_period": 323,
+   "stars_total": 41148,
+   "language": "Go",
+   "url": "https://github.com/aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+  },
+  {
+   "rank": 9,
+   "full_name": "unitycatalog/unitycatalog",
+   "stars_period": 68,
+   "stars_total": 4097,
+   "language": "Java",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "description": "Open, Multi-modal Catalog for Data & AI"
+  },
+  {
+   "rank": 10,
+   "full_name": "NVIDIA/physicsnemo",
+   "stars_period": 38,
+   "stars_total": 3870,
+   "language": "Python",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+  },
+  {
+   "rank": 11,
+   "full_name": "php/php-src",
+   "stars_period": 24,
+   "stars_total": 42005,
+   "language": "C",
+   "url": "https://github.com/php/php-src",
+   "description": "The PHP Interpreter"
+  },
+  {
+   "rank": 12,
+   "full_name": "fastrepl/anarlog",
+   "stars_period": 24,
+   "stars_total": 10675,
+   "language": "Rust",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+  },
+  {
+   "rank": 13,
+   "full_name": "vllm-project/vllm-ascend",
+   "stars_period": 22,
+   "stars_total": 3528,
+   "language": "Python",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend"
+  }
+ ]
+}

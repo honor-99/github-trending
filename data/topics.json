@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-18T14:21:02+08:00",
+ "generated_at": "2026-12-19T13:58:47+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 47,
+ "project_count": 50,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
    "repo_count": 31,
-   "share": 0.66,
-   "stars_period_total": 317433,
-   "avg_stars_period": 10240,
+   "share": 0.62,
+   "stars_period_total": 320638,
+   "avg_stars_period": 10343,
    "languages": [
-    "C#",
     "CSS",
     "Go",
     "HTML",
     "JavaScript",
-    "Python"
+    "Python",
+    "Rust"
    ],
    "repos": [
     {
@@ -219,6 +219,16 @@
      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
     },
     {
+     "full_name": "BitterSecurity/Decepticon",
+     "stars_period": 3924,
+     "stars_total": 13271,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
      "full_name": "mksglu/context-mode",
      "stars_period": 3596,
      "stars_total": 40025,
@@ -259,20 +269,9 @@
      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, wr"
     },
     {
-     "full_name": "BitterSecurity/Decepticon",
-     "stars_period": 1419,
-     "stars_total": 19412,
-     "language": "Python",
-     "periods": [
-      "daily",
-      "weekly"
-     ],
-     "description": "Autonomous Hacking Agent for Red Team"
-    },
-    {
      "full_name": "mattpocock/skills",
-     "stars_period": 1347,
-     "stars_total": 351150,
+     "stars_period": 1243,
+     "stars_total": 352256,
      "language": "Shell",
      "periods": [
       "daily"
@@ -281,8 +280,8 @@
     },
     {
      "full_name": "shanraisshan/claude-code-best-practice",
-     "stars_period": 1265,
-     "stars_total": 72793,
+     "stars_period": 1184,
+     "stars_total": 73732,
      "language": "HTML",
      "periods": [
       "daily"
@@ -290,14 +289,34 @@
      "description": "from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
+     "full_name": "google-gemini/gemini-skills",
+     "stars_period": 718,
+     "stars_total": 6666,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Skills for the Gemini API, SDK and model/agent interactions"
+    },
+    {
      "full_name": "obra/superpowers",
-     "stars_period": 571,
-     "stars_total": 339946,
+     "stars_period": 712,
+     "stars_total": 340530,
      "language": "Shell",
      "periods": [
       "daily"
      ],
      "description": "An agentic skills framework & software development methodology that works."
+    },
+    {
+     "full_name": "Leonxlnx/cinetic",
+     "stars_period": 677,
+     "stars_total": 4260,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Cinematic launch films and motion design from code, directed by your coding agent."
     },
     {
      "full_name": "forcedotcom/sf-skills",
@@ -308,35 +327,120 @@
       "weekly"
      ],
      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
-    },
+    }
+   ]
+  },
+  {
+   "name": "LLM / 模型与推理",
+   "repo_count": 9,
+   "share": 0.18,
+   "stars_period_total": 82234,
+   "avg_stars_period": 9137,
+   "languages": [
+    "C++",
+    "JavaScript",
+    "Python",
+    "Rust"
+   ],
+   "repos": [
     {
-     "full_name": "Zaneris/passenger",
-     "stars_period": 386,
-     "stars_total": 2212,
-     "language": "C#",
+     "full_name": "Ebony-Vinyl/dsh-our-free-model",
+     "stars_period": 40507,
+     "stars_total": 91416,
+     "language": "JavaScript",
      "periods": [
-      "daily"
+      "monthly"
      ],
-     "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previ"
+     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
     },
     {
-     "full_name": "google-gemini/gemini-skills",
-     "stars_period": 265,
-     "stars_total": 6165,
+     "full_name": "Niko1221/Strata",
+     "stars_period": 9653,
+     "stars_total": 63245,
+     "language": "C++",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+     "full_name": "AgriciDaniel/claude-seo",
+     "stars_period": 8860,
+     "stars_total": 33610,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
+    },
+    {
+     "full_name": "magnitudedev/magnitude",
+     "stars_period": 8800,
+     "stars_total": 19425,
+     "language": "Rust",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel,"
+    },
+    {
+     "full_name": "langbot-app/LangBot",
+     "stars_period": 4981,
+     "stars_total": 24688,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
+    },
+    {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 3596,
+     "stars_total": 40025,
+     "language": "JavaScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
+     "full_name": "jesdga95/basalt",
+     "stars_period": 3397,
+     "stars_total": 7015,
+     "language": "C++",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Local inference engine optimized for NVIDIA Blackwell"
+    },
+    {
+     "full_name": "unslothai/unsloth",
+     "stars_period": 2418,
+     "stars_total": 83978,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+     "full_name": "vllm-project/vllm-ascend",
+     "stars_period": 22,
+     "stars_total": 3528,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Skills for the Gemini API, SDK and model/agent interactions"
+     "description": "Community maintained hardware plugin for vLLM on Huawei Ascend"
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 10,
-   "share": 0.213,
-   "stars_period_total": 71870,
-   "avg_stars_period": 7187,
+   "repo_count": 9,
+   "share": 0.18,
+   "stars_period_total": 71200,
+   "avg_stars_period": 7911,
    "languages": [
     "C++",
     "JavaScript",
@@ -434,122 +538,17 @@
       "weekly"
      ],
      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker,"
-    },
-    {
-     "full_name": "danieldaeschle/rusty-teams",
-     "stars_period": 670,
-     "stars_total": 3124,
-     "language": "Rust",
-     "periods": [
-      "daily"
-     ],
-     "description": "A fast, native Microsoft Teams chat client."
-    }
-   ]
-  },
-  {
-   "name": "LLM / 模型与推理",
-   "repo_count": 8,
-   "share": 0.17,
-   "stars_period_total": 82212,
-   "avg_stars_period": 10276,
-   "languages": [
-    "C++",
-    "JavaScript",
-    "Python",
-    "Rust"
-   ],
-   "repos": [
-    {
-     "full_name": "Ebony-Vinyl/dsh-our-free-model",
-     "stars_period": 40507,
-     "stars_total": 91416,
-     "language": "JavaScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
-    },
-    {
-     "full_name": "Niko1221/Strata",
-     "stars_period": 9653,
-     "stars_total": 63245,
-     "language": "C++",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
-    },
-    {
-     "full_name": "AgriciDaniel/claude-seo",
-     "stars_period": 8860,
-     "stars_total": 33610,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
-    },
-    {
-     "full_name": "magnitudedev/magnitude",
-     "stars_period": 8800,
-     "stars_total": 19425,
-     "language": "Rust",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel,"
-    },
-    {
-     "full_name": "langbot-app/LangBot",
-     "stars_period": 4981,
-     "stars_total": 24688,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
-    },
-    {
-     "full_name": "mksglu/context-mode",
-     "stars_period": 3596,
-     "stars_total": 40025,
-     "language": "JavaScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
-    },
-    {
-     "full_name": "jesdga95/basalt",
-     "stars_period": 3397,
-     "stars_total": 7015,
-     "language": "C++",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Local inference engine optimized for NVIDIA Blackwell"
-    },
-    {
-     "full_name": "unslothai/unsloth",
-     "stars_period": 2418,
-     "stars_total": 83978,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     }
    ]
   },
   {
    "name": "其他 / 未归类",
    "repo_count": 7,
-   "share": 0.149,
-   "stars_period_total": 55167,
-   "avg_stars_period": 7881,
+   "share": 0.14,
+   "stars_period_total": 54694,
+   "avg_stars_period": 7813,
    "languages": [
-    "Go",
+    "C",
     "JavaScript",
     "Python",
     "Swift",
@@ -608,8 +607,8 @@
     },
     {
      "full_name": "openai/plugins",
-     "stars_period": 1248,
-     "stars_total": 11533,
+     "stars_period": 1136,
+     "stars_total": 12084,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -617,25 +616,24 @@
      "description": "OpenAI Plugins"
     },
     {
-     "full_name": "gofiber/fiber",
-     "stars_period": 385,
-     "stars_total": 41032,
-     "language": "Go",
+     "full_name": "php/php-src",
+     "stars_period": 24,
+     "stars_total": 42005,
+     "language": "C",
      "periods": [
       "daily"
      ],
-     "description": "⚡️ Express inspired web framework written in Go"
+     "description": "The PHP Interpreter"
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
-   "repo_count": 7,
-   "share": 0.149,
-   "stars_period_total": 41106,
-   "avg_stars_period": 5872,
+   "repo_count": 6,
+   "share": 0.12,
+   "stars_period_total": 40674,
+   "avg_stars_period": 6779,
    "languages": [
-    "C#",
     "Go",
     "Python",
     "TypeScript"
@@ -692,19 +690,9 @@
      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
     },
     {
-     "full_name": "Zaneris/passenger",
-     "stars_period": 386,
-     "stars_total": 2212,
-     "language": "C#",
-     "periods": [
-      "daily"
-     ],
-     "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previ"
-    },
-    {
      "full_name": "aquasecurity/trivy",
-     "stars_period": 369,
-     "stars_total": 40893,
+     "stars_period": 323,
+     "stars_total": 41148,
      "language": "Go",
      "periods": [
       "daily"
@@ -716,9 +704,9 @@
   {
    "name": "安全 / 逆向",
    "repo_count": 4,
-   "share": 0.085,
-   "stars_period_total": 72825,
-   "avg_stars_period": 18206,
+   "share": 0.08,
+   "stars_period_total": 72779,
+   "avg_stars_period": 18195,
    "languages": [
     "Go",
     "JavaScript",
@@ -758,8 +746,8 @@
     },
     {
      "full_name": "aquasecurity/trivy",
-     "stars_period": 369,
-     "stars_total": 40893,
+     "stars_period": 323,
+     "stars_total": 41148,
      "language": "Go",
      "periods": [
       "daily"
@@ -770,10 +758,10 @@
   },
   {
    "name": "学习 / 知识管理",
-   "repo_count": 3,
-   "share": 0.064,
-   "stars_period_total": 26805,
-   "avg_stars_period": 8935,
+   "repo_count": 4,
+   "share": 0.08,
+   "stars_period_total": 26843,
+   "avg_stars_period": 6711,
    "languages": [
     "Python"
    ],
@@ -807,15 +795,25 @@
       "monthly"
      ],
      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+    },
+    {
+     "full_name": "NVIDIA/physicsnemo",
+     "stars_period": 38,
+     "stars_total": 3870,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
     }
    ]
   },
   {
    "name": "自动化 / 效率",
-   "repo_count": 3,
-   "share": 0.064,
-   "stars_period_total": 17202,
-   "avg_stars_period": 5734,
+   "repo_count": 4,
+   "share": 0.08,
+   "stars_period_total": 17226,
+   "avg_stars_period": 4306,
    "languages": [
     "Python",
     "Rust"
@@ -850,13 +848,23 @@
       "weekly"
      ],
      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, wr"
+    },
+    {
+     "full_name": "fastrepl/anarlog",
+     "stars_period": 24,
+     "stars_total": 10675,
+     "language": "Rust",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     }
    ]
   },
   {
    "name": "音视频 / 多模态",
    "repo_count": 2,
-   "share": 0.043,
+   "share": 0.04,
    "stars_period_total": 22409,
    "avg_stars_period": 11204,
    "languages": [
@@ -887,46 +895,68 @@
    ]
   },
   {
-   "name": "游戏 / 图形",
-   "repo_count": 1,
-   "share": 0.021,
-   "stars_period_total": 386,
-   "avg_stars_period": 386,
-   "languages": [
-    "C#"
-   ],
-   "repos": [
-    {
-     "full_name": "Zaneris/passenger",
-     "stars_period": 386,
-     "stars_total": 2212,
-     "language": "C#",
-     "periods": [
-      "daily"
-     ],
-     "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previ"
-    }
-   ]
-  },
-  {
    "name": "机器人 / 硬件",
    "repo_count": 1,
-   "share": 0.021,
-   "stars_period_total": 218,
-   "avg_stars_period": 218,
+   "share": 0.02,
+   "stars_period_total": 719,
+   "avg_stars_period": 719,
    "languages": [
     "Python"
    ],
    "repos": [
     {
      "full_name": "commaai/openpilot",
-     "stars_period": 218,
-     "stars_total": 65500,
+     "stars_period": 719,
+     "stars_total": 65901,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+    }
+   ]
+  },
+  {
+   "name": "游戏 / 图形",
+   "repo_count": 1,
+   "share": 0.02,
+   "stars_period_total": 68,
+   "avg_stars_period": 68,
+   "languages": [
+    "Java"
+   ],
+   "repos": [
+    {
+     "full_name": "unitycatalog/unitycatalog",
+     "stars_period": 68,
+     "stars_total": 4097,
+     "language": "Java",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open, Multi-modal Catalog for Data & AI"
+    }
+   ]
+  },
+  {
+   "name": "数据 / 爬虫",
+   "repo_count": 1,
+   "share": 0.02,
+   "stars_period_total": 24,
+   "avg_stars_period": 24,
+   "languages": [
+    "Rust"
+   ],
+   "repos": [
+    {
+     "full_name": "fastrepl/anarlog",
+     "stars_period": 24,
+     "stars_total": 10675,
+     "language": "Rust",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     }
    ]
   }

@@ -822,6 +822,31 @@
   "times_on_board": 2,
   "url": "https://github.com/KeygraphHQ/shannon"
  },
+ "Leonxlnx/cinetic": {
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "first_seen": "2026-12-19",
+  "full_name": "Leonxlnx/cinetic",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 677,
+    "stars_total": 4260
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-19",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-19",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Leonxlnx/cinetic"
+ },
  "MervinPraison/PraisonAI": {
   "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
   "first_seen": "2026-12-12",
@@ -949,6 +974,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/NVIDIA/auto-ontology"
+ },
+ "NVIDIA/physicsnemo": {
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "first_seen": "2026-12-19",
+  "full_name": "NVIDIA/physicsnemo",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 38,
+    "stars_total": 3870
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-19",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-19",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/NVIDIA/physicsnemo"
  },
  "NationalSecurityAgency/ghidra": {
   "description": "Ghidra is a software reverse engineering (SRE) framework",
@@ -2289,18 +2339,25 @@
     "rank": 9,
     "stars_period": 369,
     "stars_total": 40893
+   },
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 323,
+    "stars_total": 41148
    }
   ],
   "language": "Go",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-19",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/aquasecurity/trivy"
  },
  "ashhart/TensorFold": {
@@ -2690,18 +2747,25 @@
     "rank": 11,
     "stars_period": 218,
     "stars_total": 65500
+   },
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 719,
+    "stars_total": 65901
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-19",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/commaai/openpilot"
  },
  "cursor/plugins": {
@@ -3226,6 +3290,31 @@
   "times_on_board": 2,
   "url": "https://github.com/ethanplusai/sellbird"
  },
+ "fastrepl/anarlog": {
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "first_seen": "2026-12-19",
+  "full_name": "fastrepl/anarlog",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 24,
+    "stars_total": 10675
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-19",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-19",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/fastrepl/anarlog"
+ },
  "figma/mcp-server-guide": {
   "description": "A guide on how to use the Figma MCP server",
   "first_seen": "2026-12-06",
@@ -3644,18 +3733,25 @@
     "rank": 10,
     "stars_period": 265,
     "stars_total": 6165
+   },
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 718,
+    "stars_total": 6666
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-19",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/google-gemini/gemini-skills"
  },
  "google-labs-code/stitch-skills": {
@@ -4704,6 +4800,13 @@
     "stars_total": 351150
    },
    {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1243,
+    "stars_total": 352256
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 3,
@@ -4715,9 +4818,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 3,
-    "times": 6
+    "last_date": "2026-12-19",
+    "streak": 4,
+    "times": 7
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -4725,7 +4828,7 @@
     "times": 1
    }
   },
-  "times_on_board": 7,
+  "times_on_board": 8,
   "url": "https://github.com/mattpocock/skills"
  },
  "max-sixty/worktrunk": {
@@ -5628,6 +5731,13 @@
     "stars_total": 339946
    },
    {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 712,
+    "stars_total": 340530
+   },
+   {
     "date": "2026-12-07",
     "period": "weekly",
     "rank": 4,
@@ -5639,9 +5749,9 @@
   "last_seen": "2026-12-07",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 1,
-    "times": 19
+    "last_date": "2026-12-19",
+    "streak": 2,
+    "times": 20
    },
    "weekly": {
     "last_date": "2026-12-07",
@@ -5649,7 +5759,7 @@
     "times": 1
    }
   },
-  "times_on_board": 20,
+  "times_on_board": 21,
   "url": "https://github.com/obra/superpowers"
  },
  "obsidianmd/obsidian-skills": {
@@ -5759,18 +5869,25 @@
     "rank": 4,
     "stars_period": 1248,
     "stars_total": 11533
+   },
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1136,
+    "stars_total": 12084
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-19",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/openai/plugins"
  },
  "openai/skills": {
@@ -5984,6 +6101,31 @@
   },
   "times_on_board": 2,
   "url": "https://github.com/pbakaus/impeccable"
+ },
+ "php/php-src": {
+  "description": "The PHP Interpreter",
+  "first_seen": "2026-12-19",
+  "full_name": "php/php-src",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 24,
+    "stars_total": 42005
+   }
+  ],
+  "language": "C",
+  "last_seen": "2026-12-19",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-19",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/php/php-src"
  },
  "pingdotgg/t3code": {
   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
@@ -6367,18 +6509,25 @@
     "rank": 3,
     "stars_period": 1265,
     "stars_total": 72793
+   },
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1184,
+    "stars_total": 73732
    }
   ],
   "language": "HTML",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-19",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/shanraisshan/claude-code-best-practice"
  },
  "sherlock-project/sherlock": {
@@ -6955,6 +7104,31 @@
   "times_on_board": 3,
   "url": "https://github.com/twobirdsfly/Hentai-Park"
  },
+ "unitycatalog/unitycatalog": {
+  "description": "Open, Multi-modal Catalog for Data & AI",
+  "first_seen": "2026-12-19",
+  "full_name": "unitycatalog/unitycatalog",
+  "history": [
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 68,
+    "stars_total": 4097
+   }
+  ],
+  "language": "Java",
+  "last_seen": "2026-12-19",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-19",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/unitycatalog/unitycatalog"
+ },
  "unslothai/unsloth": {
   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "first_seen": "2026-12-06",
@@ -7112,18 +7286,25 @@
     "rank": 12,
     "stars_period": 6,
     "stars_total": 3413
+   },
+   {
+    "date": "2026-12-19",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 22,
+    "stars_total": 3528
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-19",
   "periods": {
    "daily": {
-    "last_date": "2026-12-17",
+    "last_date": "2026-12-19",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/vllm-project/vllm-ascend"
  },
  "we-promise/sure": {

@@ -1,28 +1,9 @@
 {
- "generated_at": "2026-12-18T14:21:02+08:00",
+ "generated_at": "2026-12-19T13:58:47+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 43,
- "excluded_count": 4,
+ "candidate_count": 41,
+ "excluded_count": 9,
  "items": [
-  {
-   "full_name": "danieldaeschle/rusty-teams",
-   "score": 100,
-   "stars_period": 670,
-   "stars_total": 3124,
-   "growth": 0.273,
-   "language": "Rust",
-   "description": "A fast, native Microsoft Teams chat client.",
-   "periods": [
-    "daily"
-   ],
-   "streak": 3,
-   "reasons": [
-    "本期 +670 star，相当于存量的 27.3%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 3,124 star，向上空间大",
-    "连续 3 期在榜，热度不是一次性"
-   ]
-  },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
    "score": 94.4,
@@ -134,6 +115,25 @@
     "本期 +6,043 star，相当于存量的 68.6%",
     "刚进榜单，还没被反复曝光",
     "体量仅 14,850 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "BitterSecurity/Decepticon",
+   "score": 90.6,
+   "stars_period": 3924,
+   "stars_total": 13271,
+   "growth": 0.4198,
+   "language": "Python",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "periods": [
+    "weekly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +3,924 star，相当于存量的 42.0%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 13,271 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
