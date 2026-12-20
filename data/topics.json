@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-19T13:58:47+08:00",
+ "generated_at": "2026-12-20T13:57:30+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 50,
+ "project_count": 51,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 31,
-   "share": 0.62,
-   "stars_period_total": 320638,
-   "avg_stars_period": 10343,
+   "repo_count": 33,
+   "share": 0.647,
+   "stars_period_total": 319546,
+   "avg_stars_period": 9683,
    "languages": [
     "CSS",
     "Go",
-    "HTML",
     "JavaScript",
     "Python",
-    "Rust"
+    "Rust",
+    "Shell"
    ],
    "repos": [
     {
@@ -269,9 +269,19 @@
      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, wr"
     },
     {
+     "full_name": "Leonxlnx/cinetic",
+     "stars_period": 1319,
+     "stars_total": 5598,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
      "full_name": "mattpocock/skills",
-     "stars_period": 1243,
-     "stars_total": 352256,
+     "stars_period": 1170,
+     "stars_total": 353216,
      "language": "Shell",
      "periods": [
       "daily"
@@ -279,44 +289,14 @@
      "description": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
-     "full_name": "shanraisshan/claude-code-best-practice",
-     "stars_period": 1184,
-     "stars_total": 73732,
-     "language": "HTML",
-     "periods": [
-      "daily"
-     ],
-     "description": "from vibe coding to agentic engineering - practice makes claude perfect"
-    },
-    {
      "full_name": "google-gemini/gemini-skills",
-     "stars_period": 718,
-     "stars_total": 6666,
+     "stars_period": 464,
+     "stars_total": 7199,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Skills for the Gemini API, SDK and model/agent interactions"
-    },
-    {
-     "full_name": "obra/superpowers",
-     "stars_period": 712,
-     "stars_total": 340530,
-     "language": "Shell",
-     "periods": [
-      "daily"
-     ],
-     "description": "An agentic skills framework & software development methodology that works."
-    },
-    {
-     "full_name": "Leonxlnx/cinetic",
-     "stars_period": 677,
-     "stars_total": 4260,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Cinematic launch films and motion design from code, directed by your coding agent."
     },
     {
      "full_name": "forcedotcom/sf-skills",
@@ -327,16 +307,57 @@
       "weekly"
      ],
      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+    },
+    {
+     "full_name": "0x4m4/hexstrike-ai",
+     "stars_period": 299,
+     "stars_total": 15851,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pente"
+    },
+    {
+     "full_name": "sickn33/agentic-awesome-skills",
+     "stars_period": 91,
+     "stars_total": 52273,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
+    },
+    {
+     "full_name": "HKUDS/Vibe-Trading",
+     "stars_period": 78,
+     "stars_total": 40821,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+     "full_name": "HiveForensics-AI/knolo-core",
+     "stars_period": 21,
+     "stars_total": 526,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it loc"
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
-   "repo_count": 9,
-   "share": 0.18,
-   "stars_period_total": 82234,
-   "avg_stars_period": 9137,
+   "repo_count": 10,
+   "share": 0.196,
+   "stars_period_total": 82588,
+   "avg_stars_period": 8259,
    "languages": [
+    "C",
     "C++",
     "JavaScript",
     "Python",
@@ -424,23 +445,33 @@
      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
     {
-     "full_name": "vllm-project/vllm-ascend",
-     "stars_period": 22,
-     "stars_total": 3528,
+     "full_name": "0x4m4/hexstrike-ai",
+     "stars_period": 299,
+     "stars_total": 15851,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Community maintained hardware plugin for vLLM on Huawei Ascend"
+     "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pente"
+    },
+    {
+     "full_name": "antirez/ds4",
+     "stars_period": 77,
+     "stars_total": 24905,
+     "language": "C",
+     "periods": [
+      "daily"
+     ],
+     "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 9,
-   "share": 0.18,
-   "stars_period_total": 71200,
-   "avg_stars_period": 7911,
+   "repo_count": 10,
+   "share": 0.196,
+   "stars_period_total": 71291,
+   "avg_stars_period": 7129,
    "languages": [
     "C++",
     "JavaScript",
@@ -538,18 +569,26 @@
       "weekly"
      ],
      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker,"
+    },
+    {
+     "full_name": "sickn33/agentic-awesome-skills",
+     "stars_period": 91,
+     "stars_total": 52273,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
     }
    ]
   },
   {
    "name": "其他 / 未归类",
    "repo_count": 7,
-   "share": 0.14,
-   "stars_period_total": 54694,
-   "avg_stars_period": 7813,
+   "share": 0.137,
+   "stars_period_total": 54013,
+   "avg_stars_period": 7716,
    "languages": [
-    "C",
-    "JavaScript",
     "Python",
     "Swift",
     "TypeScript"
@@ -606,35 +645,34 @@
      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
     },
     {
-     "full_name": "openai/plugins",
-     "stars_period": 1136,
-     "stars_total": 12084,
-     "language": "JavaScript",
+     "full_name": "google/GNM",
+     "stars_period": 351,
+     "stars_total": 3192,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "OpenAI Plugins"
+     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
     },
     {
-     "full_name": "php/php-src",
-     "stars_period": 24,
-     "stars_total": 42005,
-     "language": "C",
+     "full_name": "seemoo-lab/openhaystack",
+     "stars_period": 128,
+     "stars_total": 15044,
+     "language": "Swift",
      "periods": [
       "daily"
      ],
-     "description": "The PHP Interpreter"
+     "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
    "repo_count": 6,
-   "share": 0.12,
-   "stars_period_total": 40674,
-   "avg_stars_period": 6779,
+   "share": 0.118,
+   "stars_period_total": 40650,
+   "avg_stars_period": 6775,
    "languages": [
-    "Go",
     "Python",
     "TypeScript"
    ],
@@ -690,79 +728,25 @@
      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
     },
     {
-     "full_name": "aquasecurity/trivy",
-     "stars_period": 323,
-     "stars_total": 41148,
-     "language": "Go",
-     "periods": [
-      "daily"
-     ],
-     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
-    }
-   ]
-  },
-  {
-   "name": "安全 / 逆向",
-   "repo_count": 4,
-   "share": 0.08,
-   "stars_period_total": 72779,
-   "avg_stars_period": 18195,
-   "languages": [
-    "Go",
-    "JavaScript",
-    "Python",
-    "Rust"
-   ],
-   "repos": [
-    {
-     "full_name": "cloudflare/security-audit-skill",
-     "stars_period": 26065,
-     "stars_total": 80626,
-     "language": "JavaScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 24242,
-     "stars_total": 30148,
+     "full_name": "0x4m4/hexstrike-ai",
+     "stars_period": 299,
+     "stars_total": 15851,
      "language": "Python",
      "periods": [
-      "monthly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
-    },
-    {
-     "full_name": "pbakaus/impeccable",
-     "stars_period": 22149,
-     "stars_total": 119592,
-     "language": "Rust",
-     "periods": [
-      "monthly"
-     ],
-     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
-     "full_name": "aquasecurity/trivy",
-     "stars_period": 323,
-     "stars_total": 41148,
-     "language": "Go",
-     "periods": [
       "daily"
      ],
-     "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+     "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pente"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
-   "repo_count": 4,
-   "share": 0.08,
-   "stars_period_total": 26843,
-   "avg_stars_period": 6711,
+   "repo_count": 5,
+   "share": 0.098,
+   "stars_period_total": 27130,
+   "avg_stars_period": 5426,
    "languages": [
+    "JavaScript",
     "Python"
    ],
    "repos": [
@@ -798,22 +782,85 @@
     },
     {
      "full_name": "NVIDIA/physicsnemo",
-     "stars_period": 38,
-     "stars_total": 3870,
+     "stars_period": 304,
+     "stars_total": 4179,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+    },
+    {
+     "full_name": "HiveForensics-AI/knolo-core",
+     "stars_period": 21,
+     "stars_total": 526,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it loc"
+    }
+   ]
+  },
+  {
+   "name": "音视频 / 多模态",
+   "repo_count": 4,
+   "share": 0.078,
+   "stars_period_total": 22595,
+   "avg_stars_period": 5649,
+   "languages": [
+    "JavaScript",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "heygen-com/hyperframes",
+     "stars_period": 17156,
+     "stars_total": 93374,
+     "language": "TypeScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
+    },
+    {
+     "full_name": "tt-a1i/archify",
+     "stars_period": 5253,
+     "stars_total": 110103,
+     "language": "JavaScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A"
+    },
+    {
+     "full_name": "immich-app/immich",
+     "stars_period": 165,
+     "stars_total": 122442,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "High performance self-hosted photo and video management solution."
+    },
+    {
+     "full_name": "HiveForensics-AI/knolo-core",
+     "stars_period": 21,
+     "stars_total": 526,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it loc"
     }
    ]
   },
   {
    "name": "自动化 / 效率",
    "repo_count": 4,
-   "share": 0.08,
-   "stars_period_total": 17226,
-   "avg_stars_period": 4306,
+   "share": 0.078,
+   "stars_period_total": 17797,
+   "avg_stars_period": 4449,
    "languages": [
     "Python",
     "Rust"
@@ -851,8 +898,8 @@
     },
     {
      "full_name": "fastrepl/anarlog",
-     "stars_period": 24,
-     "stars_total": 10675,
+     "stars_period": 595,
+     "stars_total": 11194,
      "language": "Rust",
      "periods": [
       "daily"
@@ -862,79 +909,46 @@
    ]
   },
   {
-   "name": "音视频 / 多模态",
-   "repo_count": 2,
-   "share": 0.04,
-   "stars_period_total": 22409,
-   "avg_stars_period": 11204,
+   "name": "安全 / 逆向",
+   "repo_count": 3,
+   "share": 0.059,
+   "stars_period_total": 72456,
+   "avg_stars_period": 24152,
    "languages": [
     "JavaScript",
-    "TypeScript"
+    "Python",
+    "Rust"
    ],
    "repos": [
     {
-     "full_name": "heygen-com/hyperframes",
-     "stars_period": 17156,
-     "stars_total": 93374,
-     "language": "TypeScript",
+     "full_name": "cloudflare/security-audit-skill",
+     "stars_period": 26065,
+     "stars_total": 80626,
+     "language": "JavaScript",
      "periods": [
       "monthly"
      ],
-     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
+     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
     },
     {
-     "full_name": "tt-a1i/archify",
-     "stars_period": 5253,
-     "stars_total": 110103,
-     "language": "JavaScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A"
-    }
-   ]
-  },
-  {
-   "name": "机器人 / 硬件",
-   "repo_count": 1,
-   "share": 0.02,
-   "stars_period_total": 719,
-   "avg_stars_period": 719,
-   "languages": [
-    "Python"
-   ],
-   "repos": [
-    {
-     "full_name": "commaai/openpilot",
-     "stars_period": 719,
-     "stars_total": 65901,
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 24242,
+     "stars_total": 30148,
      "language": "Python",
      "periods": [
-      "daily"
+      "monthly"
      ],
-     "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
-    }
-   ]
-  },
-  {
-   "name": "游戏 / 图形",
-   "repo_count": 1,
-   "share": 0.02,
-   "stars_period_total": 68,
-   "avg_stars_period": 68,
-   "languages": [
-    "Java"
-   ],
-   "repos": [
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+    },
     {
-     "full_name": "unitycatalog/unitycatalog",
-     "stars_period": 68,
-     "stars_total": 4097,
-     "language": "Java",
+     "full_name": "pbakaus/impeccable",
+     "stars_period": 22149,
+     "stars_total": 119592,
+     "language": "Rust",
      "periods": [
-      "daily"
+      "monthly"
      ],
-     "description": "Open, Multi-modal Catalog for Data & AI"
+     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     }
    ]
   },
@@ -942,21 +956,43 @@
    "name": "数据 / 爬虫",
    "repo_count": 1,
    "share": 0.02,
-   "stars_period_total": 24,
-   "avg_stars_period": 24,
+   "stars_period_total": 595,
+   "avg_stars_period": 595,
    "languages": [
     "Rust"
    ],
    "repos": [
     {
      "full_name": "fastrepl/anarlog",
-     "stars_period": 24,
-     "stars_total": 10675,
+     "stars_period": 595,
+     "stars_total": 11194,
      "language": "Rust",
      "periods": [
       "daily"
      ],
      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    }
+   ]
+  },
+  {
+   "name": "机器人 / 硬件",
+   "repo_count": 1,
+   "share": 0.02,
+   "stars_period_total": 382,
+   "avg_stars_period": 382,
+   "languages": [
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "commaai/openpilot",
+     "stars_period": 382,
+     "stars_total": 66266,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
     }
    ]
   }

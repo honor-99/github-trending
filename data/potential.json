@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-19T13:58:47+08:00",
+ "generated_at": "2026-12-20T13:57:30+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 41,
+ "candidate_count": 42,
  "excluded_count": 9,
  "items": [
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "score": 96.7,
+   "stars_period": 1319,
+   "stars_total": 5598,
+   "growth": 0.3082,
+   "language": "TypeScript",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +1,319 star，相当于存量的 30.8%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 5,598 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
+   ]
+  },
   {
    "full_name": "Jakeschincariol/instagram-agent-skill",
    "score": 94.4,
@@ -134,25 +153,6 @@
     "本期 +3,924 star，相当于存量的 42.0%",
     "刚进榜单，还没被反复曝光",
     "体量仅 13,271 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "backnotprop/plannotator",
-   "score": 90.6,
-   "stars_period": 6094,
-   "stars_total": 15876,
-   "growth": 0.623,
-   "language": "TypeScript",
-   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +6,094 star，相当于存量的 62.3%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 15,876 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }

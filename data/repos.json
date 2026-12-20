@@ -1,4 +1,29 @@
 {
+ "0x4m4/hexstrike-ai": {
+  "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+  "first_seen": "2026-12-20",
+  "full_name": "0x4m4/hexstrike-ai",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 299,
+    "stars_total": 15851
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/0x4m4/hexstrike-ai"
+ },
  "AgriciDaniel/claude-seo": {
   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
   "first_seen": "2026-12-01",
@@ -701,6 +726,56 @@
   "times_on_board": 2,
   "url": "https://github.com/HKUDS/DeepTutor"
  },
+ "HKUDS/Vibe-Trading": {
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "first_seen": "2026-12-20",
+  "full_name": "HKUDS/Vibe-Trading",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 78,
+    "stars_total": 40821
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/HKUDS/Vibe-Trading"
+ },
+ "HiveForensics-AI/knolo-core": {
+  "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+  "first_seen": "2026-12-20",
+  "full_name": "HiveForensics-AI/knolo-core",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 21,
+    "stars_total": 526
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/HiveForensics-AI/knolo-core"
+ },
  "Infisical/infisical": {
   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
   "first_seen": "2026-12-05",
@@ -833,18 +908,25 @@
     "rank": 7,
     "stars_period": 677,
     "stars_total": 4260
+   },
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1319,
+    "stars_total": 5598
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "periods": {
    "daily": {
-    "last_date": "2026-12-19",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-20",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/Leonxlnx/cinetic"
  },
  "MervinPraison/PraisonAI": {
@@ -986,18 +1068,25 @@
     "rank": 10,
     "stars_period": 38,
     "stars_total": 3870
+   },
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 304,
+    "stars_total": 4179
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "periods": {
    "daily": {
-    "last_date": "2026-12-19",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-20",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/NVIDIA/physicsnemo"
  },
  "NationalSecurityAgency/ghidra": {
@@ -2271,6 +2360,31 @@
   "times_on_board": 4,
   "url": "https://github.com/anthropics/skills"
  },
+ "antirez/ds4": {
+  "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+  "first_seen": "2026-12-20",
+  "full_name": "antirez/ds4",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 77,
+    "stars_total": 24905
+   }
+  ],
+  "language": "C",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/antirez/ds4"
+ },
  "antoniaci/blackbird": {
   "description": "An OSINT tool to search for accounts by username and email in social networks.",
   "first_seen": "2026-12-13",
@@ -2754,18 +2868,25 @@
     "rank": 4,
     "stars_period": 719,
     "stars_total": 65901
+   },
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 382,
+    "stars_total": 66266
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "periods": {
    "daily": {
-    "last_date": "2026-12-19",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-20",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/commaai/openpilot"
  },
  "cursor/plugins": {
@@ -3301,18 +3422,25 @@
     "rank": 12,
     "stars_period": 24,
     "stars_total": 10675
+   },
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 595,
+    "stars_total": 11194
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "periods": {
    "daily": {
-    "last_date": "2026-12-19",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-20",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/fastrepl/anarlog"
  },
  "figma/mcp-server-guide": {
@@ -3740,18 +3868,25 @@
     "rank": 5,
     "stars_period": 718,
     "stars_total": 6666
+   },
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 464,
+    "stars_total": 7199
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "periods": {
    "daily": {
-    "last_date": "2026-12-19",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-20",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/google-gemini/gemini-skills"
  },
  "google-labs-code/stitch-skills": {
@@ -3981,6 +4116,31 @@
   },
   "times_on_board": 3,
   "url": "https://github.com/google-research/paper-orchestra"
+ },
+ "google/GNM": {
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "first_seen": "2026-12-20",
+  "full_name": "google/GNM",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 351,
+    "stars_total": 3192
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/google/GNM"
  },
  "google/elephant-goldfish-model": {
   "description": "Open-source plugin for designing and reviewing software with agents",
@@ -4236,6 +4396,31 @@
   },
   "times_on_board": 3,
   "url": "https://github.com/horizon-rust/horizon"
+ },
+ "immich-app/immich": {
+  "description": "High performance self-hosted photo and video management solution.",
+  "first_seen": "2026-12-20",
+  "full_name": "immich-app/immich",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 165,
+    "stars_total": 122442
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/immich-app/immich"
  },
  "jackwener/OpenCLI": {
   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
@@ -4807,6 +4992,13 @@
     "stars_total": 352256
    },
    {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1170,
+    "stars_total": 353216
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 3,
@@ -4818,9 +5010,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-19",
-    "streak": 4,
-    "times": 7
+    "last_date": "2026-12-20",
+    "streak": 5,
+    "times": 8
    },
    "weekly": {
     "last_date": "2026-11-11",
@@ -4828,7 +5020,7 @@
     "times": 1
    }
   },
-  "times_on_board": 8,
+  "times_on_board": 9,
   "url": "https://github.com/mattpocock/skills"
  },
  "max-sixty/worktrunk": {
@@ -6466,6 +6658,31 @@
   "times_on_board": 2,
   "url": "https://github.com/ruvnet/ruflo"
  },
+ "seemoo-lab/openhaystack": {
+  "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+  "first_seen": "2026-12-20",
+  "full_name": "seemoo-lab/openhaystack",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 128,
+    "stars_total": 15044
+   }
+  ],
+  "language": "Swift",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/seemoo-lab/openhaystack"
+ },
  "shadcn/improve": {
   "description": "Use your most capable model to audit your codebase and write plans for cheaper models to execute.",
   "first_seen": "2026-11-12",
@@ -6610,6 +6827,31 @@
   },
   "times_on_board": 2,
   "url": "https://github.com/shiyu-coder/Kronos"
+ },
+ "sickn33/agentic-awesome-skills": {
+  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "first_seen": "2026-12-20",
+  "full_name": "sickn33/agentic-awesome-skills",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 91,
+    "stars_total": 52273
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-20",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-20",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/sickn33/agentic-awesome-skills"
  },
  "solidjs/solid": {
   "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
