@@ -1,0 +1,127 @@
+{
+ "period": "daily",
+ "lang": null,
+ "date": "2026-12-21",
+ "fetched_at": "2026-12-21T14:59:14+08:00",
+ "source": "https://github.com/trending?since=daily",
+ "count": 13,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "Leonxlnx/cinetic",
+   "stars_period": 1369,
+   "stars_total": 7452,
+   "language": "TypeScript",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+  },
+  {
+   "rank": 2,
+   "full_name": "google/GNM",
+   "stars_period": 1240,
+   "stars_total": 4797,
+   "language": "Python",
+   "url": "https://github.com/google/GNM",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+  },
+  {
+   "rank": 3,
+   "full_name": "immich-app/immich",
+   "stars_period": 682,
+   "stars_total": 123176,
+   "language": "TypeScript",
+   "url": "https://github.com/immich-app/immich",
+   "description": "High performance self-hosted photo and video management solution."
+  },
+  {
+   "rank": 4,
+   "full_name": "debpalash/VoiceStudio",
+   "stars_period": 659,
+   "stars_total": 131945,
+   "language": "Python",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+  },
+  {
+   "rank": 5,
+   "full_name": "sickn33/agentic-awesome-skills",
+   "stars_period": 613,
+   "stars_total": 53002,
+   "language": "Python",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+  },
+  {
+   "rank": 6,
+   "full_name": "fastrepl/anarlog",
+   "stars_period": 533,
+   "stars_total": 11993,
+   "language": "Rust",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+  },
+  {
+   "rank": 7,
+   "full_name": "openhackai/OpenHack",
+   "stars_period": 511,
+   "stars_total": 3245,
+   "language": "TypeScript",
+   "url": "https://github.com/openhackai/OpenHack",
+   "description": "The #1 Open Source Pentest Harness"
+  },
+  {
+   "rank": 8,
+   "full_name": "google-research/harness2",
+   "stars_period": 352,
+   "stars_total": 31218,
+   "language": "Python",
+   "url": "https://github.com/google-research/harness2",
+   "description": ""
+  },
+  {
+   "rank": 9,
+   "full_name": "HiveForensics-AI/knolo-core",
+   "stars_period": 327,
+   "stars_total": 973,
+   "language": "JavaScript",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+  },
+  {
+   "rank": 10,
+   "full_name": "antirez/ds4",
+   "stars_period": 202,
+   "stars_total": 25130,
+   "language": "C",
+   "url": "https://github.com/antirez/ds4",
+   "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+  },
+  {
+   "rank": 11,
+   "full_name": "SnailSploit/Claude-Red",
+   "stars_period": 188,
+   "stars_total": 13109,
+   "language": "Python",
+   "url": "https://github.com/SnailSploit/Claude-Red",
+   "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
+  },
+  {
+   "rank": 12,
+   "full_name": "1jehuang/jcode",
+   "stars_period": 180,
+   "stars_total": 23202,
+   "language": "Rust",
+   "url": "https://github.com/1jehuang/jcode",
+   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+  },
+  {
+   "rank": 13,
+   "full_name": "ag-ui-protocol/ag-ui",
+   "stars_period": 57,
+   "stars_total": 23511,
+   "language": "TypeScript",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
+  }
+ ]
+}

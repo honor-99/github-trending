@@ -1,26 +1,46 @@
 {
- "generated_at": "2026-12-20T13:57:30+08:00",
+ "generated_at": "2026-12-21T14:59:14+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 42,
- "excluded_count": 9,
+ "candidate_count": 39,
+ "excluded_count": 7,
  "items": [
   {
-   "full_name": "Leonxlnx/cinetic",
-   "score": 96.7,
-   "stars_period": 1319,
-   "stars_total": 5598,
-   "growth": 0.3082,
-   "language": "TypeScript",
-   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "full_name": "google/GNM",
+   "score": 96.9,
+   "stars_period": 1240,
+   "stars_total": 4797,
+   "growth": 0.3486,
+   "language": "Python",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "periods": [
     "daily"
    ],
    "streak": 2,
    "reasons": [
-    "本期 +1,319 star，相当于存量的 30.8%",
+    "本期 +1,240 star，相当于存量的 34.9%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 5,598 star，向上空间大",
+    "体量仅 4,797 star，向上空间大",
     "连续 2 期在榜，热度不是一次性"
+   ]
+  },
+  {
+   "full_name": "Leonxlnx/cinetic",
+   "score": 95.6,
+   "stars_period": 1369,
+   "stars_total": 7452,
+   "growth": 0.2251,
+   "language": "TypeScript",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "periods": [
+    "daily",
+    "weekly"
+   ],
+   "streak": 3,
+   "reasons": [
+    "本期 +1,369 star，相当于存量的 22.5%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 7,452 star，向上空间大",
+    "连续 3 期在榜，热度不是一次性"
    ]
   },
   {
@@ -39,25 +59,6 @@
     "本期 +6,570 star，相当于存量的 159.2%",
     "刚进榜单，还没被反复曝光",
     "体量仅 10,698 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "jesdga95/basalt",
-   "score": 94.2,
-   "stars_period": 3397,
-   "stars_total": 7015,
-   "growth": 0.9389,
-   "language": "C++",
-   "description": "Local inference engine optimized for NVIDIA Blackwell",
-   "periods": [
-    "weekly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +3,397 star，相当于存量的 93.9%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 7,015 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
@@ -81,78 +82,78 @@
    ]
   },
   {
-   "full_name": "PurpleDoubleD/locally-uncensored",
-   "score": 92.9,
-   "stars_period": 3362,
-   "stars_total": 8940,
-   "growth": 0.6027,
-   "language": "TypeScript",
-   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "full_name": "HiveForensics-AI/knolo-core",
+   "score": 93.7,
+   "stars_period": 327,
+   "stars_total": 973,
+   "growth": 0.5062,
+   "language": "JavaScript",
+   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "periods": [
-    "weekly"
+    "daily"
    ],
-   "streak": 1,
+   "streak": 2,
    "reasons": [
-    "本期 +3,362 star，相当于存量的 60.3%",
+    "新仓库：累计 973 star 几乎全部来自本期，涨幅百分比不具可比性",
     "刚进榜单，还没被反复曝光",
-    "体量仅 8,940 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "RinDig/icm-architect",
-   "score": 92.5,
-   "stars_period": 5251,
-   "stars_total": 12227,
-   "growth": 0.7527,
-   "language": "Python",
-   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "periods": [
-    "weekly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +5,251 star，相当于存量的 75.3%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 12,227 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "google-labs-code/stitch-skills",
-   "score": 91.3,
-   "stars_period": 6043,
-   "stars_total": 14850,
-   "growth": 0.6862,
-   "language": "TypeScript",
-   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +6,043 star，相当于存量的 68.6%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 14,850 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
+    "体量仅 973 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
    ]
   },
   {
    "full_name": "BitterSecurity/Decepticon",
-   "score": 90.6,
-   "stars_period": 3924,
-   "stars_total": 13271,
-   "growth": 0.4198,
+   "score": 93.6,
+   "stars_period": 9491,
+   "stars_total": 21274,
+   "growth": 0.8055,
    "language": "Python",
    "description": "Autonomous Hacking Agent for Red Team",
    "periods": [
     "weekly"
    ],
+   "streak": 2,
+   "reasons": [
+    "本期 +9,491 star，相当于存量的 80.5%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 21,274 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "abhinavxd/libredesk",
+   "score": 92.1,
+   "stars_period": 1662,
+   "stars_total": 5641,
+   "growth": 0.4177,
+   "language": "Go",
+   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "periods": [
+    "weekly"
+   ],
    "streak": 1,
    "reasons": [
-    "本期 +3,924 star，相当于存量的 42.0%",
+    "本期 +1,662 star，相当于存量的 41.8%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 13,271 star，向上空间大",
+    "体量仅 5,641 star，向上空间大"
+   ]
+  },
+  {
+   "full_name": "google-gemini/gemini-skills",
+   "score": 91.8,
+   "stars_period": 2090,
+   "stars_total": 7500,
+   "growth": 0.3863,
+   "language": "Python",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "periods": [
+    "weekly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +2,090 star，相当于存量的 38.6%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 7,500 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }
