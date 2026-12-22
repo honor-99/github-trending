@@ -1,46 +1,84 @@
 {
- "generated_at": "2026-12-21T14:59:14+08:00",
+ "generated_at": "2026-12-22T15:23:35+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 39,
- "excluded_count": 7,
+ "candidate_count": 42,
+ "excluded_count": 8,
  "items": [
   {
-   "full_name": "google/GNM",
-   "score": 96.9,
-   "stars_period": 1240,
-   "stars_total": 4797,
-   "growth": 0.3486,
-   "language": "Python",
-   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "periods": [
-    "daily"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +1,240 star，相当于存量的 34.9%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 4,797 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性"
-   ]
-  },
-  {
    "full_name": "Leonxlnx/cinetic",
-   "score": 95.6,
-   "stars_period": 1369,
-   "stars_total": 7452,
-   "growth": 0.2251,
+   "score": 100,
+   "stars_period": 1926,
+   "stars_total": 9456,
+   "growth": 0.2558,
    "language": "TypeScript",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "periods": [
     "daily",
     "weekly"
    ],
+   "streak": 4,
+   "reasons": [
+    "本期 +1,926 star，相当于存量的 25.6%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 9,456 star，向上空间大",
+    "连续 4 期在榜，热度不是一次性"
+   ]
+  },
+  {
+   "full_name": "google/GNM",
+   "score": 100,
+   "stars_period": 1839,
+   "stars_total": 7290,
+   "growth": 0.3374,
+   "language": "Python",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "periods": [
+    "daily"
+   ],
    "streak": 3,
    "reasons": [
-    "本期 +1,369 star，相当于存量的 22.5%",
+    "本期 +1,839 star，相当于存量的 33.7%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 7,452 star，向上空间大",
+    "体量仅 7,290 star，向上空间大",
     "连续 3 期在榜，热度不是一次性"
+   ]
+  },
+  {
+   "full_name": "HiveForensics-AI/knolo-core",
+   "score": 100,
+   "stars_period": 471,
+   "stars_total": 1274,
+   "growth": 0.5866,
+   "language": "JavaScript",
+   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "periods": [
+    "daily"
+   ],
+   "streak": 3,
+   "reasons": [
+    "新仓库：累计 1,274 star 几乎全部来自本期，涨幅百分比不具可比性",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 1,274 star，向上空间大",
+    "连续 3 期在榜，热度不是一次性"
+   ]
+  },
+  {
+   "full_name": "openhackai/OpenHack",
+   "score": 96.8,
+   "stars_period": 1134,
+   "stars_total": 4392,
+   "growth": 0.3481,
+   "language": "TypeScript",
+   "description": "The #1 Open Source Pentest Harness",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +1,134 star，相当于存量的 34.8%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 4,392 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
    ]
   },
   {
@@ -82,25 +120,6 @@
    ]
   },
   {
-   "full_name": "HiveForensics-AI/knolo-core",
-   "score": 93.7,
-   "stars_period": 327,
-   "stars_total": 973,
-   "growth": 0.5062,
-   "language": "JavaScript",
-   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "periods": [
-    "daily"
-   ],
-   "streak": 2,
-   "reasons": [
-    "新仓库：累计 973 star 几乎全部来自本期，涨幅百分比不具可比性",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 973 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性"
-   ]
-  },
-  {
    "full_name": "BitterSecurity/Decepticon",
    "score": 93.6,
    "stars_period": 9491,
@@ -136,25 +155,6 @@
     "本期 +1,662 star，相当于存量的 41.8%",
     "刚进榜单，还没被反复曝光",
     "体量仅 5,641 star，向上空间大"
-   ]
-  },
-  {
-   "full_name": "google-gemini/gemini-skills",
-   "score": 91.8,
-   "stars_period": 2090,
-   "stars_total": 7500,
-   "growth": 0.3863,
-   "language": "Python",
-   "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "periods": [
-    "weekly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +2,090 star，相当于存量的 38.6%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 7,500 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
    ]
   }
  ]

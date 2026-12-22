@@ -35,18 +35,25 @@
     "rank": 12,
     "stars_period": 180,
     "stars_total": 23202
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 442,
+    "stars_total": 23544
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-22",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/1jehuang/jcode"
  },
  "AgriciDaniel/claude-seo": {
@@ -769,18 +776,25 @@
     "rank": 12,
     "stars_period": 78,
     "stars_total": 40821
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 311,
+    "stars_total": 41942
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-12-20",
+    "last_date": "2026-12-22",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/HKUDS/Vibe-Trading"
  },
  "HiveForensics-AI/knolo-core": {
@@ -801,19 +815,51 @@
     "rank": 9,
     "stars_period": 327,
     "stars_total": 973
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 471,
+    "stars_total": 1274
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-22",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/HiveForensics-AI/knolo-core"
+ },
+ "HuskerMinion/techo5": {
+  "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+  "first_seen": "2026-12-22",
+  "full_name": "HuskerMinion/techo5",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 15,
+    "stars_period": 159,
+    "stars_total": 1834
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-22",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-22",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/HuskerMinion/techo5"
  },
  "Infisical/infisical": {
   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
@@ -963,6 +1009,13 @@
     "stars_total": 7452
    },
    {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1926,
+    "stars_total": 9456
+   },
+   {
     "date": "2026-12-21",
     "period": "weekly",
     "rank": 9,
@@ -974,9 +1027,9 @@
   "last_seen": "2026-12-21",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-22",
+    "streak": 4,
+    "times": 4
    },
    "weekly": {
     "last_date": "2026-12-21",
@@ -984,8 +1037,33 @@
     "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/Leonxlnx/cinetic"
+ },
+ "MengTo/Skills": {
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "first_seen": "2026-12-22",
+  "full_name": "MengTo/Skills",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 505,
+    "stars_total": 12706
+   }
+  ],
+  "language": "HTML",
+  "last_seen": "2026-12-22",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-22",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/MengTo/Skills"
  },
  "MervinPraison/PraisonAI": {
   "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
@@ -1114,6 +1192,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/NVIDIA/auto-ontology"
+ },
+ "NVIDIA/garak": {
+  "description": "the LLM vulnerability scanner",
+  "first_seen": "2026-12-22",
+  "full_name": "NVIDIA/garak",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 678,
+    "stars_total": 12113
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-22",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-22",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/NVIDIA/garak"
  },
  "NVIDIA/physicsnemo": {
   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
@@ -1993,6 +2096,13 @@
     "stars_total": 70194
    },
    {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 16,
+    "stars_period": 137,
+    "stars_total": 78361
+   },
+   {
     "date": "2026-11-16",
     "period": "weekly",
     "rank": 7,
@@ -2004,9 +2114,9 @@
   "last_seen": "2026-11-16",
   "periods": {
    "daily": {
-    "last_date": "2026-11-12",
+    "last_date": "2026-12-22",
     "streak": 1,
-    "times": 1
+    "times": 2
    },
    "weekly": {
     "last_date": "2026-11-16",
@@ -2014,7 +2124,7 @@
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
  },
  "abhinavxd/libredesk": {
@@ -2130,18 +2240,25 @@
     "rank": 2,
     "stars_period": 1108,
     "stars_total": 306809
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 616,
+    "stars_total": 326460
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-11-19",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-22",
+    "streak": 1,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/affaan-m/ECC"
  },
  "ag-ui-protocol/ag-ui": {
@@ -2342,6 +2459,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/anomalyco/hex"
+ },
+ "anomalyco/rune": {
+  "description": "Rune: Native UI framework",
+  "first_seen": "2026-12-22",
+  "full_name": "anomalyco/rune",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 221,
+    "stars_total": 13708
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-22",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-22",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/anomalyco/rune"
  },
  "anthropics/claude-plugins-official": {
   "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
@@ -3250,6 +3392,13 @@
     "stars_total": 131945
    },
    {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1640,
+    "stars_total": 133620
+   },
+   {
     "date": "2026-11-11",
     "period": "monthly",
     "rank": 2,
@@ -3261,9 +3410,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-22",
+    "streak": 2,
+    "times": 2
    },
    "monthly": {
     "last_date": "2026-11-11",
@@ -3271,8 +3420,33 @@
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/debpalash/VoiceStudio"
+ },
+ "deepseek-ai/3FS": {
+  "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+  "first_seen": "2026-12-22",
+  "full_name": "deepseek-ai/3FS",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 396,
+    "stars_total": 11806
+   }
+  ],
+  "language": "C++",
+  "last_seen": "2026-12-22",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-22",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/deepseek-ai/3FS"
  },
  "dream-num/univer": {
   "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
@@ -3594,18 +3768,25 @@
     "rank": 6,
     "stars_period": 533,
     "stars_total": 11993
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 793,
+    "stars_total": 12789
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-22",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/fastrepl/anarlog"
  },
  "figma/mcp-server-guide": {
@@ -4337,18 +4518,25 @@
     "rank": 2,
     "stars_period": 1240,
     "stars_total": 4797
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1839,
+    "stars_total": 7290
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-22",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/google/GNM"
  },
  "google/elephant-goldfish-model": {
@@ -6374,18 +6562,25 @@
     "rank": 7,
     "stars_period": 511,
     "stars_total": 3245
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1134,
+    "stars_total": 4392
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-22",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/openhackai/OpenHack"
  },
  "openvinotoolkit/openvino": {
@@ -6939,6 +7134,31 @@
   "times_on_board": 2,
   "url": "https://github.com/ruvnet/ruflo"
  },
+ "scenario-labs/skills": {
+  "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+  "first_seen": "2026-12-22",
+  "full_name": "scenario-labs/skills",
+  "history": [
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 17,
+    "stars_period": 115,
+    "stars_total": 5858
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-22",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-22",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/scenario-labs/skills"
+ },
  "seemoo-lab/openhaystack": {
   "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
   "first_seen": "2026-12-20",
@@ -7134,7 +7354,7 @@
   "url": "https://github.com/shiyu-coder/Kronos"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "first_seen": "2026-12-20",
   "full_name": "sickn33/agentic-awesome-skills",
   "history": [
@@ -7151,18 +7371,25 @@
     "rank": 5,
     "stars_period": 613,
     "stars_total": 53002
+   },
+   {
+    "date": "2026-12-22",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 753,
+    "stars_total": 53737
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-22",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/sickn33/agentic-awesome-skills"
  },
  "solidjs/solid": {

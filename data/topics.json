@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T14:59:14+08:00",
+ "generated_at": "2026-12-22T15:23:35+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 46,
+ "project_count": 50,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 29,
-   "share": 0.63,
-   "stars_period_total": 313707,
-   "avg_stars_period": 10817,
+   "repo_count": 32,
+   "share": 0.64,
+   "stars_period_total": 316271,
+   "avg_stars_period": 9883,
    "languages": [
     "CSS",
     "Go",
@@ -250,8 +250,8 @@
     },
     {
      "full_name": "Leonxlnx/cinetic",
-     "stars_period": 1369,
-     "stars_total": 7452,
+     "stars_period": 1926,
+     "stars_total": 9456,
      "language": "TypeScript",
      "periods": [
       "daily",
@@ -261,18 +261,38 @@
     },
     {
      "full_name": "sickn33/agentic-awesome-skills",
-     "stars_period": 613,
-     "stars_total": 53002,
+     "stars_period": 753,
+     "stars_total": 53737,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
+     "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
+    },
+    {
+     "full_name": "affaan-m/ECC",
+     "stars_period": 616,
+     "stars_total": 326460,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor "
+    },
+    {
+     "full_name": "MengTo/Skills",
+     "stars_period": 505,
+     "stars_total": 12706,
+     "language": "HTML",
+     "periods": [
+      "daily"
+     ],
+     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
     },
     {
      "full_name": "HiveForensics-AI/knolo-core",
-     "stars_period": 327,
-     "stars_total": 973,
+     "stars_period": 471,
+     "stars_total": 1274,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -280,19 +300,9 @@
      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it loc"
     },
     {
-     "full_name": "SnailSploit/Claude-Red",
-     "stars_period": 188,
-     "stars_total": 13109,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude "
-    },
-    {
      "full_name": "1jehuang/jcode",
-     "stars_period": 180,
-     "stars_total": 23202,
+     "stars_period": 442,
+     "stars_total": 23544,
      "language": "Rust",
      "periods": [
       "daily"
@@ -300,23 +310,43 @@
      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
     },
     {
-     "full_name": "ag-ui-protocol/ag-ui",
-     "stars_period": 57,
-     "stars_total": 23511,
-     "language": "TypeScript",
+     "full_name": "HKUDS/Vibe-Trading",
+     "stars_period": 311,
+     "stars_total": 41942,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
+     "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+     "full_name": "HuskerMinion/techo5",
+     "stars_period": 159,
+     "stars_total": 1834,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen,"
+    },
+    {
+     "full_name": "scenario-labs/skills",
+     "stars_period": 115,
+     "stars_total": 5858,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands con"
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 10,
-   "share": 0.217,
-   "stars_period_total": 70185,
-   "avg_stars_period": 7018,
+   "repo_count": 9,
+   "share": 0.18,
+   "stars_period_total": 70137,
+   "avg_stars_period": 7793,
    "languages": [
     "JavaScript",
     "Python",
@@ -406,109 +436,24 @@
     },
     {
      "full_name": "sickn33/agentic-awesome-skills",
-     "stars_period": 613,
-     "stars_total": 53002,
+     "stars_period": 753,
+     "stars_total": 53737,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
-    },
-    {
-     "full_name": "SnailSploit/Claude-Red",
-     "stars_period": 188,
-     "stars_total": 13109,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude "
-    }
-   ]
-  },
-  {
-   "name": "安全 / 逆向",
-   "repo_count": 6,
-   "share": 0.13,
-   "stars_period_total": 83225,
-   "avg_stars_period": 13871,
-   "languages": [
-    "JavaScript",
-    "Python",
-    "Rust",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "cloudflare/security-audit-skill",
-     "stars_period": 26065,
-     "stars_total": 80626,
-     "language": "JavaScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-    },
-    {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 24242,
-     "stars_total": 30148,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
-    },
-    {
-     "full_name": "pbakaus/impeccable",
-     "stars_period": 22149,
-     "stars_total": 119592,
-     "language": "Rust",
-     "periods": [
-      "monthly"
-     ],
-     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
-     "full_name": "twobirdsfly/Hentai-Park",
-     "stars_period": 10070,
-     "stars_total": 22120,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
-    },
-    {
-     "full_name": "openhackai/OpenHack",
-     "stars_period": 511,
-     "stars_total": 3245,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "The #1 Open Source Pentest Harness"
-    },
-    {
-     "full_name": "SnailSploit/Claude-Red",
-     "stars_period": 188,
-     "stars_total": 13109,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude "
+     "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
-   "repo_count": 6,
-   "share": 0.13,
-   "stars_period_total": 60756,
-   "avg_stars_period": 10126,
+   "repo_count": 8,
+   "share": 0.16,
+   "stars_period_total": 61765,
+   "avg_stars_period": 7721,
    "languages": [
-    "C",
+    "C++",
     "JavaScript",
     "Python",
     "Rust"
@@ -565,27 +510,133 @@
      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
     },
     {
-     "full_name": "antirez/ds4",
-     "stars_period": 202,
-     "stars_total": 25130,
-     "language": "C",
+     "full_name": "NVIDIA/garak",
+     "stars_period": 678,
+     "stars_total": 12113,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+     "description": "the LLM vulnerability scanner"
+    },
+    {
+     "full_name": "deepseek-ai/3FS",
+     "stars_period": 396,
+     "stars_total": 11806,
+     "language": "C++",
+     "periods": [
+      "daily"
+     ],
+     "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+    },
+    {
+     "full_name": "ZhuLinsen/daily_stock_analysis",
+     "stars_period": 137,
+     "stars_total": 78361,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboa"
+    }
+   ]
+  },
+  {
+   "name": "安全 / 逆向",
+   "repo_count": 7,
+   "share": 0.14,
+   "stars_period_total": 84954,
+   "avg_stars_period": 12136,
+   "languages": [
+    "JavaScript",
+    "Python",
+    "Rust",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "cloudflare/security-audit-skill",
+     "stars_period": 26065,
+     "stars_total": 80626,
+     "language": "JavaScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+    },
+    {
+     "full_name": "elementalsouls/Claude-BugHunter",
+     "stars_period": 24242,
+     "stars_total": 30148,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+    },
+    {
+     "full_name": "pbakaus/impeccable",
+     "stars_period": 22149,
+     "stars_total": 119592,
+     "language": "Rust",
+     "periods": [
+      "monthly"
+     ],
+     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+    },
+    {
+     "full_name": "twobirdsfly/Hentai-Park",
+     "stars_period": 10070,
+     "stars_total": 22120,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
+    },
+    {
+     "full_name": "openhackai/OpenHack",
+     "stars_period": 1134,
+     "stars_total": 4392,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "The #1 Open Source Pentest Harness"
+    },
+    {
+     "full_name": "NVIDIA/garak",
+     "stars_period": 678,
+     "stars_total": 12113,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "the LLM vulnerability scanner"
+    },
+    {
+     "full_name": "affaan-m/ECC",
+     "stars_period": 616,
+     "stars_total": 326460,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor "
     }
    ]
   },
   {
    "name": "其他 / 未归类",
-   "repo_count": 6,
-   "share": 0.13,
-   "stars_period_total": 53079,
-   "avg_stars_period": 8846,
+   "repo_count": 7,
+   "share": 0.14,
+   "stars_period_total": 53899,
+   "avg_stars_period": 7700,
    "languages": [
     "Go",
     "JavaScript",
     "Python",
+    "Rust",
     "TypeScript"
    ],
    "repos": [
@@ -620,6 +671,16 @@
      "description": "OpenAI Plugins"
     },
     {
+     "full_name": "google/GNM",
+     "stars_period": 1839,
+     "stars_total": 7290,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+    },
+    {
      "full_name": "abhinavxd/libredesk",
      "stars_period": 1662,
      "stars_total": 5641,
@@ -640,24 +701,25 @@
      "description": "Kronos: A Foundation Model for the Language of Financial Markets"
     },
     {
-     "full_name": "google/GNM",
-     "stars_period": 1240,
-     "stars_total": 4797,
-     "language": "Python",
+     "full_name": "anomalyco/rune",
+     "stars_period": 221,
+     "stars_total": 13708,
+     "language": "Rust",
      "periods": [
       "daily"
      ],
-     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+     "description": "Rune: Native UI framework"
     }
    ]
   },
   {
    "name": "音视频 / 多模态",
-   "repo_count": 5,
-   "share": 0.109,
-   "stars_period_total": 28894,
-   "avg_stars_period": 5779,
+   "repo_count": 6,
+   "share": 0.12,
+   "stars_period_total": 29611,
+   "avg_stars_period": 4935,
    "languages": [
+    "Go",
     "JavaScript",
     "Python",
     "TypeScript"
@@ -684,19 +746,9 @@
      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
     },
     {
-     "full_name": "immich-app/immich",
-     "stars_period": 682,
-     "stars_total": 123176,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "High performance self-hosted photo and video management solution."
-    },
-    {
      "full_name": "debpalash/VoiceStudio",
-     "stars_period": 659,
-     "stars_total": 131945,
+     "stars_period": 1640,
+     "stars_total": 133620,
      "language": "Python",
      "periods": [
       "daily"
@@ -705,22 +757,42 @@
     },
     {
      "full_name": "HiveForensics-AI/knolo-core",
-     "stars_period": 327,
-     "stars_total": 973,
+     "stars_period": 471,
+     "stars_total": 1274,
      "language": "JavaScript",
      "periods": [
       "daily"
      ],
      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it loc"
+    },
+    {
+     "full_name": "HuskerMinion/techo5",
+     "stars_period": 159,
+     "stars_total": 1834,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen,"
+    },
+    {
+     "full_name": "scenario-labs/skills",
+     "stars_period": 115,
+     "stars_total": 5858,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands con"
     }
    ]
   },
   {
    "name": "自动化 / 效率",
-   "repo_count": 5,
-   "share": 0.109,
-   "stars_period_total": 23934,
-   "avg_stars_period": 4787,
+   "repo_count": 6,
+   "share": 0.12,
+   "stars_period_total": 24593,
+   "avg_stars_period": 4099,
    "languages": [
     "Python",
     "Rust"
@@ -758,8 +830,8 @@
     },
     {
      "full_name": "fastrepl/anarlog",
-     "stars_period": 533,
-     "stars_total": 11993,
+     "stars_period": 793,
+     "stars_total": 12789,
      "language": "Rust",
      "periods": [
       "daily"
@@ -768,23 +840,34 @@
     },
     {
      "full_name": "1jehuang/jcode",
-     "stars_period": 180,
-     "stars_total": 23202,
+     "stars_period": 442,
+     "stars_total": 23544,
      "language": "Rust",
      "periods": [
       "daily"
      ],
      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+    },
+    {
+     "full_name": "ZhuLinsen/daily_stock_analysis",
+     "stars_period": 137,
+     "stars_total": 78361,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboa"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
-   "repo_count": 4,
-   "share": 0.087,
-   "stars_period_total": 19775,
-   "avg_stars_period": 4944,
+   "repo_count": 5,
+   "share": 0.1,
+   "stars_period_total": 20688,
+   "avg_stars_period": 4138,
    "languages": [
+    "HTML",
     "JavaScript",
     "Python"
    ],
@@ -810,19 +893,29 @@
      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
     },
     {
-     "full_name": "google-research/harness2",
-     "stars_period": 352,
-     "stars_total": 31218,
-     "language": "Python",
+     "full_name": "affaan-m/ECC",
+     "stars_period": 616,
+     "stars_total": 326460,
+     "language": "JavaScript",
      "periods": [
       "daily"
      ],
-     "description": ""
+     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor "
+    },
+    {
+     "full_name": "MengTo/Skills",
+     "stars_period": 505,
+     "stars_total": 12706,
+     "language": "HTML",
+     "periods": [
+      "daily"
+     ],
+     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
     },
     {
      "full_name": "HiveForensics-AI/knolo-core",
-     "stars_period": 327,
-     "stars_total": 973,
+     "stars_period": 471,
+     "stars_total": 1274,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -834,7 +927,7 @@
   {
    "name": "后端 / 基础设施",
    "repo_count": 3,
-   "share": 0.065,
+   "share": 0.06,
    "stars_period_total": 34377,
    "avg_stars_period": 11459,
    "languages": [
@@ -875,19 +968,52 @@
    ]
   },
   {
+   "name": "游戏 / 图形",
+   "repo_count": 2,
+   "share": 0.04,
+   "stars_period_total": 620,
+   "avg_stars_period": 310,
+   "languages": [
+    "HTML",
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "MengTo/Skills",
+     "stars_period": 505,
+     "stars_total": 12706,
+     "language": "HTML",
+     "periods": [
+      "daily"
+     ],
+     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
+    },
+    {
+     "full_name": "scenario-labs/skills",
+     "stars_period": 115,
+     "stars_total": 5858,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands con"
+    }
+   ]
+  },
+  {
    "name": "数据 / 爬虫",
    "repo_count": 1,
-   "share": 0.022,
-   "stars_period_total": 533,
-   "avg_stars_period": 533,
+   "share": 0.02,
+   "stars_period_total": 793,
+   "avg_stars_period": 793,
    "languages": [
     "Rust"
    ],
    "repos": [
     {
      "full_name": "fastrepl/anarlog",
-     "stars_period": 533,
-     "stars_total": 11993,
+     "stars_period": 793,
+     "stars_total": 12789,
      "language": "Rust",
      "periods": [
       "daily"
@@ -897,24 +1023,24 @@
    ]
   },
   {
-   "name": "前端 / 设计系统",
+   "name": "机器人 / 硬件",
    "repo_count": 1,
-   "share": 0.022,
-   "stars_period_total": 57,
-   "avg_stars_period": 57,
+   "share": 0.02,
+   "stars_period_total": 159,
+   "avg_stars_period": 159,
    "languages": [
-    "TypeScript"
+    "Go"
    ],
    "repos": [
     {
-     "full_name": "ag-ui-protocol/ag-ui",
-     "stars_period": 57,
-     "stars_total": 23511,
-     "language": "TypeScript",
+     "full_name": "HuskerMinion/techo5",
+     "stars_period": 159,
+     "stars_total": 1834,
+     "language": "Go",
      "periods": [
       "daily"
      ],
-     "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
+     "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen,"
     }
    ]
   }
