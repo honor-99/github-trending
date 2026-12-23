@@ -42,18 +42,25 @@
     "rank": 11,
     "stars_period": 442,
     "stars_total": 23544
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 338,
+    "stars_total": 23809
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-23",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/1jehuang/jcode"
  },
  "AgriciDaniel/claude-seo": {
@@ -783,18 +790,25 @@
     "rank": 13,
     "stars_period": 311,
     "stars_total": 41942
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 838,
+    "stars_total": 42660
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 1,
-    "times": 2
+    "last_date": "2026-12-23",
+    "streak": 2,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/HKUDS/Vibe-Trading"
  },
  "HiveForensics-AI/knolo-core": {
@@ -925,6 +939,31 @@
   "times_on_board": 1,
   "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
  },
+ "Jakubantalik/transitions.dev": {
+  "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+  "first_seen": "2026-12-23",
+  "full_name": "Jakubantalik/transitions.dev",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 16,
+    "stars_period": 127,
+    "stars_total": 7611
+   }
+  ],
+  "language": "HTML",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Jakubantalik/transitions.dev"
+ },
  "KKKKhazix/khazix-skills": {
   "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
   "first_seen": "2026-12-12",
@@ -1016,6 +1055,13 @@
     "stars_total": 9456
    },
    {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1949,
+    "stars_total": 10800
+   },
+   {
     "date": "2026-12-21",
     "period": "weekly",
     "rank": 9,
@@ -1027,9 +1073,9 @@
   "last_seen": "2026-12-21",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 4,
-    "times": 4
+    "last_date": "2026-12-23",
+    "streak": 5,
+    "times": 5
    },
    "weekly": {
     "last_date": "2026-12-21",
@@ -1037,7 +1083,7 @@
     "times": 1
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/Leonxlnx/cinetic"
  },
  "MengTo/Skills": {
@@ -1051,18 +1097,25 @@
     "rank": 9,
     "stars_period": 505,
     "stars_total": 12706
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 920,
+    "stars_total": 13304
    }
   ],
   "language": "HTML",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-23",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/MengTo/Skills"
  },
  "MervinPraison/PraisonAI": {
@@ -1128,6 +1181,31 @@
   },
   "times_on_board": 2,
   "url": "https://github.com/MiniMax-AI/minimax-code"
+ },
+ "NVIDIA/NOCA": {
+  "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "first_seen": "2026-12-23",
+  "full_name": "NVIDIA/NOCA",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 2518,
+    "stars_total": 9531
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/NVIDIA/NOCA"
  },
  "NVIDIA/SkillEvaluator": {
   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
@@ -1204,18 +1282,25 @@
     "rank": 7,
     "stars_period": 678,
     "stars_total": 12113
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 1025,
+    "stars_total": 12650
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-23",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/NVIDIA/garak"
  },
  "NVIDIA/physicsnemo": {
@@ -2353,6 +2438,13 @@
     "stars_total": 53710
    },
    {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 18,
+    "stars_period": 63,
+    "stars_total": 60126
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 4,
@@ -2371,9 +2463,9 @@
   "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-11-18",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 4
    },
    "weekly": {
     "last_date": "2026-11-30",
@@ -2381,7 +2473,7 @@
     "times": 2
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/alibaba/open-code-review"
  },
  "andrewyng/openworker": {
@@ -3434,18 +3526,25 @@
     "rank": 12,
     "stars_period": 396,
     "stars_total": 11806
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 568,
+    "stars_total": 12292
    }
   ],
   "language": "C++",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-23",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/deepseek-ai/3FS"
  },
  "dream-num/univer": {
@@ -3505,6 +3604,31 @@
   },
   "times_on_board": 5,
   "url": "https://github.com/dream-num/univer"
+ },
+ "earendil-works/pi": {
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "first_seen": "2026-12-23",
+  "full_name": "earendil-works/pi",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 15,
+    "stars_period": 321,
+    "stars_total": 128679
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/earendil-works/pi"
  },
  "elastic/elasticsearch": {
   "description": "Free and Open Source, Distributed, RESTful Search Engine",
@@ -3775,18 +3899,25 @@
     "rank": 5,
     "stars_period": 793,
     "stars_total": 12789
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 802,
+    "stars_total": 13423
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 4,
-    "times": 4
+    "last_date": "2026-12-23",
+    "streak": 5,
+    "times": 5
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/fastrepl/anarlog"
  },
  "figma/mcp-server-guide": {
@@ -4447,18 +4578,25 @@
     "rank": 8,
     "stars_period": 352,
     "stars_total": 31218
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 510,
+    "stars_total": 32644
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-21",
+    "last_date": "2026-12-23",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/google-research/harness2"
  },
  "google-research/paper-orchestra": {
@@ -4525,18 +4663,25 @@
     "rank": 2,
     "stars_period": 1839,
     "stars_total": 7290
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 2312,
+    "stars_total": 8496
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-23",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/google/GNM"
  },
  "google/elephant-goldfish-model": {
@@ -4564,6 +4709,31 @@
   "times_on_board": 1,
   "url": "https://github.com/google/elephant-goldfish-model"
  },
+ "google/skills": {
+  "description": "Agent Skills for Google products and technologies",
+  "first_seen": "2026-12-23",
+  "full_name": "google/skills",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 17,
+    "stars_period": 117,
+    "stars_total": 26852
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/google/skills"
+ },
  "grafana/loki": {
   "description": "Like Prometheus, but for logs.",
   "first_seen": "2026-12-08",
@@ -4588,6 +4758,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/grafana/loki"
+ },
+ "hacksider/Deep-Live-Cam": {
+  "description": "real time face swap and one-click video deepfake with only a single image",
+  "first_seen": "2026-12-23",
+  "full_name": "hacksider/Deep-Live-Cam",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 417,
+    "stars_total": 100924
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/hacksider/Deep-Live-Cam"
  },
  "helm/helm": {
   "description": "The Kubernetes Package Manager",
@@ -6029,6 +6224,31 @@
   "times_on_board": 1,
   "url": "https://github.com/n8n-io/nod"
  },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "first_seen": "2026-12-23",
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 432,
+    "stars_total": 167667
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+ },
  "nginx/nginx": {
   "description": "The official NGINX Open Source repository.",
   "first_seen": "2026-11-20",
@@ -6569,18 +6789,25 @@
     "rank": 4,
     "stars_period": 1134,
     "stars_total": 4392
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1089,
+    "stars_total": 5219
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-23",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/openhackai/OpenHack"
  },
  "openvinotoolkit/openvino": {
@@ -7354,7 +7581,7 @@
   "url": "https://github.com/shiyu-coder/Kronos"
  },
  "sickn33/agentic-awesome-skills": {
-  "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
   "first_seen": "2026-12-20",
   "full_name": "sickn33/agentic-awesome-skills",
   "history": [
@@ -7378,18 +7605,25 @@
     "rank": 6,
     "stars_period": 753,
     "stars_total": 53737
+   },
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 828,
+    "stars_total": 54353
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "periods": {
    "daily": {
-    "last_date": "2026-12-22",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-23",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/sickn33/agentic-awesome-skills"
  },
  "solidjs/solid": {
@@ -7853,6 +8087,31 @@
   "times_on_board": 1,
   "url": "https://github.com/tt-a1i/archify"
  },
+ "twbs/bootstrap": {
+  "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+  "first_seen": "2026-12-23",
+  "full_name": "twbs/bootstrap",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 20,
+    "stars_period": 22,
+    "stars_total": 175486
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/twbs/bootstrap"
+ },
  "twobirdsfly/Hentai-Park": {
   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
   "first_seen": "2026-12-13",
@@ -8074,6 +8333,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/vercel-labs/agent-desktop"
+ },
+ "vitejs/vite": {
+  "description": "Next generation frontend tooling. It's fast!",
+  "first_seen": "2026-12-23",
+  "full_name": "vitejs/vite",
+  "history": [
+   {
+    "date": "2026-12-23",
+    "period": "daily",
+    "rank": 19,
+    "stars_period": 42,
+    "stars_total": 84868
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-23",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-23",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/vitejs/vite"
  },
  "vllm-project/vllm-ascend": {
   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
