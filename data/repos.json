@@ -1193,18 +1193,25 @@
     "rank": 1,
     "stars_period": 2518,
     "stars_total": 9531
+   },
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 2957,
+    "stars_total": 11468
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "periods": {
    "daily": {
-    "last_date": "2026-12-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-24",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/NVIDIA/NOCA"
  },
  "NVIDIA/SkillEvaluator": {
@@ -2445,6 +2452,13 @@
     "stars_total": 60126
    },
    {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 414,
+    "stars_total": 60542
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 4,
@@ -2463,9 +2477,9 @@
   "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-12-23",
-    "streak": 1,
-    "times": 4
+    "last_date": "2026-12-24",
+    "streak": 2,
+    "times": 5
    },
    "weekly": {
     "last_date": "2026-11-30",
@@ -2473,7 +2487,7 @@
     "times": 2
    }
   },
-  "times_on_board": 6,
+  "times_on_board": 7,
   "url": "https://github.com/alibaba/open-code-review"
  },
  "andrewyng/openworker": {
@@ -2790,6 +2804,31 @@
   "times_on_board": 1,
   "url": "https://github.com/antoniaci/blackbird"
  },
+ "apache/kafka": {
+  "description": "Apache Kafka - A distributed event streaming platform",
+  "first_seen": "2026-12-24",
+  "full_name": "apache/kafka",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 15,
+    "stars_period": 17,
+    "stars_total": 34503
+   }
+  ],
+  "language": "Java",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/apache/kafka"
+ },
  "appwrite/appwrite": {
   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
   "first_seen": "2026-11-19",
@@ -2801,18 +2840,25 @@
     "rank": 15,
     "stars_period": 232,
     "stars_total": 58345
+   },
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 34,
+    "stars_total": 59297
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-24",
   "periods": {
    "daily": {
-    "last_date": "2026-11-19",
+    "last_date": "2026-12-24",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/appwrite/appwrite"
  },
  "aquasecurity/trivy": {
@@ -3547,6 +3593,31 @@
   "times_on_board": 2,
   "url": "https://github.com/deepseek-ai/3FS"
  },
+ "dmlc/xgboost": {
+  "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+  "first_seen": "2026-12-24",
+  "full_name": "dmlc/xgboost",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 20,
+    "stars_period": 5,
+    "stars_total": 29208
+   }
+  ],
+  "language": "C++",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/dmlc/xgboost"
+ },
  "dream-num/univer": {
   "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
   "first_seen": "2026-11-16",
@@ -3616,18 +3687,25 @@
     "rank": 15,
     "stars_period": 321,
     "stars_total": 128679
+   },
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 526,
+    "stars_total": 129087
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "periods": {
    "daily": {
-    "last_date": "2026-12-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-24",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/earendil-works/pi"
  },
  "elastic/elasticsearch": {
@@ -3668,6 +3746,31 @@
   },
   "times_on_board": 3,
   "url": "https://github.com/elastic/elasticsearch"
+ },
+ "electron/electron": {
+  "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+  "first_seen": "2026-12-24",
+  "full_name": "electron/electron",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 16,
+    "stars_period": 17,
+    "stars_total": 124577
+   }
+  ],
+  "language": "C++",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/electron/electron"
  },
  "elementalsouls/Claude-BugHunter": {
   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
@@ -3830,6 +3933,31 @@
   "times_on_board": 19,
   "url": "https://github.com/elementalsouls/Claude-BugHunter"
  },
+ "eslint/eslint": {
+  "description": "Find and fix problems in your JavaScript code.",
+  "first_seen": "2026-12-24",
+  "full_name": "eslint/eslint",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 21,
+    "stars_period": 4,
+    "stars_total": 27796
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/eslint/eslint"
+ },
  "ethanplusai/sellbird": {
   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
   "first_seen": "2026-12-09",
@@ -3866,6 +3994,31 @@
   },
   "times_on_board": 2,
   "url": "https://github.com/ethanplusai/sellbird"
+ },
+ "evanw/esbuild": {
+  "description": "An extremely fast bundler for the web",
+  "first_seen": "2026-12-24",
+  "full_name": "evanw/esbuild",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 22,
+    "stars_period": 4,
+    "stars_total": 40359
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/evanw/esbuild"
  },
  "fastrepl/anarlog": {
   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
@@ -4289,6 +4442,56 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/goharbor/harbor"
+ },
+ "gohugoio/hugo": {
+  "description": "The world’s fastest framework for building websites.",
+  "first_seen": "2026-12-24",
+  "full_name": "gohugoio/hugo",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 18,
+    "stars_period": 14,
+    "stars_total": 90983
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/gohugoio/hugo"
+ },
+ "golang/go": {
+  "description": "The Go programming language",
+  "first_seen": "2026-12-24",
+  "full_name": "golang/go",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 45,
+    "stars_total": 138449
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/golang/go"
  },
  "google-deepmind/mujoco": {
   "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
@@ -5358,6 +5561,56 @@
   "times_on_board": 4,
   "url": "https://github.com/kajisho5/ffmpeg-skill"
  },
+ "kalil0321/reverse-api-engineer": {
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "first_seen": "2026-12-24",
+  "full_name": "kalil0321/reverse-api-engineer",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 851,
+    "stars_total": 8991
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/kalil0321/reverse-api-engineer"
+ },
+ "keycloak/keycloak": {
+  "description": "Open Source Identity and Access Management For Modern Applications and Services",
+  "first_seen": "2026-12-24",
+  "full_name": "keycloak/keycloak",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 23,
+    "stars_total": 38676
+   }
+  ],
+  "language": "Java",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/keycloak/keycloak"
+ },
  "koala73/worldmonitor": {
   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
   "first_seen": "2026-12-10",
@@ -5979,6 +6232,56 @@
   "times_on_board": 8,
   "url": "https://github.com/mksglu/context-mode"
  },
+ "mlflow/mlflow": {
+  "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+  "first_seen": "2026-12-24",
+  "full_name": "mlflow/mlflow",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 17,
+    "stars_period": 14,
+    "stars_total": 29797
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/mlflow/mlflow"
+ },
+ "mongodb/mongo": {
+  "description": "The MongoDB Database",
+  "first_seen": "2026-12-24",
+  "full_name": "mongodb/mongo",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 19,
+    "stars_period": 7,
+    "stars_total": 28820
+   }
+  ],
+  "language": "C++",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/mongodb/mongo"
+ },
  "morluto/rea": {
   "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
   "first_seen": "2026-11-11",
@@ -6003,6 +6306,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/morluto/rea"
+ },
+ "mrdoob/three.js": {
+  "description": "JavaScript 3D Library.",
+  "first_seen": "2026-12-24",
+  "full_name": "mrdoob/three.js",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 150,
+    "stars_total": 122411
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/mrdoob/three.js"
  },
  "mvanhorn/last30days-skill": {
   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -6185,18 +6513,25 @@
     "rank": 9,
     "stars_period": 325,
     "stars_total": 211294
+   },
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 139,
+    "stars_total": 215253
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-24",
   "periods": {
    "daily": {
-    "last_date": "2026-11-19",
+    "last_date": "2026-12-24",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/n8n-io/n8n"
  },
  "n8n-io/nod": {
@@ -6235,18 +6570,25 @@
     "rank": 12,
     "stars_period": 432,
     "stars_total": 167667
+   },
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1249,
+    "stars_total": 168884
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "periods": {
    "daily": {
-    "last_date": "2026-12-23",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-24",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
  },
  "nginx/nginx": {
@@ -7185,6 +7527,31 @@
   "times_on_board": 1,
   "url": "https://github.com/punkpeye/awesome-mcp-servers"
  },
+ "pydantic/pydantic": {
+  "description": "Data validation using Python type hints",
+  "first_seen": "2026-12-24",
+  "full_name": "pydantic/pydantic",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 34,
+    "stars_total": 30305
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/pydantic/pydantic"
+ },
  "qbittorrent/qBittorrent": {
   "description": "qBittorrent BitTorrent client",
   "first_seen": "2026-12-14",
@@ -7328,6 +7695,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+ },
+ "ruvnet/RuView": {
+  "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+  "first_seen": "2026-12-24",
+  "full_name": "ruvnet/RuView",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 649,
+    "stars_total": 110222
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/ruvnet/RuView"
  },
  "ruvnet/ruflo": {
   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
@@ -7637,18 +8029,25 @@
     "rank": 18,
     "stars_period": 40,
     "stars_total": 36709
+   },
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 23,
+    "stars_period": 1,
+    "stars_total": 37248
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-24",
   "periods": {
    "daily": {
-    "last_date": "2026-11-19",
+    "last_date": "2026-12-24",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/solidjs/solid"
  },
  "stablyai/orca": {
@@ -7715,18 +8114,25 @@
     "rank": 5,
     "stars_period": 692,
     "stars_total": 89718
+   },
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 24,
+    "stars_total": 90283
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-24",
   "periods": {
    "daily": {
-    "last_date": "2026-11-19",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/sveltejs/svelte"
  },
  "tashfeenahmed/freellmapi": {
@@ -8358,6 +8764,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/vitejs/vite"
+ },
+ "vllm-project/vllm": {
+  "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+  "first_seen": "2026-12-24",
+  "full_name": "vllm-project/vllm",
+  "history": [
+   {
+    "date": "2026-12-24",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 55,
+    "stars_total": 99471
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-24",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-24",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/vllm-project/vllm"
  },
  "vllm-project/vllm-ascend": {
   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",

@@ -1,0 +1,217 @@
+{
+ "period": "daily",
+ "lang": null,
+ "date": "2026-12-24",
+ "fetched_at": "2026-12-24T15:09:42+08:00",
+ "source": "https://github.com/trending?since=daily",
+ "count": 23,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "NVIDIA/NOCA",
+   "stars_period": 2957,
+   "stars_total": 11468,
+   "language": "Python",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+  },
+  {
+   "rank": 2,
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars_period": 1249,
+   "stars_total": 168884,
+   "language": "Python",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+  },
+  {
+   "rank": 3,
+   "full_name": "kalil0321/reverse-api-engineer",
+   "stars_period": 851,
+   "stars_total": 8991,
+   "language": "Python",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+  },
+  {
+   "rank": 4,
+   "full_name": "ruvnet/RuView",
+   "stars_period": 649,
+   "stars_total": 110222,
+   "language": "Rust",
+   "url": "https://github.com/ruvnet/RuView",
+   "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
+  },
+  {
+   "rank": 5,
+   "full_name": "earendil-works/pi",
+   "stars_period": 526,
+   "stars_total": 129087,
+   "language": "TypeScript",
+   "url": "https://github.com/earendil-works/pi",
+   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+  },
+  {
+   "rank": 6,
+   "full_name": "alibaba/open-code-review",
+   "stars_period": 414,
+   "stars_total": 60542,
+   "language": "Go",
+   "url": "https://github.com/alibaba/open-code-review",
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+  },
+  {
+   "rank": 7,
+   "full_name": "mrdoob/three.js",
+   "stars_period": 150,
+   "stars_total": 122411,
+   "language": "JavaScript",
+   "url": "https://github.com/mrdoob/three.js",
+   "description": "JavaScript 3D Library."
+  },
+  {
+   "rank": 8,
+   "full_name": "n8n-io/n8n",
+   "stars_period": 139,
+   "stars_total": 215253,
+   "language": "TypeScript",
+   "url": "https://github.com/n8n-io/n8n",
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+  },
+  {
+   "rank": 9,
+   "full_name": "vllm-project/vllm",
+   "stars_period": 55,
+   "stars_total": 99471,
+   "language": "Python",
+   "url": "https://github.com/vllm-project/vllm",
+   "description": "A high-throughput and memory-efficient inference and serving engine for LLMs"
+  },
+  {
+   "rank": 10,
+   "full_name": "golang/go",
+   "stars_period": 45,
+   "stars_total": 138449,
+   "language": "Go",
+   "url": "https://github.com/golang/go",
+   "description": "The Go programming language"
+  },
+  {
+   "rank": 11,
+   "full_name": "pydantic/pydantic",
+   "stars_period": 34,
+   "stars_total": 30305,
+   "language": "Python",
+   "url": "https://github.com/pydantic/pydantic",
+   "description": "Data validation using Python type hints"
+  },
+  {
+   "rank": 12,
+   "full_name": "appwrite/appwrite",
+   "stars_period": 34,
+   "stars_total": 59297,
+   "language": "TypeScript",
+   "url": "https://github.com/appwrite/appwrite",
+   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
+  },
+  {
+   "rank": 13,
+   "full_name": "sveltejs/svelte",
+   "stars_period": 24,
+   "stars_total": 90283,
+   "language": "JavaScript",
+   "url": "https://github.com/sveltejs/svelte",
+   "description": "web development for the rest of us"
+  },
+  {
+   "rank": 14,
+   "full_name": "keycloak/keycloak",
+   "stars_period": 23,
+   "stars_total": 38676,
+   "language": "Java",
+   "url": "https://github.com/keycloak/keycloak",
+   "description": "Open Source Identity and Access Management For Modern Applications and Services"
+  },
+  {
+   "rank": 15,
+   "full_name": "apache/kafka",
+   "stars_period": 17,
+   "stars_total": 34503,
+   "language": "Java",
+   "url": "https://github.com/apache/kafka",
+   "description": "Apache Kafka - A distributed event streaming platform"
+  },
+  {
+   "rank": 16,
+   "full_name": "electron/electron",
+   "stars_period": 17,
+   "stars_total": 124577,
+   "language": "C++",
+   "url": "https://github.com/electron/electron",
+   "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+  },
+  {
+   "rank": 17,
+   "full_name": "mlflow/mlflow",
+   "stars_period": 14,
+   "stars_total": 29797,
+   "language": "Python",
+   "url": "https://github.com/mlflow/mlflow",
+   "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+  },
+  {
+   "rank": 18,
+   "full_name": "gohugoio/hugo",
+   "stars_period": 14,
+   "stars_total": 90983,
+   "language": "Go",
+   "url": "https://github.com/gohugoio/hugo",
+   "description": "The world’s fastest framework for building websites."
+  },
+  {
+   "rank": 19,
+   "full_name": "mongodb/mongo",
+   "stars_period": 7,
+   "stars_total": 28820,
+   "language": "C++",
+   "url": "https://github.com/mongodb/mongo",
+   "description": "The MongoDB Database"
+  },
+  {
+   "rank": 20,
+   "full_name": "dmlc/xgboost",
+   "stars_period": 5,
+   "stars_total": 29208,
+   "language": "C++",
+   "url": "https://github.com/dmlc/xgboost",
+   "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+  },
+  {
+   "rank": 21,
+   "full_name": "eslint/eslint",
+   "stars_period": 4,
+   "stars_total": 27796,
+   "language": "JavaScript",
+   "url": "https://github.com/eslint/eslint",
+   "description": "Find and fix problems in your JavaScript code."
+  },
+  {
+   "rank": 22,
+   "full_name": "evanw/esbuild",
+   "stars_period": 4,
+   "stars_total": 40359,
+   "language": "Go",
+   "url": "https://github.com/evanw/esbuild",
+   "description": "An extremely fast bundler for the web"
+  },
+  {
+   "rank": 23,
+   "full_name": "solidjs/solid",
+   "stars_period": 1,
+   "stars_total": 37248,
+   "language": "TypeScript",
+   "url": "https://github.com/solidjs/solid",
+   "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
+  }
+ ]
+}

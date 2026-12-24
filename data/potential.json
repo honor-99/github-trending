@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-23T14:57:17+08:00",
+ "generated_at": "2026-12-24T15:09:42+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 43,
- "excluded_count": 10,
+ "candidate_count": 35,
+ "excluded_count": 22,
  "items": [
   {
-   "full_name": "google/GNM",
-   "score": 100,
-   "stars_period": 2312,
-   "stars_total": 8496,
-   "growth": 0.3739,
+   "full_name": "NVIDIA/NOCA",
+   "score": 96.0,
+   "stars_period": 2957,
+   "stars_total": 11468,
+   "growth": 0.3474,
    "language": "Python",
-   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "periods": [
     "daily"
    ],
-   "streak": 4,
+   "streak": 2,
    "reasons": [
-    "本期 +2,312 star，相当于存量的 37.4%",
+    "本期 +2,957 star，相当于存量的 34.7%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 8,496 star，向上空间大",
-    "连续 4 期在榜，热度不是一次性",
+    "体量仅 11,468 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
   {
-   "full_name": "openhackai/OpenHack",
-   "score": 100,
-   "stars_period": 1089,
-   "stars_total": 5219,
-   "growth": 0.2637,
+   "full_name": "Leonxlnx/cinetic",
+   "score": 94.8,
+   "stars_period": 4287,
+   "stars_total": 7456,
+   "growth": 1.3528,
    "language": "TypeScript",
-   "description": "The #1 Open Source Pentest Harness",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "periods": [
-    "daily"
+    "weekly"
    ],
-   "streak": 3,
+   "streak": 1,
    "reasons": [
-    "本期 +1,089 star，相当于存量的 26.4%",
+    "本期 +4,287 star，相当于存量的 135.3%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 5,219 star，向上空间大",
-    "连续 3 期在榜，热度不是一次性"
+    "体量仅 7,456 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
   {
@@ -79,26 +79,6 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 13,029 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "Leonxlnx/cinetic",
-   "score": 93.7,
-   "stars_period": 1949,
-   "stars_total": 10800,
-   "growth": 0.2202,
-   "language": "TypeScript",
-   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "periods": [
-    "daily",
-    "weekly"
-   ],
-   "streak": 5,
-   "reasons": [
-    "本期 +1,949 star，相当于存量的 22.0%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 10,800 star，向上空间大",
-    "连续 5 期在榜，热度不是一次性"
    ]
   },
   {
@@ -155,6 +135,25 @@
     "本期 +2,090 star，相当于存量的 38.6%",
     "刚进榜单，还没被反复曝光",
     "体量仅 7,500 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "google-labs-code/stitch-skills",
+   "score": 91.3,
+   "stars_period": 6043,
+   "stars_total": 14850,
+   "growth": 0.6862,
+   "language": "TypeScript",
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +6,043 star，相当于存量的 68.6%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 14,850 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }
