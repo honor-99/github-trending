@@ -191,6 +191,31 @@
   "times_on_board": 2,
   "url": "https://github.com/ArnasDon/wacrm"
  },
+ "BerriAI/litellm": {
+  "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+  "first_seen": "2026-12-25",
+  "full_name": "BerriAI/litellm",
+  "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 17,
+    "stars_period": 75,
+    "stars_total": 65859
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/BerriAI/litellm"
+ },
  "BitterSecurity/Decepticon": {
   "description": "Autonomous Hacking Agent for Red Team",
   "first_seen": "2026-12-05",
@@ -1200,18 +1225,25 @@
     "rank": 1,
     "stars_period": 2957,
     "stars_total": 11468
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1669,
+    "stars_total": 12588
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "periods": {
    "daily": {
-    "last_date": "2026-12-24",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-25",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/NVIDIA/NOCA"
  },
  "NVIDIA/SkillEvaluator": {
@@ -1795,6 +1827,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/TheAlgorithms/Java"
+ },
+ "Thysrael/Horizon": {
+  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "first_seen": "2026-12-25",
+  "full_name": "Thysrael/Horizon",
+  "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 361,
+    "stars_total": 17265
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Thysrael/Horizon"
  },
  "Tracer-Cloud/opensre": {
   "description": "The open-source agent for CI/CD reliability.",
@@ -2459,6 +2516,13 @@
     "stars_total": 60542
    },
    {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 444,
+    "stars_total": 60975
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 4,
@@ -2477,9 +2541,9 @@
   "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-12-24",
-    "streak": 2,
-    "times": 5
+    "last_date": "2026-12-25",
+    "streak": 3,
+    "times": 6
    },
    "weekly": {
     "last_date": "2026-11-30",
@@ -2487,7 +2551,7 @@
     "times": 2
    }
   },
-  "times_on_board": 7,
+  "times_on_board": 8,
   "url": "https://github.com/alibaba/open-code-review"
  },
  "andrewyng/openworker": {
@@ -2691,6 +2755,31 @@
   "times_on_board": 1,
   "url": "https://github.com/anthropics/knowledge-work-plugins"
  },
+ "anthropics/sandbox-runtime": {
+  "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+  "first_seen": "2026-12-25",
+  "full_name": "anthropics/sandbox-runtime",
+  "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 435,
+    "stars_total": 8504
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-25",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/anthropics/sandbox-runtime"
+ },
  "anthropics/skills": {
   "description": "Public repository for Agent Skills",
   "first_seen": "2026-11-11",
@@ -2702,6 +2791,13 @@
     "rank": 3,
     "stars_period": 1679,
     "stars_total": 192736
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 414,
+    "stars_total": 212043
    },
    {
     "date": "2026-12-01",
@@ -2729,9 +2825,9 @@
   "last_seen": "2026-11-16",
   "periods": {
    "daily": {
-    "last_date": "2026-11-11",
+    "last_date": "2026-12-25",
     "streak": 1,
-    "times": 1
+    "times": 2
    },
    "monthly": {
     "last_date": "2026-12-01",
@@ -2744,7 +2840,7 @@
     "times": 2
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/anthropics/skills"
  },
  "antirez/ds4": {
@@ -3694,18 +3790,25 @@
     "rank": 5,
     "stars_period": 526,
     "stars_total": 129087
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 422,
+    "stars_total": 129547
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "periods": {
    "daily": {
-    "last_date": "2026-12-24",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-25",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/earendil-works/pi"
  },
  "elastic/elasticsearch": {
@@ -4020,6 +4123,31 @@
   "times_on_board": 1,
   "url": "https://github.com/evanw/esbuild"
  },
+ "f/prompts.chat": {
+  "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+  "first_seen": "2026-12-25",
+  "full_name": "f/prompts.chat",
+  "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 15,
+    "stars_period": 127,
+    "stars_total": 181360
+   }
+  ],
+  "language": "MDX",
+  "last_seen": "2026-12-25",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/f/prompts.chat"
+ },
  "fastrepl/anarlog": {
   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
   "first_seen": "2026-12-19",
@@ -4059,18 +4187,25 @@
     "rank": 9,
     "stars_period": 802,
     "stars_total": 13423
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 373,
+    "stars_total": 14313
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "periods": {
    "daily": {
-    "last_date": "2026-12-23",
-    "streak": 5,
-    "times": 5
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 6
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/fastrepl/anarlog"
  },
  "figma/mcp-server-guide": {
@@ -4530,6 +4665,31 @@
   "times_on_board": 2,
   "url": "https://github.com/google-deepmind/mujoco"
  },
+ "google-gemini/demolab": {
+  "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+  "first_seen": "2026-12-25",
+  "full_name": "google-gemini/demolab",
+  "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 560,
+    "stars_total": 9638
+   }
+  ],
+  "language": "JavaScript",
+  "last_seen": "2026-12-25",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/google-gemini/demolab"
+ },
  "google-gemini/gemini-skills": {
   "description": "Skills for the Gemini API, SDK and model/agent interactions",
   "first_seen": "2026-12-18",
@@ -4923,18 +5083,25 @@
     "rank": 17,
     "stars_period": 117,
     "stars_total": 26852
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 267,
+    "stars_total": 27563
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "periods": {
    "daily": {
-    "last_date": "2026-12-23",
+    "last_date": "2026-12-25",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/google/skills"
  },
  "grafana/loki": {
@@ -4973,18 +5140,25 @@
     "rank": 13,
     "stars_period": 417,
     "stars_total": 100924
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 450,
+    "stars_total": 102161
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "periods": {
    "daily": {
-    "last_date": "2026-12-23",
+    "last_date": "2026-12-25",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/hacksider/Deep-Live-Cam"
  },
  "helm/helm": {
@@ -5572,18 +5746,25 @@
     "rank": 3,
     "stars_period": 851,
     "stars_total": 8991
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 986,
+    "stars_total": 10495
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "periods": {
    "daily": {
-    "last_date": "2026-12-24",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-25",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/kalil0321/reverse-api-engineer"
  },
  "keycloak/keycloak": {
@@ -6577,18 +6758,25 @@
     "rank": 2,
     "stars_period": 1249,
     "stars_total": 168884
+   },
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1251,
+    "stars_total": 170635
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "periods": {
    "daily": {
-    "last_date": "2026-12-24",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-25",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
  },
  "nginx/nginx": {
@@ -7366,9 +7554,16 @@
  },
  "pingdotgg/t3code": {
   "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-  "first_seen": "2026-11-11",
+  "first_seen": "2026-12-25",
   "full_name": "pingdotgg/t3code",
   "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1051,
+    "stars_total": 111359
+   },
    {
     "date": "2026-11-11",
     "period": "monthly",
@@ -7394,6 +7589,11 @@
   "language": "TypeScript",
   "last_seen": "2026-11-11",
   "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   },
    "monthly": {
     "last_date": "2026-12-01",
     "streak": 2,
@@ -7405,7 +7605,7 @@
     "times": 1
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/pingdotgg/t3code"
  },
  "pookjw/HermesEnabler": {
@@ -7526,6 +7726,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/punkpeye/awesome-mcp-servers"
+ },
+ "pydantic/monty": {
+  "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+  "first_seen": "2026-12-25",
+  "full_name": "pydantic/monty",
+  "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 16,
+    "stars_period": 118,
+    "stars_total": 9956
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-25",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/pydantic/monty"
  },
  "pydantic/pydantic": {
   "description": "Data validation using Python type hints",
@@ -8052,9 +8277,16 @@
  },
  "stablyai/orca": {
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-  "first_seen": "2026-12-07",
+  "first_seen": "2026-12-25",
   "full_name": "stablyai/orca",
   "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 3035,
+    "stars_total": 211874
+   },
    {
     "date": "2026-12-07",
     "period": "weekly",
@@ -8080,13 +8312,18 @@
   "language": "TypeScript",
   "last_seen": "2026-12-21",
   "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 3,
     "times": 3
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/stablyai/orca"
  },
  "sveltejs/svelte": {
@@ -8911,6 +9148,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/weave-os/router"
+ },
+ "x119/OpenIHU": {
+  "description": "Take control of your Volvo.",
+  "first_seen": "2026-12-25",
+  "full_name": "x119/OpenIHU",
+  "history": [
+   {
+    "date": "2026-12-25",
+    "period": "daily",
+    "rank": 18,
+    "stars_period": 37,
+    "stars_total": 267
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-25",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-25",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/x119/OpenIHU"
  },
  "xtool-org/xtool": {
   "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
