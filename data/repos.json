@@ -1,4 +1,29 @@
 {
+ "0x0funky/agent-sprite-forge": {
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "first_seen": "2026-12-26",
+  "full_name": "0x0funky/agent-sprite-forge",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 12,
+    "stars_period": 142,
+    "stars_total": 7556
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2026-12-26",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-26",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/0x0funky/agent-sprite-forge"
+ },
  "0x4m4/hexstrike-ai": {
   "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
   "first_seen": "2026-12-20",
@@ -202,18 +227,25 @@
     "rank": 17,
     "stars_period": 75,
     "stars_total": 65859
+   },
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 271,
+    "stars_total": 66111
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "periods": {
    "daily": {
-    "last_date": "2026-12-25",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-26",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/BerriAI/litellm"
  },
  "BitterSecurity/Decepticon": {
@@ -551,6 +583,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+ },
+ "Gamer92000/echo-dot-assist": {
+  "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+  "first_seen": "2026-12-26",
+  "full_name": "Gamer92000/echo-dot-assist",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 281,
+    "stars_total": 3850
+   }
+  ],
+  "language": "C",
+  "last_seen": "2026-12-26",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-26",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Gamer92000/echo-dot-assist"
  },
  "Genymobile/scrcpy": {
   "description": "Display and control your Android device",
@@ -2523,6 +2580,13 @@
     "stars_total": 60975
    },
    {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 469,
+    "stars_total": 61371
+   },
+   {
     "date": "2026-11-23",
     "period": "weekly",
     "rank": 4,
@@ -2541,9 +2605,9 @@
   "last_seen": "2026-11-30",
   "periods": {
    "daily": {
-    "last_date": "2026-12-25",
-    "streak": 3,
-    "times": 6
+    "last_date": "2026-12-26",
+    "streak": 4,
+    "times": 7
    },
    "weekly": {
     "last_date": "2026-11-30",
@@ -2551,7 +2615,7 @@
     "times": 2
    }
   },
-  "times_on_board": 8,
+  "times_on_board": 9,
   "url": "https://github.com/alibaba/open-code-review"
  },
  "andrewyng/openworker": {
@@ -2996,6 +3060,31 @@
   "times_on_board": 3,
   "url": "https://github.com/aquasecurity/trivy"
  },
+ "armanlife/arman-vpn-client": {
+  "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+  "first_seen": "2026-12-26",
+  "full_name": "armanlife/arman-vpn-client",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 340,
+    "stars_total": 2604
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2026-12-26",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-26",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/armanlife/arman-vpn-client"
+ },
  "ashhart/TensorFold": {
   "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
   "first_seen": "2026-11-13",
@@ -3308,6 +3397,56 @@
   },
   "times_on_board": 16,
   "url": "https://github.com/cathrynlavery/diagram-design"
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+  "first_seen": "2026-12-26",
+  "full_name": "ccch1mneyyy/dsh-Go",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 2375,
+    "stars_total": 78384
+   }
+  ],
+  "language": "Dart",
+  "last_seen": "2026-12-26",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-26",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/ccch1mneyyy/dsh-Go"
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+  "first_seen": "2026-12-26",
+  "full_name": "ccch1mneyyy/dsh-TUI",
+  "history": [
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 13,
+    "stars_period": 83,
+    "stars_total": 9743
+   }
+  ],
+  "language": "TypeScript",
+  "last_seen": "2026-12-26",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-26",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/ccch1mneyyy/dsh-TUI"
  },
  "cloudflare/security-audit-skill": {
   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
@@ -4676,18 +4815,25 @@
     "rank": 6,
     "stars_period": 560,
     "stars_total": 9638
+   },
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 870,
+    "stars_total": 10344
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "periods": {
    "daily": {
-    "last_date": "2026-12-25",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-26",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/google-gemini/demolab"
  },
  "google-gemini/gemini-skills": {
@@ -5753,18 +5899,25 @@
     "rank": 5,
     "stars_period": 986,
     "stars_total": 10495
+   },
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1504,
+    "stars_total": 11874
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "periods": {
    "daily": {
-    "last_date": "2026-12-25",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-26",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/kalil0321/reverse-api-engineer"
  },
  "keycloak/keycloak": {
@@ -6424,18 +6577,25 @@
     "rank": 17,
     "stars_period": 14,
     "stars_total": 29797
+   },
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 14,
+    "stars_period": 69,
+    "stars_total": 30401
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "periods": {
    "daily": {
-    "last_date": "2026-12-24",
+    "last_date": "2026-12-26",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/mlflow/mlflow"
  },
  "mongodb/mongo": {
@@ -6765,18 +6925,25 @@
     "rank": 3,
     "stars_period": 1251,
     "stars_total": 170635
+   },
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1962,
+    "stars_total": 172049
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "periods": {
    "daily": {
-    "last_date": "2026-12-25",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-26",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
  },
  "nginx/nginx": {
@@ -7565,6 +7732,13 @@
     "stars_total": 111359
    },
    {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1281,
+    "stars_total": 112552
+   },
+   {
     "date": "2026-11-11",
     "period": "monthly",
     "rank": 4,
@@ -7590,9 +7764,9 @@
   "last_seen": "2026-11-11",
   "periods": {
    "daily": {
-    "last_date": "2026-12-25",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-26",
+    "streak": 2,
+    "times": 2
    },
    "monthly": {
     "last_date": "2026-12-01",
@@ -7605,7 +7779,7 @@
     "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/pingdotgg/t3code"
  },
  "pookjw/HermesEnabler": {
@@ -7738,18 +7912,25 @@
     "rank": 16,
     "stars_period": 118,
     "stars_total": 9956
+   },
+   {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 294,
+    "stars_total": 10310
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "periods": {
    "daily": {
-    "last_date": "2026-12-25",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-26",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/pydantic/monty"
  },
  "pydantic/pydantic": {
@@ -8475,6 +8656,13 @@
     "stars_total": 21153
    },
    {
+    "date": "2026-12-26",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 354,
+    "stars_total": 26219
+   },
+   {
     "date": "2026-12-07",
     "period": "weekly",
     "rank": 8,
@@ -8493,9 +8681,9 @@
   "last_seen": "2026-12-14",
   "periods": {
    "daily": {
-    "last_date": "2026-12-08",
-    "streak": 4,
-    "times": 4
+    "last_date": "2026-12-26",
+    "streak": 1,
+    "times": 5
    },
    "weekly": {
     "last_date": "2026-12-14",
@@ -8503,7 +8691,7 @@
     "times": 2
    }
   },
-  "times_on_board": 6,
+  "times_on_board": 7,
   "url": "https://github.com/thesysdev/openui"
  },
  "toeverything/AFFiNE": {
