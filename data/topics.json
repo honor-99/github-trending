@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-26T15:03:03+08:00",
+ "generated_at": "2026-12-27T14:55:20+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 47,
+ "project_count": 49,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 32,
-   "share": 0.681,
-   "stars_period_total": 322932,
-   "avg_stars_period": 10092,
+   "repo_count": 35,
+   "share": 0.714,
+   "stars_period_total": 321265,
+   "avg_stars_period": 9179,
    "languages": [
-    "C",
     "CSS",
-    "Dart",
     "Go",
     "HTML",
-    "JavaScript"
+    "JavaScript",
+    "Python",
+    "Rust"
    ],
    "repos": [
     {
@@ -24,7 +24,6 @@
      "stars_total": 85034,
      "language": "TypeScript",
      "periods": [
-      "daily",
       "monthly"
      ],
      "description": "The best way to control Claude Code, Codex and more from any computer or phone"
@@ -240,16 +239,6 @@
      "description": "The agent that grows with you"
     },
     {
-     "full_name": "ccch1mneyyy/dsh-Go",
-     "stars_period": 2375,
-     "stars_total": 78384,
-     "language": "Dart",
-     "periods": [
-      "daily"
-     ],
-     "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
-    },
-    {
      "full_name": "google-gemini/gemini-skills",
      "stars_period": 2090,
      "stars_total": 7500,
@@ -258,16 +247,6 @@
       "weekly"
      ],
      "description": "Skills for the Gemini API, SDK and model/agent interactions"
-    },
-    {
-     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-     "stars_period": 1962,
-     "stars_total": 172049,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
     },
     {
      "full_name": "langbot-app/LangBot",
@@ -281,8 +260,8 @@
     },
     {
      "full_name": "kalil0321/reverse-api-engineer",
-     "stars_period": 1504,
-     "stars_total": 11874,
+     "stars_period": 1380,
+     "stars_total": 13258,
      "language": "Python",
      "periods": [
       "daily"
@@ -290,9 +269,29 @@
      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
     },
     {
+     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "stars_period": 1299,
+     "stars_total": 173300,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+     "full_name": "future-agi/future-agi",
+     "stars_period": 906,
+     "stars_total": 6639,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Gu"
+    },
+    {
      "full_name": "google-gemini/demolab",
-     "stars_period": 870,
-     "stars_total": 10344,
+     "stars_period": 740,
+     "stars_total": 10911,
      "language": "JavaScript",
      "periods": [
       "daily"
@@ -300,29 +299,9 @@
      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
     },
     {
-     "full_name": "alibaba/open-code-review",
-     "stars_period": 469,
-     "stars_total": 61371,
-     "language": "Go",
-     "periods": [
-      "daily"
-     ],
-     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
-    },
-    {
-     "full_name": "Gamer92000/echo-dot-assist",
-     "stars_period": 281,
-     "stars_total": 3850,
-     "language": "C",
-     "periods": [
-      "daily"
-     ],
-     "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alex"
-    },
-    {
      "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 142,
-     "stars_total": 7556,
+     "stars_period": 512,
+     "stars_total": 8243,
      "language": "Python",
      "periods": [
       "daily"
@@ -330,25 +309,74 @@
      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
-     "full_name": "mlflow/mlflow",
-     "stars_period": 69,
-     "stars_total": 30401,
+     "full_name": "alibaba/open-code-review",
+     "stars_period": 433,
+     "stars_total": 62000,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
+    },
+    {
+     "full_name": "anthropics/claude-code-action",
+     "stars_period": 253,
+     "stars_total": 11085,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": ""
+    },
+    {
+     "full_name": "meta/astryx",
+     "stars_period": 183,
+     "stars_total": 37918,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "An open source design system that's fully customizable and agent ready"
+    },
+    {
+     "full_name": "agegr/pi-web",
+     "stars_period": 157,
+     "stars_total": 9382,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Web UI for the pi coding agent"
+    },
+    {
+     "full_name": "sergebulaev/linkedin-skills",
+     "stars_period": 71,
+     "stars_total": 7424,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
+     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and bu"
+    },
+    {
+     "full_name": "opendatalab/MinerU",
+     "stars_period": 71,
+     "stars_total": 86555,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 11,
-   "share": 0.234,
-   "stars_period_total": 71311,
-   "avg_stars_period": 6483,
+   "repo_count": 10,
+   "share": 0.204,
+   "stars_period_total": 70835,
+   "avg_stars_period": 7084,
    "languages": [
-    "Go",
     "JavaScript",
     "Python",
     "Rust",
@@ -437,8 +465,8 @@
     },
     {
      "full_name": "kalil0321/reverse-api-engineer",
-     "stars_period": 1504,
-     "stars_total": 11874,
+     "stars_period": 1380,
+     "stars_total": 13258,
      "language": "Python",
      "periods": [
       "daily"
@@ -446,35 +474,24 @@
      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
     },
     {
-     "full_name": "armanlife/arman-vpn-client",
-     "stars_period": 340,
-     "stars_total": 2604,
-     "language": "Go",
+     "full_name": "sergebulaev/linkedin-skills",
+     "stars_period": 71,
+     "stars_total": 7424,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account."
-    },
-    {
-     "full_name": "ccch1mneyyy/dsh-TUI",
-     "stars_period": 83,
-     "stars_total": 9743,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首"
+     "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and bu"
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
-   "repo_count": 9,
-   "share": 0.191,
-   "stars_period_total": 63738,
-   "avg_stars_period": 7082,
+   "repo_count": 8,
+   "share": 0.163,
+   "stars_period_total": 61964,
+   "avg_stars_period": 7746,
    "languages": [
-    "Dart",
     "Go",
     "JavaScript",
     "Python",
@@ -522,16 +539,6 @@
      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel,"
     },
     {
-     "full_name": "ccch1mneyyy/dsh-Go",
-     "stars_period": 2375,
-     "stars_total": 78384,
-     "language": "Dart",
-     "periods": [
-      "daily"
-     ],
-     "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
-    },
-    {
      "full_name": "langbot-app/LangBot",
      "stars_period": 1952,
      "stars_total": 26428,
@@ -542,9 +549,19 @@
      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
     },
     {
+     "full_name": "future-agi/future-agi",
+     "stars_period": 906,
+     "stars_total": 6639,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Gu"
+    },
+    {
      "full_name": "alibaba/open-code-review",
-     "stars_period": 469,
-     "stars_total": 61371,
+     "stars_period": 433,
+     "stars_total": 62000,
      "language": "Go",
      "periods": [
       "daily"
@@ -552,38 +569,27 @@
      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
     },
     {
-     "full_name": "BerriAI/litellm",
-     "stars_period": 271,
-     "stars_total": 66111,
+     "full_name": "opendatalab/MinerU",
+     "stars_period": 71,
+     "stars_total": 86555,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l"
-    },
-    {
-     "full_name": "mlflow/mlflow",
-     "stars_period": 69,
-     "stars_total": 30401,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     }
    ]
   },
   {
    "name": "其他 / 未归类",
    "repo_count": 7,
-   "share": 0.149,
-   "stars_period_total": 52487,
-   "avg_stars_period": 7498,
+   "share": 0.143,
+   "stars_period_total": 54053,
+   "avg_stars_period": 7722,
    "languages": [
     "Go",
     "JavaScript",
     "Python",
-    "Rust",
     "TypeScript"
    ],
    "repos": [
@@ -638,33 +644,33 @@
      "description": "Kronos: A Foundation Model for the Language of Financial Markets"
     },
     {
+     "full_name": "Thysrael/Horizon",
+     "stars_period": 1276,
+     "stars_total": 19963,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+    },
+    {
      "full_name": "thesysdev/openui",
-     "stars_period": 354,
-     "stars_total": 26219,
+     "stars_period": 938,
+     "stars_total": 26993,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
      "description": "The Open Standard for Generative UI"
-    },
-    {
-     "full_name": "pydantic/monty",
-     "stars_period": 294,
-     "stars_total": 10310,
-     "language": "Rust",
-     "periods": [
-      "daily"
-     ],
-     "description": "A secure Python sandbox, written in Rust, for code written by AI."
     }
    ]
   },
   {
    "name": "安全 / 逆向",
    "repo_count": 5,
-   "share": 0.106,
-   "stars_period_total": 84030,
-   "avg_stars_period": 16806,
+   "share": 0.102,
+   "stars_period_total": 83906,
+   "avg_stars_period": 16781,
    "languages": [
     "JavaScript",
     "Python",
@@ -714,8 +720,8 @@
     },
     {
      "full_name": "kalil0321/reverse-api-engineer",
-     "stars_period": 1504,
-     "stars_total": 11874,
+     "stars_period": 1380,
+     "stars_total": 13258,
      "language": "Python",
      "periods": [
       "daily"
@@ -725,75 +731,11 @@
    ]
   },
   {
-   "name": "后端 / 基础设施",
-   "repo_count": 5,
-   "share": 0.106,
-   "stars_period_total": 34929,
-   "avg_stars_period": 6986,
-   "languages": [
-    "C",
-    "Python",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "stablyai/orca",
-     "stars_period": 19558,
-     "stars_total": 200069,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-     "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 8776,
-     "stars_total": 13029,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
-    },
-    {
-     "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 6043,
-     "stars_total": 14850,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
-    },
-    {
-     "full_name": "Gamer92000/echo-dot-assist",
-     "stars_period": 281,
-     "stars_total": 3850,
-     "language": "C",
-     "periods": [
-      "daily"
-     ],
-     "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alex"
-    },
-    {
-     "full_name": "BerriAI/litellm",
-     "stars_period": 271,
-     "stars_total": 66111,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l"
-    }
-   ]
-  },
-  {
    "name": "自动化 / 效率",
-   "repo_count": 4,
-   "share": 0.085,
-   "stars_period_total": 23363,
-   "avg_stars_period": 5841,
+   "repo_count": 5,
+   "share": 0.102,
+   "stars_period_total": 23804,
+   "avg_stars_period": 4761,
    "languages": [
     "Python",
     "Rust"
@@ -831,24 +773,87 @@
     },
     {
      "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 142,
-     "stars_total": 7556,
+     "stars_period": 512,
+     "stars_total": 8243,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+     "full_name": "opendatalab/MinerU",
+     "stars_period": 71,
+     "stars_total": 86555,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    }
+   ]
+  },
+  {
+   "name": "后端 / 基础设施",
+   "repo_count": 4,
+   "share": 0.082,
+   "stars_period_total": 35283,
+   "avg_stars_period": 8821,
+   "languages": [
+    "Python",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "stablyai/orca",
+     "stars_period": 19558,
+     "stars_total": 200069,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+     "full_name": "kajisho5/ffmpeg-skill",
+     "stars_period": 8776,
+     "stars_total": 13029,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
+    },
+    {
+     "full_name": "google-labs-code/stitch-skills",
+     "stars_period": 6043,
+     "stars_total": 14850,
+     "language": "TypeScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
+    },
+    {
+     "full_name": "future-agi/future-agi",
+     "stars_period": 906,
+     "stars_total": 6639,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Gu"
     }
    ]
   },
   {
    "name": "音视频 / 多模态",
    "repo_count": 3,
-   "share": 0.064,
-   "stars_period_total": 27507,
-   "avg_stars_period": 9169,
+   "share": 0.061,
+   "stars_period_total": 28156,
+   "avg_stars_period": 9385,
    "languages": [
-    "C",
+    "JavaScript",
     "TypeScript"
    ],
    "repos": [
@@ -873,24 +878,25 @@
      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified "
     },
     {
-     "full_name": "Gamer92000/echo-dot-assist",
-     "stars_period": 281,
-     "stars_total": 3850,
-     "language": "C",
+     "full_name": "RxinnotRstar/Rxinns-video-museum",
+     "stars_period": 930,
+     "stars_total": 6462,
+     "language": "JavaScript",
      "periods": [
       "daily"
      ],
-     "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alex"
+     "description": "收录某些奇怪的视频。"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
-   "repo_count": 2,
-   "share": 0.043,
-   "stars_period_total": 19096,
-   "avg_stars_period": 9548,
+   "repo_count": 3,
+   "share": 0.061,
+   "stars_period_total": 19303,
+   "avg_stars_period": 6434,
    "languages": [
+    "C++",
     "Python"
    ],
    "repos": [
@@ -913,61 +919,82 @@
       "monthly"
      ],
      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+    },
+    {
+     "full_name": "google/or-tools",
+     "stars_period": 207,
+     "stars_total": 15476,
+     "language": "C++",
+     "periods": [
+      "daily"
+     ],
+     "description": "Google's Operations Research tools:"
     }
    ]
   },
   {
    "name": "游戏 / 图形",
-   "repo_count": 2,
-   "share": 0.043,
-   "stars_period_total": 225,
-   "avg_stars_period": 112,
+   "repo_count": 1,
+   "share": 0.02,
+   "stars_period_total": 512,
+   "avg_stars_period": 512,
    "languages": [
-    "Python",
-    "TypeScript"
+    "Python"
    ],
    "repos": [
     {
      "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 142,
-     "stars_total": 7556,
+     "stars_period": 512,
+     "stars_total": 8243,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
-    {
-     "full_name": "ccch1mneyyy/dsh-TUI",
-     "stars_period": 83,
-     "stars_total": 9743,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首"
     }
    ]
   },
   {
    "name": "数据 / 爬虫",
    "repo_count": 1,
-   "share": 0.021,
-   "stars_period_total": 469,
-   "avg_stars_period": 469,
+   "share": 0.02,
+   "stars_period_total": 433,
+   "avg_stars_period": 433,
    "languages": [
     "Go"
    ],
    "repos": [
     {
      "full_name": "alibaba/open-code-review",
-     "stars_period": 469,
-     "stars_total": 61371,
+     "stars_period": 433,
+     "stars_total": 62000,
      "language": "Go",
      "periods": [
       "daily"
      ],
      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comment"
+    }
+   ]
+  },
+  {
+   "name": "前端 / 设计系统",
+   "repo_count": 1,
+   "share": 0.02,
+   "stars_period_total": 183,
+   "avg_stars_period": 183,
+   "languages": [
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "meta/astryx",
+     "stars_period": 183,
+     "stars_total": 37918,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "An open source design system that's fully customizable and agent ready"
     }
    ]
   }
