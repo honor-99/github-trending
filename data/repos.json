@@ -24,18 +24,25 @@
     "rank": 5,
     "stars_period": 770,
     "stars_total": 9642
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1492,
+    "stars_total": 11604
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 3,
-    "times": 3
+    "last_date": "2026-12-29",
+    "streak": 4,
+    "times": 4
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/0x0funky/agent-sprite-forge"
  },
  "0x4m4/hexstrike-ai": {
@@ -317,6 +324,13 @@
     "stars_total": 19412
    },
    {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1546,
+    "stars_total": 28869
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 9,
@@ -335,9 +349,9 @@
   "last_seen": "2026-12-21",
   "periods": {
    "daily": {
-    "last_date": "2026-12-18",
-    "streak": 3,
-    "times": 7
+    "last_date": "2026-12-29",
+    "streak": 1,
+    "times": 8
    },
    "weekly": {
     "last_date": "2026-12-21",
@@ -345,7 +359,7 @@
     "times": 2
    }
   },
-  "times_on_board": 9,
+  "times_on_board": 10,
   "url": "https://github.com/BitterSecurity/Decepticon"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
@@ -1524,18 +1538,25 @@
     "rank": 9,
     "stars_period": 230,
     "stars_total": 8341
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 680,
+    "stars_total": 8856
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-29",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/NVIDIA/warp"
  },
  "NationalSecurityAgency/ghidra": {
@@ -1708,18 +1729,25 @@
     "rank": 1,
     "stars_period": 1913,
     "stars_total": 127566
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 2232,
+    "stars_total": 129259
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-29",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/Panniantong/Agent-Reach"
  },
  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
@@ -2076,6 +2104,13 @@
     "stars_total": 21759
    },
    {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1853,
+    "stars_total": 23063
+   },
+   {
     "date": "2026-12-28",
     "period": "weekly",
     "rank": 5,
@@ -2087,9 +2122,9 @@
   "last_seen": "2026-12-28",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 2,
-    "times": 3
+    "last_date": "2026-12-29",
+    "streak": 3,
+    "times": 4
    },
    "weekly": {
     "last_date": "2026-12-28",
@@ -2097,7 +2132,7 @@
     "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/Thysrael/Horizon"
  },
  "Tracer-Cloud/opensre": {
@@ -5565,18 +5600,25 @@
     "rank": 7,
     "stars_period": 649,
     "stars_total": 16169
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 605,
+    "stars_total": 16746
    }
   ],
   "language": "C++",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-29",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/google/or-tools"
  },
  "google/skills": {
@@ -6494,18 +6536,25 @@
     "rank": 13,
     "stars_period": 58,
     "stars_total": 2053
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 920,
+    "stars_total": 2882
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-29",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/lusor-ai/lusor"
  },
  "magnitudedev/magnitude": {
@@ -7966,18 +8015,25 @@
     "rank": 4,
     "stars_period": 963,
     "stars_total": 87591
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 1071,
+    "stars_total": 88702
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-29",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/opendatalab/MinerU"
  },
  "openhackai/OpenHack": {
@@ -8751,18 +8807,25 @@
     "rank": 6,
     "stars_period": 675,
     "stars_total": 8342
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 910,
+    "stars_total": 9183
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 2,
-    "times": 2
+    "last_date": "2026-12-29",
+    "streak": 3,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/sergebulaev/linkedin-skills"
  },
  "shadcn/improve": {
@@ -9268,6 +9331,31 @@
   },
   "times_on_board": 8,
   "url": "https://github.com/thesysdev/openui"
+ },
+ "thisnick/agent-wechat": {
+  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "first_seen": "2026-12-29",
+  "full_name": "thisnick/agent-wechat",
+  "history": [
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 841,
+    "stars_total": 4390
+   }
+  ],
+  "language": "Rust",
+  "last_seen": "2026-12-29",
+  "periods": {
+   "daily": {
+    "last_date": "2026-12-29",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/thisnick/agent-wechat"
  },
  "toeverything/AFFiNE": {
   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
@@ -10035,18 +10123,25 @@
     "rank": 10,
     "stars_period": 227,
     "stars_total": 1439
+   },
+   {
+    "date": "2026-12-29",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 532,
+    "stars_total": 1903
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "periods": {
    "daily": {
-    "last_date": "2026-12-28",
-    "streak": 1,
-    "times": 1
+    "last_date": "2026-12-29",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/yushui2022/Moltskin-Browser"
  },
  "zed-industries/gpui": {

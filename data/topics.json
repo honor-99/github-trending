@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T15:51:20+08:00",
+ "generated_at": "2026-12-29T15:56:43+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 46,
+ "project_count": 44,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
    "repo_count": 29,
-   "share": 0.63,
-   "stars_period_total": 286641,
-   "avg_stars_period": 9884,
+   "share": 0.659,
+   "stars_period_total": 290875,
+   "avg_stars_period": 10030,
    "languages": [
     "CSS",
     "Go",
@@ -210,13 +210,33 @@
     },
     {
      "full_name": "Panniantong/Agent-Reach",
-     "stars_period": 1913,
-     "stars_total": 127566,
+     "stars_period": 2232,
+     "stars_total": 129259,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+    },
+    {
+     "full_name": "BitterSecurity/Decepticon",
+     "stars_period": 1546,
+     "stars_total": 28869,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 1492,
+     "stars_total": 11604,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
      "full_name": "Jakubantalik/transitions.dev",
@@ -240,8 +260,8 @@
     },
     {
      "full_name": "opendatalab/MinerU",
-     "stars_period": 963,
-     "stars_total": 87591,
+     "stars_period": 1071,
+     "stars_total": 88702,
      "language": "Python",
      "periods": [
       "daily"
@@ -249,19 +269,19 @@
      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     },
     {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 770,
-     "stars_total": 9642,
-     "language": "Python",
+     "full_name": "lusor-ai/lusor",
+     "stars_period": 920,
+     "stars_total": 2882,
+     "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+     "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
     },
     {
      "full_name": "sergebulaev/linkedin-skills",
-     "stars_period": 675,
-     "stars_total": 8342,
+     "stars_period": 910,
+     "stars_total": 9183,
      "language": "Python",
      "periods": [
       "daily"
@@ -269,53 +289,33 @@
      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and bu"
     },
     {
-     "full_name": "google-gemini/demolab",
-     "stars_period": 504,
-     "stars_total": 11490,
-     "language": "JavaScript",
+     "full_name": "thisnick/agent-wechat",
+     "stars_period": 841,
+     "stars_total": 4390,
+     "language": "Rust",
      "periods": [
       "daily"
      ],
-     "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
     },
     {
      "full_name": "yushui2022/Moltskin-Browser",
-     "stars_period": 227,
-     "stars_total": 1439,
+     "stars_period": 532,
+     "stars_total": 1903,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity"
-    },
-    {
-     "full_name": "agegr/pi-web",
-     "stars_period": 200,
-     "stars_total": 9657,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Web UI for the pi coding agent"
-    },
-    {
-     "full_name": "lusor-ai/lusor",
-     "stars_period": 58,
-     "stars_total": 2053,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 11,
-   "share": 0.239,
-   "stars_period_total": 70378,
-   "avg_stars_period": 6398,
+   "repo_count": 12,
+   "share": 0.273,
+   "stars_period_total": 71773,
+   "avg_stars_period": 5981,
    "languages": [
     "Python",
     "Rust",
@@ -414,8 +414,8 @@
     },
     {
      "full_name": "Panniantong/Agent-Reach",
-     "stars_period": 1913,
-     "stars_total": 127566,
+     "stars_period": 2232,
+     "stars_total": 129259,
      "language": "Python",
      "periods": [
       "daily"
@@ -424,22 +424,32 @@
     },
     {
      "full_name": "sergebulaev/linkedin-skills",
-     "stars_period": 675,
-     "stars_total": 8342,
+     "stars_period": 910,
+     "stars_total": 9183,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and bu"
+    },
+    {
+     "full_name": "thisnick/agent-wechat",
+     "stars_period": 841,
+     "stars_total": 4390,
+     "language": "Rust",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
    "repo_count": 7,
-   "share": 0.152,
-   "stars_period_total": 56802,
-   "avg_stars_period": 8115,
+   "share": 0.159,
+   "stars_period_total": 57215,
+   "avg_stars_period": 8174,
    "languages": [
     "C++",
     "JavaScript",
@@ -498,8 +508,8 @@
     },
     {
      "full_name": "opendatalab/MinerU",
-     "stars_period": 963,
-     "stars_total": 87591,
+     "stars_period": 1071,
+     "stars_total": 88702,
      "language": "Python",
      "periods": [
       "daily"
@@ -508,8 +518,8 @@
     },
     {
      "full_name": "yushui2022/Moltskin-Browser",
-     "stars_period": 227,
-     "stars_total": 1439,
+     "stars_period": 532,
+     "stars_total": 1903,
      "language": "Python",
      "periods": [
       "daily"
@@ -521,7 +531,7 @@
   {
    "name": "安全 / 逆向",
    "repo_count": 6,
-   "share": 0.13,
+   "share": 0.136,
    "stars_period_total": 86415,
    "avg_stars_period": 14402,
    "languages": [
@@ -596,9 +606,9 @@
   {
    "name": "自动化 / 效率",
    "repo_count": 6,
-   "share": 0.13,
-   "stars_period_total": 27594,
-   "avg_stars_period": 4599,
+   "share": 0.136,
+   "stars_period_total": 28424,
+   "avg_stars_period": 4737,
    "languages": [
     "HTML",
     "Python",
@@ -636,6 +646,16 @@
      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
     },
     {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 1492,
+     "stars_total": 11604,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
      "full_name": "Jakubantalik/transitions.dev",
      "stars_period": 1326,
      "stars_total": 8435,
@@ -647,34 +667,23 @@
     },
     {
      "full_name": "opendatalab/MinerU",
-     "stars_period": 963,
-     "stars_total": 87591,
+     "stars_period": 1071,
+     "stars_total": 88702,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-    },
-    {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 770,
-     "stars_total": 9642,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     }
    ]
   },
   {
    "name": "其他 / 未归类",
-   "repo_count": 5,
-   "share": 0.109,
-   "stars_period_total": 54829,
-   "avg_stars_period": 10966,
+   "repo_count": 4,
+   "share": 0.091,
+   "stars_period_total": 53574,
+   "avg_stars_period": 13394,
    "languages": [
-    "JavaScript",
     "Python",
     "TypeScript"
    ],
@@ -711,33 +720,76 @@
     },
     {
      "full_name": "Thysrael/Horizon",
-     "stars_period": 1579,
-     "stars_total": 21759,
+     "stars_period": 1853,
+     "stars_total": 23063,
      "language": "Python",
      "periods": [
       "daily",
       "weekly"
      ],
      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+    }
+   ]
+  },
+  {
+   "name": "学习 / 知识管理",
+   "repo_count": 4,
+   "share": 0.091,
+   "stars_period_total": 20381,
+   "avg_stars_period": 5095,
+   "languages": [
+    "C++",
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "HKUDS/DeepTutor",
+     "stars_period": 12526,
+     "stars_total": 64560,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/."
     },
     {
-     "full_name": "HeyPuter/everything",
-     "stars_period": 1529,
-     "stars_total": 15382,
-     "language": "JavaScript",
+     "full_name": "Jakeschincariol/instagram-agent-skill",
+     "stars_period": 6570,
+     "stars_total": 10698,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+    },
+    {
+     "full_name": "NVIDIA/warp",
+     "stars_period": 680,
+     "stars_total": 8856,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "We're rebuilding and open-sourcing the world’s software from scratch."
+     "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+    },
+    {
+     "full_name": "google/or-tools",
+     "stars_period": 605,
+     "stars_total": 16746,
+     "language": "C++",
+     "periods": [
+      "daily"
+     ],
+     "description": "Google's Operations Research tools:"
     }
    ]
   },
   {
    "name": "音视频 / 多模态",
-   "repo_count": 4,
-   "share": 0.087,
-   "stars_period_total": 22163,
-   "avg_stars_period": 5541,
+   "repo_count": 3,
+   "share": 0.068,
+   "stars_period_total": 21959,
+   "avg_stars_period": 7320,
    "languages": [
     "Python",
     "TypeScript"
@@ -772,78 +824,15 @@
       "weekly"
      ],
      "description": "High performance self-hosted photo and video management solution."
-    },
-    {
-     "full_name": "openai/whisper",
-     "stars_period": 204,
-     "stars_total": 116540,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Robust Speech Recognition via Large-Scale Weak Supervision"
-    }
-   ]
-  },
-  {
-   "name": "学习 / 知识管理",
-   "repo_count": 4,
-   "share": 0.087,
-   "stars_period_total": 19975,
-   "avg_stars_period": 4994,
-   "languages": [
-    "C++",
-    "Python"
-   ],
-   "repos": [
-    {
-     "full_name": "HKUDS/DeepTutor",
-     "stars_period": 12526,
-     "stars_total": 64560,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/."
-    },
-    {
-     "full_name": "Jakeschincariol/instagram-agent-skill",
-     "stars_period": 6570,
-     "stars_total": 10698,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
-    },
-    {
-     "full_name": "google/or-tools",
-     "stars_period": 649,
-     "stars_total": 16169,
-     "language": "C++",
-     "periods": [
-      "daily"
-     ],
-     "description": "Google's Operations Research tools:"
-    },
-    {
-     "full_name": "NVIDIA/warp",
-     "stars_period": 230,
-     "stars_total": 8341,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
    "repo_count": 3,
-   "share": 0.065,
-   "stars_period_total": 15046,
-   "avg_stars_period": 5015,
+   "share": 0.068,
+   "stars_period_total": 15351,
+   "avg_stars_period": 5117,
    "languages": [
     "Python",
     "TypeScript"
@@ -871,8 +860,8 @@
     },
     {
      "full_name": "yushui2022/Moltskin-Browser",
-     "stars_period": 227,
-     "stars_total": 1439,
+     "stars_period": 532,
+     "stars_total": 1903,
      "language": "Python",
      "periods": [
       "daily"
@@ -884,7 +873,7 @@
   {
    "name": "数据 / 爬虫",
    "repo_count": 1,
-   "share": 0.022,
+   "share": 0.023,
    "stars_period_total": 3474,
    "avg_stars_period": 3474,
    "languages": [
@@ -906,17 +895,17 @@
   {
    "name": "游戏 / 图形",
    "repo_count": 1,
-   "share": 0.022,
-   "stars_period_total": 770,
-   "avg_stars_period": 770,
+   "share": 0.023,
+   "stars_period_total": 1492,
+   "avg_stars_period": 1492,
    "languages": [
     "Python"
    ],
    "repos": [
     {
      "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 770,
-     "stars_total": 9642,
+     "stars_period": 1492,
+     "stars_total": 11604,
      "language": "Python",
      "periods": [
       "daily"
@@ -928,17 +917,17 @@
   {
    "name": "机器人 / 硬件",
    "repo_count": 1,
-   "share": 0.022,
-   "stars_period_total": 230,
-   "avg_stars_period": 230,
+   "share": 0.023,
+   "stars_period_total": 680,
+   "avg_stars_period": 680,
    "languages": [
     "Python"
    ],
    "repos": [
     {
      "full_name": "NVIDIA/warp",
-     "stars_period": 230,
-     "stars_total": 8341,
+     "stars_period": 680,
+     "stars_total": 8856,
      "language": "Python",
      "periods": [
       "daily"
