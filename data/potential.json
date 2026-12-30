@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-29T15:56:43+08:00",
+ "generated_at": "2026-12-30T15:43:03+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 43,
- "excluded_count": 1,
+ "candidate_count": 40,
+ "excluded_count": 3,
  "items": [
+  {
+   "full_name": "thisnick/agent-wechat",
+   "score": 98.2,
+   "stars_period": 1877,
+   "stars_total": 5531,
+   "growth": 0.5137,
+   "language": "Rust",
+   "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +1,877 star，相当于存量的 51.4%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 5,531 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
+   ]
+  },
   {
    "full_name": "Leonxlnx/cinetic",
    "score": 97.7,
@@ -22,44 +41,6 @@
     "体量仅 14,732 star，向上空间大",
     "连续 2 期在榜，热度不是一次性",
     "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "lusor-ai/lusor",
-   "score": 96.9,
-   "stars_period": 920,
-   "stars_total": 2882,
-   "growth": 0.4689,
-   "language": "TypeScript",
-   "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-   "periods": [
-    "daily"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +920 star，相当于存量的 46.9%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 2,882 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性"
-   ]
-  },
-  {
-   "full_name": "yushui2022/Moltskin-Browser",
-   "score": 95.2,
-   "stars_period": 532,
-   "stars_total": 1903,
-   "growth": 0.388,
-   "language": "Python",
-   "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-   "periods": [
-    "daily"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +532 star，相当于存量的 38.8%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 1,903 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性"
    ]
   },
   {
@@ -154,6 +135,25 @@
     "本期 +7,331 star，相当于存量的 106.8%",
     "刚进榜单，还没被反复曝光",
     "体量仅 14,196 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "google-labs-code/stitch-skills",
+   "score": 91.3,
+   "stars_period": 6043,
+   "stars_total": 14850,
+   "growth": 0.6862,
+   "language": "TypeScript",
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +6,043 star，相当于存量的 68.6%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 14,850 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }

@@ -1,0 +1,109 @@
+{
+ "period": "daily",
+ "lang": null,
+ "date": "2026-12-30",
+ "fetched_at": "2026-12-30T15:43:03+08:00",
+ "source": "https://github.com/trending?since=daily",
+ "count": 11,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "BitterSecurity/Decepticon",
+   "stars_period": 2508,
+   "stars_total": 30931,
+   "language": "Python",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team"
+  },
+  {
+   "rank": 2,
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars_period": 2086,
+   "stars_total": 13813,
+   "language": "Python",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+  },
+  {
+   "rank": 3,
+   "full_name": "thisnick/agent-wechat",
+   "stars_period": 1877,
+   "stars_total": 5531,
+   "language": "Rust",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+  },
+  {
+   "rank": 4,
+   "full_name": "Panniantong/Agent-Reach",
+   "stars_period": 1676,
+   "stars_total": 130745,
+   "language": "Python",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+  },
+  {
+   "rank": 5,
+   "full_name": "Thysrael/Horizon",
+   "stars_period": 1197,
+   "stars_total": 24176,
+   "language": "Python",
+   "url": "https://github.com/Thysrael/Horizon",
+   "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+  },
+  {
+   "rank": 6,
+   "full_name": "mattpocock/skills",
+   "stars_period": 1134,
+   "stars_total": 361352,
+   "language": "Shell",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  {
+   "rank": 7,
+   "full_name": "HeyPuter/everything",
+   "stars_period": 692,
+   "stars_total": 18168,
+   "language": "JavaScript",
+   "url": "https://github.com/HeyPuter/everything",
+   "description": "We're rebuilding and open-sourcing the world’s software from scratch."
+  },
+  {
+   "rank": 8,
+   "full_name": "pbakaus/impeccable",
+   "stars_period": 561,
+   "stars_total": 133308,
+   "language": "Rust",
+   "url": "https://github.com/pbakaus/impeccable",
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+  },
+  {
+   "rank": 9,
+   "full_name": "NousResearch/hermes-agent",
+   "stars_period": 390,
+   "stars_total": 277741,
+   "language": "Python",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "description": "The agent that grows with you"
+  },
+  {
+   "rank": 10,
+   "full_name": "shinyobjectz/raea",
+   "stars_period": 295,
+   "stars_total": 8361,
+   "language": "TypeScript",
+   "url": "https://github.com/shinyobjectz/raea",
+   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
+  },
+  {
+   "rank": 11,
+   "full_name": "infiniflow/ragflow",
+   "stars_period": 280,
+   "stars_total": 96868,
+   "language": "Go",
+   "url": "https://github.com/infiniflow/ragflow",
+   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+  }
+ ]
+}
