@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T15:43:03+08:00",
+ "generated_at": "2026-12-31T15:45:53+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 43,
+ "project_count": 49,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 28,
-   "share": 0.651,
-   "stars_period_total": 291282,
-   "avg_stars_period": 10403,
+   "repo_count": 33,
+   "share": 0.673,
+   "stars_period_total": 294699,
+   "avg_stars_period": 8930,
    "languages": [
     "CSS",
     "Go",
@@ -210,19 +210,19 @@
      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
     },
     {
-     "full_name": "BitterSecurity/Decepticon",
-     "stars_period": 2508,
-     "stars_total": 30931,
-     "language": "Python",
+     "full_name": "cursor/plugins",
+     "stars_period": 2574,
+     "stars_total": 33347,
+     "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": "Autonomous Hacking Agent for Red Team"
+     "description": "Cursor plugin specification and official plugins"
     },
     {
      "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 2086,
-     "stars_total": 13813,
+     "stars_period": 2326,
+     "stars_total": 15212,
      "language": "Python",
      "periods": [
       "daily"
@@ -230,24 +230,24 @@
      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
-     "full_name": "thisnick/agent-wechat",
-     "stars_period": 1877,
-     "stars_total": 5531,
-     "language": "Rust",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
-    },
-    {
-     "full_name": "Panniantong/Agent-Reach",
-     "stars_period": 1676,
-     "stars_total": 130745,
+     "full_name": "BitterSecurity/Decepticon",
+     "stars_period": 2052,
+     "stars_total": 32506,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+     "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+     "full_name": "mattpocock/skills",
+     "stars_period": 1689,
+     "stars_total": 362820,
+     "language": "Shell",
+     "periods": [
+      "daily"
+     ],
+     "description": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
      "full_name": "Jakubantalik/transitions.dev",
@@ -270,19 +270,19 @@
      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
     },
     {
-     "full_name": "mattpocock/skills",
-     "stars_period": 1134,
-     "stars_total": 361352,
-     "language": "Shell",
+     "full_name": "thisnick/agent-wechat",
+     "stars_period": 1024,
+     "stars_total": 5817,
+     "language": "HTML",
      "periods": [
       "daily"
      ],
-     "description": "Skills for Real Engineers. Straight from my .agents directory."
+     "description": "Paused. Updates: thisnick.me/updates"
     },
     {
      "full_name": "NousResearch/hermes-agent",
-     "stars_period": 390,
-     "stars_total": 277741,
+     "stars_period": 776,
+     "stars_total": 278402,
      "language": "Python",
      "periods": [
       "daily"
@@ -291,22 +291,72 @@
     },
     {
      "full_name": "infiniflow/ragflow",
-     "stars_period": 280,
-     "stars_total": 96868,
+     "stars_period": 635,
+     "stars_total": 97374,
      "language": "Go",
      "periods": [
       "daily"
      ],
      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    },
+    {
+     "full_name": "obra/superpowers",
+     "stars_period": 541,
+     "stars_total": 346326,
+     "language": "Shell",
+     "periods": [
+      "daily"
+     ],
+     "description": "An agentic skills framework & software development methodology that works."
+    },
+    {
+     "full_name": "yushui2022/Moltskin-Browser",
+     "stars_period": 520,
+     "stars_total": 2988,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity"
+    },
+    {
+     "full_name": "firecrawl/firecrawl",
+     "stars_period": 515,
+     "stars_total": 226713,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+     "full_name": "opendatalab/MinerU",
+     "stars_period": 403,
+     "stars_total": 90054,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+     "full_name": "coreyhaines31/marketingskills",
+     "stars_period": 313,
+     "stars_total": 70168,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
-   "repo_count": 11,
-   "share": 0.256,
-   "stars_period_total": 71343,
-   "avg_stars_period": 6486,
+   "repo_count": 9,
+   "share": 0.184,
+   "stars_period_total": 67790,
+   "avg_stars_period": 7532,
    "languages": [
     "Python",
     "Rust",
@@ -402,33 +452,118 @@
       "weekly"
      ],
      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
+    }
+   ]
+  },
+  {
+   "name": "LLM / 模型与推理",
+   "repo_count": 9,
+   "share": 0.184,
+   "stars_period_total": 57665,
+   "avg_stars_period": 6407,
+   "languages": [
+    "C++",
+    "Go",
+    "JavaScript",
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "Ebony-Vinyl/dsh-our-free-model",
+     "stars_period": 40507,
+     "stars_total": 91416,
+     "language": "JavaScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
     },
     {
-     "full_name": "thisnick/agent-wechat",
-     "stars_period": 1877,
-     "stars_total": 5531,
-     "language": "Rust",
+     "full_name": "AgriciDaniel/claude-seo",
+     "stars_period": 8860,
+     "stars_total": 33610,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
+    },
+    {
+     "full_name": "NVIDIA/garak",
+     "stars_period": 2921,
+     "stars_total": 13539,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "the LLM vulnerability scanner"
+    },
+    {
+     "full_name": "deepseek-ai/3FS",
+     "stars_period": 2004,
+     "stars_total": 13000,
+     "language": "C++",
+     "periods": [
+      "weekly"
+     ],
+     "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+    },
+    {
+     "full_name": "mlflow/mlflow",
+     "stars_period": 1320,
+     "stars_total": 30672,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
+    },
+    {
+     "full_name": "infiniflow/ragflow",
+     "stars_period": 635,
+     "stars_total": 97374,
+     "language": "Go",
      "periods": [
       "daily"
      ],
-     "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
     },
     {
-     "full_name": "Panniantong/Agent-Reach",
-     "stars_period": 1676,
-     "stars_total": 130745,
+     "full_name": "yushui2022/Moltskin-Browser",
+     "stars_period": 520,
+     "stars_total": 2988,
      "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity"
+    },
+    {
+     "full_name": "OpenBMB/VoxCPM",
+     "stars_period": 495,
+     "stars_total": 46959,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+    },
+    {
+     "full_name": "opendatalab/MinerU",
+     "stars_period": 403,
+     "stars_total": 90054,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     }
    ]
   },
   {
    "name": "安全 / 逆向",
    "repo_count": 6,
-   "share": 0.14,
+   "share": 0.122,
    "stars_period_total": 86415,
    "avg_stars_period": 14402,
    "languages": [
@@ -502,89 +637,15 @@
    ]
   },
   {
-   "name": "LLM / 模型与推理",
-   "repo_count": 6,
-   "share": 0.14,
-   "stars_period_total": 55892,
-   "avg_stars_period": 9315,
-   "languages": [
-    "C++",
-    "Go",
-    "JavaScript",
-    "Python"
-   ],
-   "repos": [
-    {
-     "full_name": "Ebony-Vinyl/dsh-our-free-model",
-     "stars_period": 40507,
-     "stars_total": 91416,
-     "language": "JavaScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
-    },
-    {
-     "full_name": "AgriciDaniel/claude-seo",
-     "stars_period": 8860,
-     "stars_total": 33610,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
-    },
-    {
-     "full_name": "NVIDIA/garak",
-     "stars_period": 2921,
-     "stars_total": 13539,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "the LLM vulnerability scanner"
-    },
-    {
-     "full_name": "deepseek-ai/3FS",
-     "stars_period": 2004,
-     "stars_total": 13000,
-     "language": "C++",
-     "periods": [
-      "weekly"
-     ],
-     "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
-    },
-    {
-     "full_name": "mlflow/mlflow",
-     "stars_period": 1320,
-     "stars_total": 30672,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
-    },
-    {
-     "full_name": "infiniflow/ragflow",
-     "stars_period": 280,
-     "stars_total": 96868,
-     "language": "Go",
-     "periods": [
-      "daily"
-     ],
-     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    }
-   ]
-  },
-  {
    "name": "其他 / 未归类",
-   "repo_count": 5,
-   "share": 0.116,
-   "stars_period_total": 53610,
-   "avg_stars_period": 10722,
+   "repo_count": 6,
+   "share": 0.122,
+   "stars_period_total": 58420,
+   "avg_stars_period": 9737,
    "languages": [
-    "JavaScript",
+    "-",
     "Python",
+    "Rust",
     "TypeScript"
    ],
    "repos": [
@@ -620,33 +681,42 @@
     },
     {
      "full_name": "Thysrael/Horizon",
-     "stars_period": 1197,
-     "stars_total": 24176,
+     "stars_period": 4365,
+     "stars_total": 21759,
      "language": "Python",
      "periods": [
-      "daily",
       "weekly"
      ],
      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
     },
     {
-     "full_name": "HeyPuter/everything",
-     "stars_period": 692,
-     "stars_total": 18168,
-     "language": "JavaScript",
+     "full_name": "physicsdolphin/nv-uefi-unlocker",
+     "stars_period": 1170,
+     "stars_total": 6495,
+     "language": "Rust",
      "periods": [
       "daily"
      ],
-     "description": "We're rebuilding and open-sourcing the world’s software from scratch."
+     "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> sig"
+    },
+    {
+     "full_name": "togg53192-cmd/jailbreaks",
+     "stars_period": 1164,
+     "stars_total": 33371,
+     "language": "-",
+     "periods": [
+      "daily"
+     ],
+     "description": "LIST OF ALL MY JAILBREAKS"
     }
    ]
   },
   {
    "name": "自动化 / 效率",
-   "repo_count": 5,
-   "share": 0.116,
-   "stars_period_total": 27947,
-   "avg_stars_period": 5589,
+   "repo_count": 6,
+   "share": 0.122,
+   "stars_period_total": 28590,
+   "avg_stars_period": 4765,
    "languages": [
     "HTML",
     "Python",
@@ -685,8 +755,8 @@
     },
     {
      "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 2086,
-     "stars_total": 13813,
+     "stars_period": 2326,
+     "stars_total": 15212,
      "language": "Python",
      "periods": [
       "daily"
@@ -702,15 +772,25 @@
       "weekly"
      ],
      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow."
+    },
+    {
+     "full_name": "opendatalab/MinerU",
+     "stars_period": 403,
+     "stars_total": 90054,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     }
    ]
   },
   {
    "name": "音视频 / 多模态",
    "repo_count": 4,
-   "share": 0.093,
-   "stars_period_total": 22254,
-   "avg_stars_period": 5564,
+   "share": 0.082,
+   "stars_period_total": 22454,
+   "avg_stars_period": 5614,
    "languages": [
     "Python",
     "TypeScript"
@@ -747,23 +827,23 @@
      "description": "High performance self-hosted photo and video management solution."
     },
     {
-     "full_name": "shinyobjectz/raea",
-     "stars_period": 295,
-     "stars_total": 8361,
-     "language": "TypeScript",
+     "full_name": "OpenBMB/VoxCPM",
+     "stars_period": 495,
+     "stars_total": 46959,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS"
+     "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
     }
    ]
   },
   {
    "name": "后端 / 基础设施",
-   "repo_count": 3,
-   "share": 0.07,
-   "stars_period_total": 15099,
-   "avg_stars_period": 5033,
+   "repo_count": 4,
+   "share": 0.082,
+   "stars_period_total": 15974,
+   "avg_stars_period": 3994,
    "languages": [
     "Go",
     "Python",
@@ -792,24 +872,35 @@
     },
     {
      "full_name": "infiniflow/ragflow",
-     "stars_period": 280,
-     "stars_total": 96868,
+     "stars_period": 635,
+     "stars_total": 97374,
      "language": "Go",
      "periods": [
       "daily"
      ],
      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    },
+    {
+     "full_name": "yushui2022/Moltskin-Browser",
+     "stars_period": 520,
+     "stars_total": 2988,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
-   "repo_count": 2,
-   "share": 0.047,
-   "stars_period_total": 19096,
-   "avg_stars_period": 9548,
+   "repo_count": 3,
+   "share": 0.061,
+   "stars_period_total": 19611,
+   "avg_stars_period": 6537,
    "languages": [
-    "Python"
+    "Python",
+    "TypeScript"
    ],
    "repos": [
     {
@@ -831,49 +922,27 @@
       "monthly"
      ],
      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
-    }
-   ]
-  },
-  {
-   "name": "游戏 / 图形",
-   "repo_count": 2,
-   "share": 0.047,
-   "stars_period_total": 2381,
-   "avg_stars_period": 1190,
-   "languages": [
-    "Python",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 2086,
-     "stars_total": 13813,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
-     "full_name": "shinyobjectz/raea",
-     "stars_period": 295,
-     "stars_total": 8361,
+     "full_name": "firecrawl/firecrawl",
+     "stars_period": 515,
+     "stars_total": 226713,
      "language": "TypeScript",
      "periods": [
       "daily"
      ],
-     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS"
+     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
     }
    ]
   },
   {
    "name": "数据 / 爬虫",
-   "repo_count": 1,
-   "share": 0.023,
-   "stars_period_total": 3474,
-   "avg_stars_period": 3474,
+   "repo_count": 2,
+   "share": 0.041,
+   "stars_period_total": 3787,
+   "avg_stars_period": 1894,
    "languages": [
+    "JavaScript",
     "Rust"
    ],
    "repos": [
@@ -886,6 +955,38 @@
       "weekly"
      ],
      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+     "full_name": "coreyhaines31/marketingskills",
+     "stars_period": 313,
+     "stars_total": 70168,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+    }
+   ]
+  },
+  {
+   "name": "游戏 / 图形",
+   "repo_count": 1,
+   "share": 0.02,
+   "stars_period_total": 2326,
+   "avg_stars_period": 2326,
+   "languages": [
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 2326,
+     "stars_total": 15212,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     }
    ]
   }
