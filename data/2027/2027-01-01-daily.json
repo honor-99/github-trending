@@ -1,0 +1,109 @@
+{
+ "period": "daily",
+ "lang": null,
+ "date": "2027-01-01",
+ "fetched_at": "2027-01-01T15:57:06+08:00",
+ "source": "https://github.com/trending?since=daily",
+ "count": 11,
+ "items": [
+  {
+   "rank": 1,
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "stars_period": 1774,
+   "stars_total": 8142,
+   "language": "Rust",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+  },
+  {
+   "rank": 2,
+   "full_name": "mattpocock/skills",
+   "stars_period": 1489,
+   "stars_total": 363875,
+   "language": "Shell",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory."
+  },
+  {
+   "rank": 3,
+   "full_name": "0x0funky/agent-sprite-forge",
+   "stars_period": 1260,
+   "stars_total": 16221,
+   "language": "Python",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+  },
+  {
+   "rank": 4,
+   "full_name": "firecrawl/firecrawl",
+   "stars_period": 1189,
+   "stars_total": 227618,
+   "language": "TypeScript",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+  },
+  {
+   "rank": 5,
+   "full_name": "opendatalab/MinerU",
+   "stars_period": 968,
+   "stars_total": 90785,
+   "language": "Python",
+   "url": "https://github.com/opendatalab/MinerU",
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+  },
+  {
+   "rank": 6,
+   "full_name": "bytedance/deer-flow",
+   "stars_period": 376,
+   "stars_total": 88431,
+   "language": "Python",
+   "url": "https://github.com/bytedance/deer-flow",
+   "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+  },
+  {
+   "rank": 7,
+   "full_name": "shinyobjectz/raea",
+   "stars_period": 318,
+   "stars_total": 9892,
+   "language": "TypeScript",
+   "url": "https://github.com/shinyobjectz/raea",
+   "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
+  },
+  {
+   "rank": 8,
+   "full_name": "OpenBMB/MiniCPM-o",
+   "stars_period": 213,
+   "stars_total": 28148,
+   "language": "Python",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "description": "See, listen, and speak while thinking and acting."
+  },
+  {
+   "rank": 9,
+   "full_name": "KeygraphHQ/shannon",
+   "stars_period": 207,
+   "stars_total": 56120,
+   "language": "TypeScript",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+  },
+  {
+   "rank": 10,
+   "full_name": "soxoj/maigret",
+   "stars_period": 152,
+   "stars_total": 43155,
+   "language": "Python",
+   "url": "https://github.com/soxoj/maigret",
+   "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+  },
+  {
+   "rank": 11,
+   "full_name": "hatchet-dev/hatchet",
+   "stars_period": 35,
+   "stars_total": 8851,
+   "language": "Go",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+  }
+ ]
+}

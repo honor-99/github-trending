@@ -45,18 +45,37 @@
     "rank": 2,
     "stars_period": 2326,
     "stars_total": 15212
+   },
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 3,
+    "stars_period": 1260,
+    "stars_total": 16221
+   },
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 12,
+    "stars_period": 9413,
+    "stars_total": 16221
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
-    "last_date": "2026-12-31",
-    "streak": 6,
-    "times": 6
+    "last_date": "2027-01-01",
+    "streak": 7,
+    "times": 7
+   },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
    }
   },
-  "times_on_board": 6,
+  "times_on_board": 8,
   "url": "https://github.com/0x0funky/agent-sprite-forge"
  },
  "0x4m4/hexstrike-ai": {
@@ -251,6 +270,31 @@
   "times_on_board": 2,
   "url": "https://github.com/ArnasDon/wacrm"
  },
+ "BaaRai/ARTEX": {
+  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+  "first_seen": "2027-01-01",
+  "full_name": "BaaRai/ARTEX",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 3,
+    "stars_period": 34539,
+    "stars_total": 61210
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/BaaRai/ARTEX"
+ },
  "BerriAI/litellm": {
   "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
   "first_seen": "2026-12-25",
@@ -359,6 +403,13 @@
     "stars_total": 32506
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 4,
+    "stars_period": 26025,
+    "stars_total": 33389
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 9,
@@ -381,13 +432,18 @@
     "streak": 3,
     "times": 10
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 12,
+  "times_on_board": 13,
   "url": "https://github.com/BitterSecurity/Decepticon"
  },
  "ChromeDevTools/chrome-devtools-mcp": {
@@ -1201,18 +1257,25 @@
     "rank": 6,
     "stars_period": 672,
     "stars_total": 53862
+   },
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 9,
+    "stars_period": 207,
+    "stars_total": 56120
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-14",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
-    "last_date": "2026-12-14",
-    "streak": 2,
-    "times": 2
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 3
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/KeygraphHQ/shannon"
  },
  "Leonxlnx/cinetic": {
@@ -1256,6 +1319,13 @@
     "stars_total": 10800
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 6,
+    "stars_period": 15206,
+    "stars_total": 17069
+   },
+   {
     "date": "2026-12-21",
     "period": "weekly",
     "rank": 9,
@@ -1278,13 +1348,18 @@
     "streak": 5,
     "times": 5
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-28",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 7,
+  "times_on_board": 8,
   "url": "https://github.com/Leonxlnx/cinetic"
  },
  "MengTo/Skills": {
@@ -1305,18 +1380,30 @@
     "rank": 6,
     "stars_period": 920,
     "stars_total": 13304
+   },
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 17,
+    "stars_period": 6148,
+    "stars_total": 14879
    }
   ],
   "language": "HTML",
-  "last_seen": "2026-12-23",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
     "last_date": "2026-12-23",
     "streak": 2,
     "times": 2
+   },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/MengTo/Skills"
  },
  "MervinPraison/PraisonAI": {
@@ -1767,6 +1854,31 @@
   "times_on_board": 2,
   "url": "https://github.com/Nutlope/hallmark"
  },
+ "OpenBMB/MiniCPM-o": {
+  "description": "See, listen, and speak while thinking and acting.",
+  "first_seen": "2027-01-01",
+  "full_name": "OpenBMB/MiniCPM-o",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 8,
+    "stars_period": 213,
+    "stars_total": 28148
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "daily": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/OpenBMB/MiniCPM-o"
+ },
  "OpenBMB/VoxCPM": {
   "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
   "first_seen": "2026-12-31",
@@ -2199,6 +2311,13 @@
     "stars_total": 24176
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 11,
+    "stars_period": 9553,
+    "stars_total": 25059
+   },
+   {
     "date": "2026-12-28",
     "period": "weekly",
     "rank": 5,
@@ -2214,13 +2333,18 @@
     "streak": 4,
     "times": 5
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-28",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 6,
+  "times_on_board": 7,
   "url": "https://github.com/Thysrael/Horizon"
  },
  "Tracer-Cloud/opensre": {
@@ -2384,6 +2508,13 @@
     "stars_total": 135217
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 5,
+    "stars_period": 20367,
+    "stars_total": 150027
+   },
+   {
     "date": "2026-12-07",
     "period": "weekly",
     "rank": 3,
@@ -2399,14 +2530,44 @@
     "streak": 1,
     "times": 1
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-07",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 2,
+  "times_on_board": 3,
   "url": "https://github.com/VoltAgent/awesome-design-md"
+ },
+ "Wan-Video/Wan2.2": {
+  "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+  "first_seen": "2027-01-01",
+  "full_name": "Wan-Video/Wan2.2",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 23,
+    "stars_period": 2760,
+    "stars_total": 21842
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/Wan-Video/Wan2.2"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
   "description": "The only downloader you need. 下载器的集大成者。",
@@ -3462,6 +3623,31 @@
   "times_on_board": 1,
   "url": "https://github.com/armanlife/arman-vpn-client"
  },
+ "artemnovitckii/claude-animation-skills": {
+  "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+  "first_seen": "2027-01-01",
+  "full_name": "artemnovitckii/claude-animation-skills",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 22,
+    "stars_period": 3224,
+    "stars_total": 4831
+   }
+  ],
+  "language": "HTML",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/artemnovitckii/claude-animation-skills"
+ },
  "ashhart/TensorFold": {
   "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
   "first_seen": "2026-11-13",
@@ -3640,6 +3826,31 @@
   "times_on_board": 4,
   "url": "https://github.com/bitcoin/bitcoin"
  },
+ "bytedance/deer-flow": {
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "first_seen": "2027-01-01",
+  "full_name": "bytedance/deer-flow",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 6,
+    "stars_period": 376,
+    "stars_total": 88431
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "daily": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/bytedance/deer-flow"
+ },
  "cathrynlavery/diagram-design": {
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "first_seen": "2026-11-20",
@@ -3786,18 +3997,30 @@
     "rank": 1,
     "stars_period": 2375,
     "stars_total": 78384
+   },
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 2,
+    "stars_period": 54433,
+    "stars_total": 87790
    }
   ],
   "language": "Dart",
-  "last_seen": "2026-12-26",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
     "last_date": "2026-12-26",
     "streak": 1,
     "times": 1
+   },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/ccch1mneyyy/dsh-Go"
  },
  "ccch1mneyyy/dsh-TUI": {
@@ -4098,6 +4321,13 @@
     "stars_total": 33347
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 8,
+    "stars_period": 13327,
+    "stars_total": 34065
+   },
+   {
     "date": "2026-12-07",
     "period": "weekly",
     "rank": 12,
@@ -4113,13 +4343,18 @@
     "streak": 1,
     "times": 20
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-07",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 21,
+  "times_on_board": 22,
   "url": "https://github.com/cursor/plugins"
  },
  "danieldaeschle/rusty-teams": {
@@ -4921,18 +5156,25 @@
     "rank": 13,
     "stars_period": 515,
     "stars_total": 226713
+   },
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 4,
+    "stars_period": 1189,
+    "stars_total": 227618
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
-    "last_date": "2026-12-31",
-    "streak": 1,
-    "times": 16
+    "last_date": "2027-01-01",
+    "streak": 2,
+    "times": 17
    }
   },
-  "times_on_board": 16,
+  "times_on_board": 17,
   "url": "https://github.com/firecrawl/firecrawl"
  },
  "fluxcd/flux2": {
@@ -5301,18 +5543,30 @@
     "rank": 8,
     "stars_period": 504,
     "stars_total": 11490
+   },
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 15,
+    "stars_period": 8854,
+    "stars_total": 12328
    }
   ],
   "language": "JavaScript",
-  "last_seen": "2026-12-28",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
     "last_date": "2026-12-28",
     "streak": 4,
     "times": 4
+   },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/google-gemini/demolab"
  },
  "google-gemini/gemini-skills": {
@@ -5342,6 +5596,13 @@
     "stars_total": 7199
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 21,
+    "stars_period": 3932,
+    "stars_total": 8912
+   },
+   {
     "date": "2026-12-21",
     "period": "weekly",
     "rank": 12,
@@ -5357,13 +5618,18 @@
     "streak": 3,
     "times": 3
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/google-gemini/gemini-skills"
  },
  "google-labs-code/stitch-skills": {
@@ -5849,6 +6115,31 @@
   "times_on_board": 3,
   "url": "https://github.com/hacksider/Deep-Live-Cam"
  },
+ "hatchet-dev/hatchet": {
+  "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "first_seen": "2027-01-01",
+  "full_name": "hatchet-dev/hatchet",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 11,
+    "stars_period": 35,
+    "stars_total": 8851
+   }
+  ],
+  "language": "Go",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "daily": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/hatchet-dev/hatchet"
+ },
  "helm/helm": {
   "description": "The Kubernetes Package Manager",
   "first_seen": "2026-12-08",
@@ -6200,6 +6491,13 @@
     "stars_total": 4352
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 14,
+    "stars_period": 8937,
+    "stars_total": 11499
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 11,
@@ -6215,13 +6513,18 @@
     "streak": 2,
     "times": 2
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-14",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 3,
+  "times_on_board": 4,
   "url": "https://github.com/jesdga95/basalt"
  },
  "jingyaogong/minimind": {
@@ -6501,6 +6804,13 @@
     "stars_total": 13258
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 9,
+    "stars_period": 12054,
+    "stars_total": 17589
+   },
+   {
     "date": "2026-12-28",
     "period": "weekly",
     "rank": 3,
@@ -6516,13 +6826,18 @@
     "streak": 4,
     "times": 4
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-28",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/kalil0321/reverse-api-engineer"
  },
  "keycloak/keycloak": {
@@ -6653,6 +6968,13 @@
     "stars_total": 22794
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 13,
+    "stars_period": 9119,
+    "stars_total": 28340
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 7,
@@ -6675,13 +6997,18 @@
     "streak": 3,
     "times": 3
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/langbot-app/LangBot"
  },
  "lusor-ai/lusor": {
@@ -6850,6 +7177,13 @@
     "stars_total": 362820
    },
    {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 2,
+    "stars_period": 1489,
+    "stars_total": 363875
+   },
+   {
     "date": "2026-11-11",
     "period": "weekly",
     "rank": 3,
@@ -6868,9 +7202,9 @@
   "last_seen": "2026-12-21",
   "periods": {
    "daily": {
-    "last_date": "2026-12-31",
-    "streak": 2,
-    "times": 10
+    "last_date": "2027-01-01",
+    "streak": 3,
+    "times": 11
    },
    "weekly": {
     "last_date": "2026-12-21",
@@ -6878,7 +7212,7 @@
     "times": 2
    }
   },
-  "times_on_board": 12,
+  "times_on_board": 13,
   "url": "https://github.com/mattpocock/skills"
  },
  "max-sixty/worktrunk": {
@@ -7193,6 +7527,13 @@
     "stars_total": 41064
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 10,
+    "stars_period": 11107,
+    "stars_total": 45484
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 10,
@@ -7215,13 +7556,18 @@
     "streak": 6,
     "times": 6
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 8,
+  "times_on_board": 9,
   "url": "https://github.com/mksglu/context-mode"
  },
  "mlflow/mlflow": {
@@ -8103,6 +8449,13 @@
     "stars_total": 12084
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 20,
+    "stars_period": 5392,
+    "stars_total": 13773
+   },
+   {
     "date": "2026-12-21",
     "period": "weekly",
     "rank": 10,
@@ -8118,13 +8471,18 @@
     "streak": 4,
     "times": 4
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/openai/plugins"
  },
  "openai/skills": {
@@ -8209,18 +8567,25 @@
     "rank": 15,
     "stars_period": 403,
     "stars_total": 90054
+   },
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 5,
+    "stars_period": 968,
+    "stars_total": 90785
    }
   ],
   "language": "Python",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
-    "last_date": "2026-12-31",
-    "streak": 1,
-    "times": 4
+    "last_date": "2027-01-01",
+    "streak": 2,
+    "times": 5
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/opendatalab/MinerU"
  },
  "openhackai/OpenHack": {
@@ -8516,18 +8881,25 @@
     "rank": 5,
     "stars_period": 1170,
     "stars_total": 6495
+   },
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 1,
+    "stars_period": 1774,
+    "stars_total": 8142
    }
   ],
   "language": "Rust",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
-    "last_date": "2026-12-31",
-    "streak": 1,
-    "times": 1
+    "last_date": "2027-01-01",
+    "streak": 2,
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
  },
  "pingdotgg/t3code": {
@@ -9111,6 +9483,13 @@
     "stars_total": 73732
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 16,
+    "stars_period": 8042,
+    "stars_total": 77428
+   },
+   {
     "date": "2026-12-21",
     "period": "weekly",
     "rank": 8,
@@ -9126,13 +9505,18 @@
     "streak": 3,
     "times": 3
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/shanraisshan/claude-code-best-practice"
  },
  "sherlock-project/sherlock": {
@@ -9195,18 +9579,25 @@
     "rank": 10,
     "stars_period": 295,
     "stars_total": 8361
+   },
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 7,
+    "stars_period": 318,
+    "stars_total": 9892
    }
   ],
   "language": "TypeScript",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "periods": {
    "daily": {
-    "last_date": "2026-12-30",
+    "last_date": "2027-01-01",
     "streak": 1,
-    "times": 1
+    "times": 2
    }
   },
-  "times_on_board": 1,
+  "times_on_board": 2,
   "url": "https://github.com/shinyobjectz/raea"
  },
  "shiyu-coder/Kronos": {
@@ -9287,6 +9678,13 @@
     "stars_total": 54353
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 19,
+    "stars_period": 5710,
+    "stars_total": 56196
+   },
+   {
     "date": "2026-12-28",
     "period": "weekly",
     "rank": 10,
@@ -9302,13 +9700,18 @@
     "streak": 4,
     "times": 4
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-28",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/sickn33/agentic-awesome-skills"
  },
  "solidjs/solid": {
@@ -9343,6 +9746,31 @@
   "times_on_board": 2,
   "url": "https://github.com/solidjs/solid"
  },
+ "soxoj/maigret": {
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+  "first_seen": "2027-01-01",
+  "full_name": "soxoj/maigret",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "daily",
+    "rank": 10,
+    "stars_period": 152,
+    "stars_total": 43155
+   }
+  ],
+  "language": "Python",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "daily": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/soxoj/maigret"
+ },
  "stablyai/orca": {
   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
   "first_seen": "2026-12-25",
@@ -9354,6 +9782,13 @@
     "rank": 1,
     "stars_period": 3035,
     "stars_total": 211874
+   },
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 1,
+    "stars_period": 82420,
+    "stars_total": 228752
    },
    {
     "date": "2026-12-07",
@@ -9385,13 +9820,18 @@
     "streak": 1,
     "times": 1
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-21",
     "streak": 3,
     "times": 3
    }
   },
-  "times_on_board": 4,
+  "times_on_board": 5,
   "url": "https://github.com/stablyai/orca"
  },
  "sveltejs/svelte": {
@@ -9557,6 +9997,13 @@
     "stars_total": 26993
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 7,
+    "stars_period": 13544,
+    "stars_total": 29253
+   },
+   {
     "date": "2026-12-07",
     "period": "weekly",
     "rank": 8,
@@ -9579,13 +10026,18 @@
     "streak": 2,
     "times": 6
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-14",
     "streak": 2,
     "times": 2
    }
   },
-  "times_on_board": 8,
+  "times_on_board": 9,
   "url": "https://github.com/thesysdev/openui"
  },
  "thisnick/agent-wechat": {
@@ -10011,6 +10463,13 @@
     "stars_total": 82687
    },
    {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 18,
+    "stars_period": 5869,
+    "stars_total": 86302
+   },
+   {
     "date": "2026-12-14",
     "period": "weekly",
     "rank": 13,
@@ -10026,13 +10485,18 @@
     "streak": 4,
     "times": 4
    },
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   },
    "weekly": {
     "last_date": "2026-12-14",
     "streak": 1,
     "times": 1
    }
   },
-  "times_on_board": 5,
+  "times_on_board": 6,
   "url": "https://github.com/unslothai/unsloth"
  },
  "vercel-labs/agent-browser": {
@@ -10294,6 +10758,31 @@
   },
   "times_on_board": 1,
   "url": "https://github.com/weave-os/router"
+ },
+ "wondelai/skills": {
+  "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+  "first_seen": "2027-01-01",
+  "full_name": "wondelai/skills",
+  "history": [
+   {
+    "date": "2027-01-01",
+    "period": "monthly",
+    "rank": 24,
+    "stars_period": 2060,
+    "stars_total": 4994
+   }
+  ],
+  "language": "Shell",
+  "last_seen": "2027-01-01",
+  "periods": {
+   "monthly": {
+    "last_date": "2027-01-01",
+    "streak": 1,
+    "times": 1
+   }
+  },
+  "times_on_board": 1,
+  "url": "https://github.com/wondelai/skills"
  },
  "x119/OpenIHU": {
   "description": "Take control of your Volvo.",

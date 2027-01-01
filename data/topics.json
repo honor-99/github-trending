@@ -1,143 +1,122 @@
 {
- "generated_at": "2026-12-31T15:45:53+08:00",
+ "generated_at": "2027-01-01T15:57:08+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 49,
+ "project_count": 45,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 33,
-   "share": 0.673,
-   "stars_period_total": 294699,
-   "avg_stars_period": 8930,
+   "repo_count": 26,
+   "share": 0.578,
+   "stars_period_total": 313062,
+   "avg_stars_period": 12041,
    "languages": [
-    "CSS",
+    "-",
+    "Dart",
     "Go",
     "HTML",
     "JavaScript",
-    "Python",
-    "Rust"
+    "Python"
    ],
    "repos": [
     {
-     "full_name": "pingdotgg/t3code",
-     "stars_period": 51651,
-     "stars_total": 85034,
+     "full_name": "stablyai/orca",
+     "stars_period": 82420,
+     "stars_total": 228752,
      "language": "TypeScript",
      "periods": [
       "monthly"
      ],
-     "description": "The best way to control Claude Code, Codex and more from any computer or phone"
+     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
-     "full_name": "cloudflare/security-audit-skill",
-     "stars_period": 26065,
-     "stars_total": 80626,
-     "language": "JavaScript",
+     "full_name": "ccch1mneyyy/dsh-Go",
+     "stars_period": 54433,
+     "stars_total": 87790,
+     "language": "Dart",
      "periods": [
       "monthly"
      ],
-     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+     "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
     },
     {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 24242,
-     "stars_total": 30148,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
-    },
-    {
-     "full_name": "pbakaus/impeccable",
-     "stars_period": 22149,
-     "stars_total": 119592,
-     "language": "Rust",
-     "periods": [
-      "daily",
-      "monthly"
-     ],
-     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
-     "full_name": "Nutlope/hallmark",
-     "stars_period": 20258,
-     "stars_total": 63609,
-     "language": "CSS",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
-    },
-    {
-     "full_name": "anthropics/skills",
-     "stars_period": 17538,
-     "stars_total": 202809,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Public repository for Agent Skills"
-    },
-    {
-     "full_name": "yetone/magpie",
-     "stars_period": 17361,
-     "stars_total": 43737,
+     "full_name": "BaaRai/ARTEX",
+     "stars_period": 34539,
+     "stars_total": 61210,
      "language": "Go",
      "periods": [
       "monthly"
      ],
-     "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… Whe"
+     "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
     },
     {
-     "full_name": "heygen-com/hyperframes",
-     "stars_period": 17156,
-     "stars_total": 93374,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
-    },
-    {
-     "full_name": "thedotmack/claude-mem",
-     "stars_period": 14470,
-     "stars_total": 120912,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context ba"
-    },
-    {
-     "full_name": "vercel-labs/agent-browser",
-     "stars_period": 9950,
-     "stars_total": 54809,
-     "language": "Rust",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Browser automation CLI for AI agents"
-    },
-    {
-     "full_name": "AgriciDaniel/claude-seo",
-     "stars_period": 8860,
-     "stars_total": 33610,
+     "full_name": "BitterSecurity/Decepticon",
+     "stars_period": 26025,
+     "stars_total": 33389,
      "language": "Python",
      "periods": [
       "monthly"
      ],
-     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
+     "description": "Autonomous Hacking Agent for Red Team"
     },
     {
-     "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 8776,
-     "stars_total": 13029,
+     "full_name": "VoltAgent/awesome-design-md",
+     "stars_period": 20367,
+     "stars_total": 150027,
+     "language": "-",
+     "periods": [
+      "monthly"
+     ],
+     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+     "full_name": "cursor/plugins",
+     "stars_period": 13327,
+     "stars_total": 34065,
+     "language": "TypeScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Cursor plugin specification and official plugins"
+    },
+    {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 11107,
+     "stars_total": 45484,
+     "language": "JavaScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
+     "full_name": "langbot-app/LangBot",
+     "stars_period": 9119,
+     "stars_total": 28340,
      "language": "Python",
      "periods": [
       "monthly"
      ],
-     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
+    },
+    {
+     "full_name": "google-gemini/demolab",
+     "stars_period": 8854,
+     "stars_total": 12328,
+     "language": "JavaScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+     "full_name": "shanraisshan/claude-code-best-practice",
+     "stars_period": 8042,
+     "stars_total": 77428,
+     "language": "HTML",
+     "periods": [
+      "monthly"
+     ],
+     "description": "from vibe coding to agentic engineering - practice makes claude perfect"
     },
     {
      "full_name": "Leonxlnx/cinetic",
@@ -145,6 +124,7 @@
      "stars_total": 14732,
      "language": "TypeScript",
      "periods": [
+      "monthly",
       "weekly"
      ],
      "description": "Cinematic launch films and motion design from code, directed by your coding agent."
@@ -155,39 +135,40 @@
      "stars_total": 14196,
      "language": "Python",
      "periods": [
+      "monthly",
       "weekly"
      ],
      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
     },
     {
-     "full_name": "Jakeschincariol/instagram-agent-skill",
-     "stars_period": 6570,
-     "stars_total": 10698,
+     "full_name": "MengTo/Skills",
+     "stars_period": 6148,
+     "stars_total": 14879,
+     "language": "HTML",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
+    },
+    {
+     "full_name": "google-gemini/gemini-skills",
+     "stars_period": 3932,
+     "stars_total": 8912,
      "language": "Python",
      "periods": [
       "monthly"
      ],
-     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+     "description": "Skills for the Gemini API, SDK and model/agent interactions"
     },
     {
-     "full_name": "backnotprop/plannotator",
-     "stars_period": 6094,
-     "stars_total": 15876,
-     "language": "TypeScript",
+     "full_name": "artemnovitckii/claude-animation-skills",
+     "stars_period": 3224,
+     "stars_total": 4831,
+     "language": "HTML",
      "periods": [
       "monthly"
      ],
-     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
-    },
-    {
-     "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 6043,
-     "stars_total": 14850,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
+     "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type "
     },
     {
      "full_name": "HKUDS/Vibe-Trading",
@@ -205,44 +186,25 @@
      "stars_total": 55550,
      "language": "Python",
      "periods": [
+      "monthly",
       "weekly"
      ],
      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
     },
     {
-     "full_name": "cursor/plugins",
-     "stars_period": 2574,
-     "stars_total": 33347,
-     "language": "TypeScript",
+     "full_name": "wondelai/skills",
+     "stars_period": 2060,
+     "stars_total": 4994,
+     "language": "Shell",
      "periods": [
-      "daily"
+      "monthly"
      ],
-     "description": "Cursor plugin specification and official plugins"
-    },
-    {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 2326,
-     "stars_total": 15212,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
-    {
-     "full_name": "BitterSecurity/Decepticon",
-     "stars_period": 2052,
-     "stars_total": 32506,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Autonomous Hacking Agent for Red Team"
+     "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, "
     },
     {
      "full_name": "mattpocock/skills",
-     "stars_period": 1689,
-     "stars_total": 362820,
+     "stars_period": 1489,
+     "stars_total": 363875,
      "language": "Shell",
      "periods": [
       "daily"
@@ -270,59 +232,20 @@
      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
     },
     {
-     "full_name": "thisnick/agent-wechat",
-     "stars_period": 1024,
-     "stars_total": 5817,
-     "language": "HTML",
-     "periods": [
-      "daily"
-     ],
-     "description": "Paused. Updates: thisnick.me/updates"
-    },
-    {
-     "full_name": "NousResearch/hermes-agent",
-     "stars_period": 776,
-     "stars_total": 278402,
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 1260,
+     "stars_total": 16221,
      "language": "Python",
      "periods": [
-      "daily"
+      "daily",
+      "monthly"
      ],
-     "description": "The agent that grows with you"
-    },
-    {
-     "full_name": "infiniflow/ragflow",
-     "stars_period": 635,
-     "stars_total": 97374,
-     "language": "Go",
-     "periods": [
-      "daily"
-     ],
-     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    },
-    {
-     "full_name": "obra/superpowers",
-     "stars_period": 541,
-     "stars_total": 346326,
-     "language": "Shell",
-     "periods": [
-      "daily"
-     ],
-     "description": "An agentic skills framework & software development methodology that works."
-    },
-    {
-     "full_name": "yushui2022/Moltskin-Browser",
-     "stars_period": 520,
-     "stars_total": 2988,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity"
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 515,
-     "stars_total": 226713,
+     "stars_period": 1189,
+     "stars_total": 227618,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -331,8 +254,8 @@
     },
     {
      "full_name": "opendatalab/MinerU",
-     "stars_period": 403,
-     "stars_total": 90054,
+     "stars_period": 968,
+     "stars_total": 90785,
      "language": "Python",
      "periods": [
       "daily"
@@ -340,153 +263,89 @@
      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
     },
     {
-     "full_name": "coreyhaines31/marketingskills",
-     "stars_period": 313,
-     "stars_total": 70168,
-     "language": "JavaScript",
+     "full_name": "bytedance/deer-flow",
+     "stars_period": 376,
+     "stars_total": 88431,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
-    }
-   ]
-  },
-  {
-   "name": "CLI / 开发者工具",
-   "repo_count": 9,
-   "share": 0.184,
-   "stars_period_total": 67790,
-   "avg_stars_period": 7532,
-   "languages": [
-    "Python",
-    "Rust",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "heygen-com/hyperframes",
-     "stars_period": 17156,
-     "stars_total": 93374,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
+     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga"
     },
     {
-     "full_name": "vercel-labs/agent-browser",
-     "stars_period": 9950,
-     "stars_total": 54809,
-     "language": "Rust",
+     "full_name": "hatchet-dev/hatchet",
+     "stars_period": 35,
+     "stars_total": 8851,
+     "language": "Go",
      "periods": [
-      "monthly"
+      "daily"
      ],
-     "description": "Browser automation CLI for AI agents"
-    },
-    {
-     "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 8776,
-     "stars_total": 13029,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
-    },
-    {
-     "full_name": "kalil0321/reverse-api-engineer",
-     "stars_period": 7331,
-     "stars_total": 14196,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-    },
-    {
-     "full_name": "Jakeschincariol/instagram-agent-skill",
-     "stars_period": 6570,
-     "stars_total": 10698,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
-    },
-    {
-     "full_name": "backnotprop/plannotator",
-     "stars_period": 6094,
-     "stars_total": 15876,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one c"
-    },
-    {
-     "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 6043,
-     "stars_total": 14850,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
-    },
-    {
-     "full_name": "hacksider/Deep-Live-Cam",
-     "stars_period": 2940,
-     "stars_total": 102766,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "real time face swap and one-click video deepfake with only a single image"
-    },
-    {
-     "full_name": "sickn33/agentic-awesome-skills",
-     "stars_period": 2930,
-     "stars_total": 55550,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
+     "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
    "repo_count": 9,
-   "share": 0.184,
-   "stars_period_total": 57665,
-   "avg_stars_period": 6407,
+   "share": 0.2,
+   "stars_period_total": 96678,
+   "avg_stars_period": 10742,
    "languages": [
     "C++",
-    "Go",
+    "Dart",
     "JavaScript",
     "Python"
    ],
    "repos": [
     {
-     "full_name": "Ebony-Vinyl/dsh-our-free-model",
-     "stars_period": 40507,
-     "stars_total": 91416,
+     "full_name": "ccch1mneyyy/dsh-Go",
+     "stars_period": 54433,
+     "stars_total": 87790,
+     "language": "Dart",
+     "periods": [
+      "monthly"
+     ],
+     "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+    },
+    {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 11107,
+     "stars_total": 45484,
      "language": "JavaScript",
      "periods": [
       "monthly"
      ],
-     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API k"
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
     },
     {
-     "full_name": "AgriciDaniel/claude-seo",
-     "stars_period": 8860,
-     "stars_total": 33610,
+     "full_name": "langbot-app/LangBot",
+     "stars_period": 9119,
+     "stars_total": 28340,
      "language": "Python",
      "periods": [
       "monthly"
      ],
-     "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin"
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
+    },
+    {
+     "full_name": "jesdga95/basalt",
+     "stars_period": 8937,
+     "stars_total": 11499,
+     "language": "C++",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Local inference engine optimized for NVIDIA Blackwell"
+    },
+    {
+     "full_name": "unslothai/unsloth",
+     "stars_period": 5869,
+     "stars_total": 86302,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
     },
     {
      "full_name": "NVIDIA/garak",
@@ -519,39 +378,9 @@
      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
     },
     {
-     "full_name": "infiniflow/ragflow",
-     "stars_period": 635,
-     "stars_total": 97374,
-     "language": "Go",
-     "periods": [
-      "daily"
-     ],
-     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    },
-    {
-     "full_name": "yushui2022/Moltskin-Browser",
-     "stars_period": 520,
-     "stars_total": 2988,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity"
-    },
-    {
-     "full_name": "OpenBMB/VoxCPM",
-     "stars_period": 495,
-     "stars_total": 46959,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
-    },
-    {
      "full_name": "opendatalab/MinerU",
-     "stars_period": 403,
-     "stars_total": 90054,
+     "stars_period": 968,
+     "stars_total": 90785,
      "language": "Python",
      "periods": [
       "daily"
@@ -561,11 +390,107 @@
    ]
   },
   {
-   "name": "安全 / 逆向",
-   "repo_count": 6,
-   "share": 0.122,
-   "stars_period_total": 86415,
-   "avg_stars_period": 14402,
+   "name": "自动化 / 效率",
+   "repo_count": 8,
+   "share": 0.178,
+   "stars_period_total": 27669,
+   "avg_stars_period": 3459,
+   "languages": [
+    "Go",
+    "HTML",
+    "Python",
+    "Rust"
+   ],
+   "repos": [
+    {
+     "full_name": "Ray-lea/Argus",
+     "stars_period": 11111,
+     "stars_total": 40623,
+     "language": "Rust",
+     "periods": [
+      "weekly"
+     ],
+     "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+    },
+    {
+     "full_name": "langbot-app/LangBot",
+     "stars_period": 9119,
+     "stars_total": 28340,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞"
+    },
+    {
+     "full_name": "fastrepl/anarlog",
+     "stars_period": 3474,
+     "stars_total": 15008,
+     "language": "Rust",
+     "periods": [
+      "weekly"
+     ],
+     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+     "full_name": "Jakubantalik/transitions.dev",
+     "stars_period": 1326,
+     "stars_total": 8435,
+     "language": "HTML",
+     "periods": [
+      "weekly"
+     ],
+     "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow."
+    },
+    {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 1260,
+     "stars_total": 16221,
+     "language": "Python",
+     "periods": [
+      "daily",
+      "monthly"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+     "full_name": "opendatalab/MinerU",
+     "stars_period": 968,
+     "stars_total": 90785,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+     "full_name": "bytedance/deer-flow",
+     "stars_period": 376,
+     "stars_total": 88431,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga"
+    },
+    {
+     "full_name": "hatchet-dev/hatchet",
+     "stars_period": 35,
+     "stars_total": 8851,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    }
+   ]
+  },
+  {
+   "name": "其他 / 未归类",
+   "repo_count": 7,
+   "share": 0.156,
+   "stars_period_total": 32237,
+   "avg_stars_period": 4605,
    "languages": [
     "JavaScript",
     "Python",
@@ -574,35 +499,98 @@
    ],
    "repos": [
     {
-     "full_name": "cloudflare/security-audit-skill",
-     "stars_period": 26065,
-     "stars_total": 80626,
+     "full_name": "thesysdev/openui",
+     "stars_period": 13544,
+     "stars_total": 29253,
+     "language": "TypeScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "The Open Standard for Generative UI"
+    },
+    {
+     "full_name": "google/GNM",
+     "stars_period": 6797,
+     "stars_total": 10799,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+    },
+    {
+     "full_name": "openai/plugins",
+     "stars_period": 5392,
+     "stars_total": 13773,
      "language": "JavaScript",
      "periods": [
       "monthly"
      ],
-     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+     "description": "OpenAI Plugins"
     },
     {
-     "full_name": "elementalsouls/Claude-BugHunter",
-     "stars_period": 24242,
-     "stars_total": 30148,
+     "full_name": "Thysrael/Horizon",
+     "stars_period": 4365,
+     "stars_total": 21759,
      "language": "Python",
      "periods": [
-      "monthly"
+      "monthly",
+      "weekly"
      ],
-     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne"
+     "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
     },
     {
-     "full_name": "pbakaus/impeccable",
-     "stars_period": 22149,
-     "stars_total": 119592,
+     "full_name": "physicsdolphin/nv-uefi-unlocker",
+     "stars_period": 1774,
+     "stars_total": 8142,
      "language": "Rust",
      "periods": [
-      "daily",
+      "daily"
+     ],
+     "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> sig"
+    },
+    {
+     "full_name": "OpenBMB/MiniCPM-o",
+     "stars_period": 213,
+     "stars_total": 28148,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "See, listen, and speak while thinking and acting."
+    },
+    {
+     "full_name": "soxoj/maigret",
+     "stars_period": 152,
+     "stars_total": 43155,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+    }
+   ]
+  },
+  {
+   "name": "CLI / 开发者工具",
+   "repo_count": 4,
+   "share": 0.089,
+   "stars_period_total": 24308,
+   "avg_stars_period": 6077,
+   "languages": [
+    "JavaScript",
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "mksglu/context-mode",
+     "stars_period": 11107,
+     "stars_total": 45484,
+     "language": "JavaScript",
+     "periods": [
       "monthly"
      ],
-     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
     },
     {
      "full_name": "kalil0321/reverse-api-engineer",
@@ -610,6 +598,52 @@
      "stars_total": 14196,
      "language": "Python",
      "periods": [
+      "monthly",
+      "weekly"
+     ],
+     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+     "full_name": "hacksider/Deep-Live-Cam",
+     "stars_period": 2940,
+     "stars_total": 102766,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "real time face swap and one-click video deepfake with only a single image"
+    },
+    {
+     "full_name": "sickn33/agentic-awesome-skills",
+     "stars_period": 2930,
+     "stars_total": 55550,
+     "language": "Python",
+     "periods": [
+      "monthly",
+      "weekly"
+     ],
+     "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL"
+    }
+   ]
+  },
+  {
+   "name": "安全 / 逆向",
+   "repo_count": 4,
+   "share": 0.089,
+   "stars_period_total": 14166,
+   "avg_stars_period": 3542,
+   "languages": [
+    "Python",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "kalil0321/reverse-api-engineer",
+     "stars_period": 7331,
+     "stars_total": 14196,
+     "language": "Python",
+     "periods": [
+      "monthly",
       "weekly"
      ],
      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
@@ -633,179 +667,30 @@
       "weekly"
      ],
      "description": "the LLM vulnerability scanner"
-    }
-   ]
-  },
-  {
-   "name": "其他 / 未归类",
-   "repo_count": 6,
-   "share": 0.122,
-   "stars_period_total": 58420,
-   "avg_stars_period": 9737,
-   "languages": [
-    "-",
-    "Python",
-    "Rust",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "sherlock-project/sherlock",
-     "stars_period": 24620,
-     "stars_total": 119656,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Hunt down social media accounts by username across social networks"
     },
     {
-     "full_name": "milind-soni/OpenMausBot",
-     "stars_period": 20304,
-     "stars_total": 29366,
+     "full_name": "KeygraphHQ/shannon",
+     "stars_period": 207,
+     "stars_total": 56120,
      "language": "TypeScript",
      "periods": [
-      "monthly"
-     ],
-     "description": "Open-source Grok Bot alternative with a virtual machine that bots can use"
-    },
-    {
-     "full_name": "google/GNM",
-     "stars_period": 6797,
-     "stars_total": 10799,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
-    },
-    {
-     "full_name": "Thysrael/Horizon",
-     "stars_period": 4365,
-     "stars_total": 21759,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
-    },
-    {
-     "full_name": "physicsdolphin/nv-uefi-unlocker",
-     "stars_period": 1170,
-     "stars_total": 6495,
-     "language": "Rust",
-     "periods": [
       "daily"
      ],
-     "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> sig"
-    },
-    {
-     "full_name": "togg53192-cmd/jailbreaks",
-     "stars_period": 1164,
-     "stars_total": 33371,
-     "language": "-",
-     "periods": [
-      "daily"
-     ],
-     "description": "LIST OF ALL MY JAILBREAKS"
-    }
-   ]
-  },
-  {
-   "name": "自动化 / 效率",
-   "repo_count": 6,
-   "share": 0.122,
-   "stars_period_total": 28590,
-   "avg_stars_period": 4765,
-   "languages": [
-    "HTML",
-    "Python",
-    "Rust"
-   ],
-   "repos": [
-    {
-     "full_name": "Ray-lea/Argus",
-     "stars_period": 11111,
-     "stars_total": 40623,
-     "language": "Rust",
-     "periods": [
-      "weekly"
-     ],
-     "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
-    },
-    {
-     "full_name": "vercel-labs/agent-browser",
-     "stars_period": 9950,
-     "stars_total": 54809,
-     "language": "Rust",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Browser automation CLI for AI agents"
-    },
-    {
-     "full_name": "fastrepl/anarlog",
-     "stars_period": 3474,
-     "stars_total": 15008,
-     "language": "Rust",
-     "periods": [
-      "weekly"
-     ],
-     "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-    },
-    {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 2326,
-     "stars_total": 15212,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
-    {
-     "full_name": "Jakubantalik/transitions.dev",
-     "stars_period": 1326,
-     "stars_total": 8435,
-     "language": "HTML",
-     "periods": [
-      "weekly"
-     ],
-     "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow."
-    },
-    {
-     "full_name": "opendatalab/MinerU",
-     "stars_period": 403,
-     "stars_total": 90054,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabi"
     }
    ]
   },
   {
    "name": "音视频 / 多模态",
    "repo_count": 4,
-   "share": 0.082,
-   "stars_period_total": 22454,
-   "avg_stars_period": 5614,
+   "share": 0.089,
+   "stars_period_total": 7881,
+   "avg_stars_period": 1970,
    "languages": [
     "Python",
     "TypeScript"
    ],
    "repos": [
-    {
-     "full_name": "heygen-com/hyperframes",
-     "stars_period": 17156,
-     "stars_total": 93374,
-     "language": "TypeScript",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He"
-    },
     {
      "full_name": "hacksider/Deep-Live-Cam",
      "stars_period": 2940,
@@ -815,6 +700,16 @@
       "weekly"
      ],
      "description": "real time face swap and one-click video deepfake with only a single image"
+    },
+    {
+     "full_name": "Wan-Video/Wan2.2",
+     "stars_period": 2760,
+     "stars_total": 21842,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Wan: Open and Advanced Large-Scale Video Generative Models"
     },
     {
      "full_name": "immich-app/immich",
@@ -827,106 +722,53 @@
      "description": "High performance self-hosted photo and video management solution."
     },
     {
-     "full_name": "OpenBMB/VoxCPM",
-     "stars_period": 495,
-     "stars_total": 46959,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
-    }
-   ]
-  },
-  {
-   "name": "后端 / 基础设施",
-   "repo_count": 4,
-   "share": 0.082,
-   "stars_period_total": 15974,
-   "avg_stars_period": 3994,
-   "languages": [
-    "Go",
-    "Python",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "kajisho5/ffmpeg-skill",
-     "stars_period": 8776,
-     "stars_total": 13029,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, refr"
-    },
-    {
-     "full_name": "google-labs-code/stitch-skills",
-     "stars_period": 6043,
-     "stars_total": 14850,
+     "full_name": "shinyobjectz/raea",
+     "stars_period": 318,
+     "stars_total": 9892,
      "language": "TypeScript",
      "periods": [
-      "monthly"
-     ],
-     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents s"
-    },
-    {
-     "full_name": "infiniflow/ragflow",
-     "stars_period": 635,
-     "stars_total": 97374,
-     "language": "Go",
-     "periods": [
       "daily"
      ],
-     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    },
-    {
-     "full_name": "yushui2022/Moltskin-Browser",
-     "stars_period": 520,
-     "stars_total": 2988,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity"
+     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
    "repo_count": 3,
-   "share": 0.061,
-   "stars_period_total": 19611,
-   "avg_stars_period": 6537,
+   "share": 0.067,
+   "stars_period_total": 9397,
+   "avg_stars_period": 3132,
    "languages": [
-    "Python",
+    "HTML",
+    "Shell",
     "TypeScript"
    ],
    "repos": [
     {
-     "full_name": "HKUDS/DeepTutor",
-     "stars_period": 12526,
-     "stars_total": 64560,
-     "language": "Python",
+     "full_name": "MengTo/Skills",
+     "stars_period": 6148,
+     "stars_total": 14879,
+     "language": "HTML",
      "periods": [
       "monthly"
      ],
-     "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/."
+     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
     },
     {
-     "full_name": "Jakeschincariol/instagram-agent-skill",
-     "stars_period": 6570,
-     "stars_total": 10698,
-     "language": "Python",
+     "full_name": "wondelai/skills",
+     "stars_period": 2060,
+     "stars_total": 4994,
+     "language": "Shell",
      "periods": [
       "monthly"
      ],
-     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT."
+     "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, "
     },
     {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 515,
-     "stars_total": 226713,
+     "stars_period": 1189,
+     "stars_total": 227618,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -936,13 +778,112 @@
    ]
   },
   {
-   "name": "数据 / 爬虫",
-   "repo_count": 2,
-   "share": 0.041,
-   "stars_period_total": 3787,
-   "avg_stars_period": 1894,
+   "name": "游戏 / 图形",
+   "repo_count": 3,
+   "share": 0.067,
+   "stars_period_total": 7726,
+   "avg_stars_period": 2575,
    "languages": [
-    "JavaScript",
+    "HTML",
+    "Python",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "MengTo/Skills",
+     "stars_period": 6148,
+     "stars_total": 14879,
+     "language": "HTML",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
+    },
+    {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 1260,
+     "stars_total": 16221,
+     "language": "Python",
+     "periods": [
+      "daily",
+      "monthly"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+     "full_name": "shinyobjectz/raea",
+     "stars_period": 318,
+     "stars_total": 9892,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS"
+    }
+   ]
+  },
+  {
+   "name": "后端 / 基础设施",
+   "repo_count": 2,
+   "share": 0.044,
+   "stars_period_total": 82796,
+   "avg_stars_period": 41398,
+   "languages": [
+    "Python",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "stablyai/orca",
+     "stars_period": 82420,
+     "stars_total": 228752,
+     "language": "TypeScript",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+     "full_name": "bytedance/deer-flow",
+     "stars_period": 376,
+     "stars_total": 88431,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga"
+    }
+   ]
+  },
+  {
+   "name": "前端 / 设计系统",
+   "repo_count": 1,
+   "share": 0.022,
+   "stars_period_total": 20367,
+   "avg_stars_period": 20367,
+   "languages": [
+    "-"
+   ],
+   "repos": [
+    {
+     "full_name": "VoltAgent/awesome-design-md",
+     "stars_period": 20367,
+     "stars_total": 150027,
+     "language": "-",
+     "periods": [
+      "monthly"
+     ],
+     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    }
+   ]
+  },
+  {
+   "name": "数据 / 爬虫",
+   "repo_count": 1,
+   "share": 0.022,
+   "stars_period_total": 3474,
+   "avg_stars_period": 3474,
+   "languages": [
     "Rust"
    ],
    "repos": [
@@ -955,38 +896,6 @@
       "weekly"
      ],
      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-    },
-    {
-     "full_name": "coreyhaines31/marketingskills",
-     "stars_period": 313,
-     "stars_total": 70168,
-     "language": "JavaScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
-    }
-   ]
-  },
-  {
-   "name": "游戏 / 图形",
-   "repo_count": 1,
-   "share": 0.02,
-   "stars_period_total": 2326,
-   "avg_stars_period": 2326,
-   "languages": [
-    "Python"
-   ],
-   "repos": [
-    {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 2326,
-     "stars_total": 15212,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     }
    ]
   }

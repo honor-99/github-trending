@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T15:45:53+08:00",
+ "generated_at": "2027-01-01T15:57:08+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
- "candidate_count": 44,
- "excluded_count": 5,
+ "candidate_count": 39,
+ "excluded_count": 6,
  "items": [
   {
    "full_name": "Leonxlnx/cinetic",
@@ -13,6 +13,7 @@
    "language": "TypeScript",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "periods": [
+    "monthly",
     "weekly"
    ],
    "streak": 2,
@@ -21,6 +22,63 @@
     "刚进榜单，还没被反复曝光",
     "体量仅 14,732 star，向上空间大",
     "连续 2 期在榜，热度不是一次性",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "score": 96.2,
+   "stars_period": 1774,
+   "stars_total": 8142,
+   "growth": 0.2786,
+   "language": "Rust",
+   "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "periods": [
+    "daily"
+   ],
+   "streak": 2,
+   "reasons": [
+    "本期 +1,774 star，相当于存量的 27.9%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 8,142 star，向上空间大",
+    "连续 2 期在榜，热度不是一次性"
+   ]
+  },
+  {
+   "full_name": "artemnovitckii/claude-animation-skills",
+   "score": 95.4,
+   "stars_period": 3224,
+   "stars_total": 4831,
+   "growth": 2.0062,
+   "language": "HTML",
+   "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +3,224 star，相当于存量的 200.6%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 4,831 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "score": 95.1,
+   "stars_period": 8937,
+   "stars_total": 11499,
+   "growth": 3.4883,
+   "language": "C++",
+   "description": "Local inference engine optimized for NVIDIA Blackwell",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +8,937 star，相当于存量的 348.8%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 11,499 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
@@ -63,97 +121,40 @@
    ]
   },
   {
-   "full_name": "Jakeschincariol/instagram-agent-skill",
-   "score": 94.4,
-   "stars_period": 6570,
-   "stars_total": 10698,
-   "growth": 1.5916,
-   "language": "Python",
-   "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+   "full_name": "google-gemini/demolab",
+   "score": 94.5,
+   "stars_period": 8854,
+   "stars_total": 12328,
+   "growth": 2.5486,
+   "language": "JavaScript",
+   "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "periods": [
     "monthly"
    ],
    "streak": 1,
    "reasons": [
-    "本期 +6,570 star，相当于存量的 159.2%",
+    "本期 +8,854 star，相当于存量的 254.9%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 10,698 star，向上空间大",
+    "体量仅 12,328 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   },
   {
-   "full_name": "kajisho5/ffmpeg-skill",
-   "score": 94.0,
-   "stars_period": 8776,
-   "stars_total": 13029,
-   "growth": 2.0635,
+   "full_name": "google-gemini/gemini-skills",
+   "score": 93.5,
+   "stars_period": 3932,
+   "stars_total": 8912,
+   "growth": 0.7896,
    "language": "Python",
-   "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
    "periods": [
     "monthly"
    ],
    "streak": 1,
    "reasons": [
-    "本期 +8,776 star，相当于存量的 206.3%",
+    "本期 +3,932 star，相当于存量的 79.0%",
     "刚进榜单，还没被反复曝光",
-    "体量仅 13,029 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "thisnick/agent-wechat",
-   "score": 92.9,
-   "stars_period": 1024,
-   "stars_total": 5817,
-   "growth": 0.2136,
-   "language": "HTML",
-   "description": "Paused. Updates: thisnick.me/updates",
-   "periods": [
-    "daily"
-   ],
-   "streak": 3,
-   "reasons": [
-    "本期 +1,024 star，相当于存量的 21.4%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 5,817 star，向上空间大",
-    "连续 3 期在榜，热度不是一次性"
-   ]
-  },
-  {
-   "full_name": "kalil0321/reverse-api-engineer",
-   "score": 92.5,
-   "stars_period": 7331,
-   "stars_total": 14196,
-   "growth": 1.0679,
-   "language": "Python",
-   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "periods": [
-    "weekly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +7,331 star，相当于存量的 106.8%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 14,196 star，向上空间大",
-    "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "google-labs-code/stitch-skills",
-   "score": 91.3,
-   "stars_period": 6043,
-   "stars_total": 14850,
-   "growth": 0.6862,
-   "language": "TypeScript",
-   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "periods": [
-    "monthly"
-   ],
-   "streak": 1,
-   "reasons": [
-    "本期 +6,043 star，相当于存量的 68.6%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 14,850 star，向上空间大",
+    "体量仅 8,912 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }
