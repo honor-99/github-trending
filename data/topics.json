@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01T15:57:08+08:00",
+ "generated_at": "2027-01-02T15:36:48+08:00",
  "basis": "最近一次日/周/月榜去重后的项目，按名称+描述关键词规则归类（最多 3 个话题）",
- "project_count": 45,
+ "project_count": 49,
  "topics": [
   {
    "name": "AI Agent / 编码助手",
-   "repo_count": 26,
-   "share": 0.578,
-   "stars_period_total": 313062,
-   "avg_stars_period": 12041,
+   "repo_count": 28,
+   "share": 0.571,
+   "stars_period_total": 320320,
+   "avg_stars_period": 11440,
    "languages": [
     "-",
     "Dart",
@@ -87,6 +87,16 @@
       "monthly"
      ],
      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Clau"
+    },
+    {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 9413,
+     "stars_total": 16221,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
      "full_name": "langbot-app/LangBot",
@@ -202,16 +212,6 @@
      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, "
     },
     {
-     "full_name": "mattpocock/skills",
-     "stars_period": 1489,
-     "stars_total": 363875,
-     "language": "Shell",
-     "periods": [
-      "daily"
-     ],
-     "description": "Skills for Real Engineers. Straight from my .agents directory."
-    },
-    {
      "full_name": "Jakubantalik/transitions.dev",
      "stars_period": 1326,
      "stars_total": 8435,
@@ -232,20 +232,19 @@
      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
     },
     {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 1260,
-     "stars_total": 16221,
-     "language": "Python",
+     "full_name": "mattpocock/skills",
+     "stars_period": 1051,
+     "stars_total": 365253,
+     "language": "Shell",
      "periods": [
-      "daily",
-      "monthly"
+      "daily"
      ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+     "description": "Skills for Real Engineers. Straight from my .agents directory."
     },
     {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 1189,
-     "stars_total": 227618,
+     "stars_period": 909,
+     "stars_total": 228646,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -253,48 +252,69 @@
      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
     },
     {
-     "full_name": "opendatalab/MinerU",
-     "stars_period": 968,
-     "stars_total": 90785,
-     "language": "Python",
+     "full_name": "DavidHDev/react-bits",
+     "stars_period": 397,
+     "stars_total": 56958,
+     "language": "JavaScript",
      "periods": [
       "daily"
      ],
-     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-    },
-    {
-     "full_name": "bytedance/deer-flow",
-     "stars_period": 376,
-     "stars_total": 88431,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga"
+     "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built "
     },
     {
      "full_name": "hatchet-dev/hatchet",
-     "stars_period": 35,
-     "stars_total": 8851,
+     "stars_period": 309,
+     "stars_total": 9234,
      "language": "Go",
      "periods": [
       "daily"
      ],
      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    },
+    {
+     "full_name": "huggingface/speech-to-speech",
+     "stars_period": 195,
+     "stars_total": 14897,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Build voice agents with open-source models"
+    },
+    {
+     "full_name": "NVIDIA/SkillEvaluator",
+     "stars_period": 177,
+     "stars_total": 6066,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection,"
+    },
+    {
+     "full_name": "t8y2/motty",
+     "stars_period": 124,
+     "stars_total": 7107,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
     }
    ]
   },
   {
    "name": "LLM / 模型与推理",
    "repo_count": 9,
-   "share": 0.2,
-   "stars_period_total": 96678,
-   "avg_stars_period": 10742,
+   "share": 0.184,
+   "stars_period_total": 90086,
+   "avg_stars_period": 10010,
    "languages": [
     "C++",
     "Dart",
     "JavaScript",
-    "Python"
+    "Python",
+    "Rust"
    ],
    "repos": [
     {
@@ -338,16 +358,6 @@
      "description": "Local inference engine optimized for NVIDIA Blackwell"
     },
     {
-     "full_name": "unslothai/unsloth",
-     "stars_period": 5869,
-     "stars_total": 86302,
-     "language": "Python",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
-    },
-    {
      "full_name": "NVIDIA/garak",
      "stars_period": 2921,
      "stars_total": 13539,
@@ -378,23 +388,34 @@
      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-"
     },
     {
-     "full_name": "opendatalab/MinerU",
-     "stars_period": 968,
-     "stars_total": 90785,
+     "full_name": "unslothai/unsloth",
+     "stars_period": 200,
+     "stars_total": 86709,
      "language": "Python",
+     "periods": [
+      "daily",
+      "monthly"
+     ],
+     "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+     "full_name": "AlexsJones/llmfit",
+     "stars_period": 45,
+     "stars_total": 42585,
+     "language": "Rust",
      "periods": [
       "daily"
      ],
-     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+     "description": "Hundreds of models & providers. One command to find what runs on your hardware."
     }
    ]
   },
   {
    "name": "自动化 / 效率",
    "repo_count": 8,
-   "share": 0.178,
-   "stars_period_total": 27669,
-   "avg_stars_period": 3459,
+   "share": 0.163,
+   "stars_period_total": 35037,
+   "avg_stars_period": 4380,
    "languages": [
     "Go",
     "HTML",
@@ -411,6 +432,16 @@
       "weekly"
      ],
      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+    },
+    {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 9413,
+     "stars_total": 16221,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
     },
     {
      "full_name": "langbot-app/LangBot",
@@ -443,54 +474,43 @@
      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow."
     },
     {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 1260,
-     "stars_total": 16221,
-     "language": "Python",
-     "periods": [
-      "daily",
-      "monthly"
-     ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
-    {
-     "full_name": "opendatalab/MinerU",
-     "stars_period": 968,
-     "stars_total": 90785,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-    },
-    {
-     "full_name": "bytedance/deer-flow",
-     "stars_period": 376,
-     "stars_total": 88431,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga"
-    },
-    {
      "full_name": "hatchet-dev/hatchet",
-     "stars_period": 35,
-     "stars_total": 8851,
+     "stars_period": 309,
+     "stars_total": 9234,
      "language": "Go",
      "periods": [
       "daily"
      ],
      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+    },
+    {
+     "full_name": "LadybirdBrowser/ladybird",
+     "stars_period": 161,
+     "stars_total": 73717,
+     "language": "Rust",
+     "periods": [
+      "daily"
+     ],
+     "description": "Truly independent web browser"
+    },
+    {
+     "full_name": "t8y2/motty",
+     "stars_period": 124,
+     "stars_total": 7107,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
     }
    ]
   },
   {
    "name": "其他 / 未归类",
    "repo_count": 7,
-   "share": 0.156,
-   "stars_period_total": 32237,
-   "avg_stars_period": 4605,
+   "share": 0.143,
+   "stars_period_total": 32708,
+   "avg_stars_period": 4673,
    "languages": [
     "JavaScript",
     "Python",
@@ -541,8 +561,8 @@
     },
     {
      "full_name": "physicsdolphin/nv-uefi-unlocker",
-     "stars_period": 1774,
-     "stars_total": 8142,
+     "stars_period": 1564,
+     "stars_total": 10057,
      "language": "Rust",
      "periods": [
       "daily"
@@ -550,31 +570,106 @@
      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> sig"
     },
     {
-     "full_name": "OpenBMB/MiniCPM-o",
-     "stars_period": 213,
-     "stars_total": 28148,
-     "language": "Python",
-     "periods": [
-      "daily"
-     ],
-     "description": "See, listen, and speak while thinking and acting."
-    },
-    {
      "full_name": "soxoj/maigret",
-     "stars_period": 152,
-     "stars_total": 43155,
+     "stars_period": 684,
+     "stars_total": 43961,
      "language": "Python",
      "periods": [
       "daily"
      ],
      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+    },
+    {
+     "full_name": "OpenBMB/MiniCPM-o",
+     "stars_period": 362,
+     "stars_total": 28446,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "See, listen, and speak while thinking and acting."
+    }
+   ]
+  },
+  {
+   "name": "安全 / 逆向",
+   "repo_count": 6,
+   "share": 0.122,
+   "stars_period_total": 14724,
+   "avg_stars_period": 2454,
+   "languages": [
+    "Go",
+    "Python",
+    "TypeScript"
+   ],
+   "repos": [
+    {
+     "full_name": "kalil0321/reverse-api-engineer",
+     "stars_period": 7331,
+     "stars_total": 14196,
+     "language": "Python",
+     "periods": [
+      "monthly",
+      "weekly"
+     ],
+     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+     "full_name": "openhackai/OpenHack",
+     "stars_period": 3707,
+     "stars_total": 6324,
+     "language": "TypeScript",
+     "periods": [
+      "weekly"
+     ],
+     "description": "The #1 Open Source Pentest Harness"
+    },
+    {
+     "full_name": "NVIDIA/garak",
+     "stars_period": 2921,
+     "stars_total": 13539,
+     "language": "Python",
+     "periods": [
+      "weekly"
+     ],
+     "description": "the LLM vulnerability scanner"
+    },
+    {
+     "full_name": "KeygraphHQ/shannon",
+     "stars_period": 444,
+     "stars_total": 56584,
+     "language": "TypeScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabi"
+    },
+    {
+     "full_name": "NVIDIA/SkillEvaluator",
+     "stars_period": 177,
+     "stars_total": 6066,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection,"
+    },
+    {
+     "full_name": "google/osv-scanner",
+     "stars_period": 144,
+     "stars_total": 12745,
+     "language": "Go",
+     "periods": [
+      "daily"
+     ],
+     "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
     }
    ]
   },
   {
    "name": "CLI / 开发者工具",
    "repo_count": 4,
-   "share": 0.089,
+   "share": 0.082,
    "stars_period_total": 24308,
    "avg_stars_period": 6077,
    "languages": [
@@ -627,65 +722,11 @@
    ]
   },
   {
-   "name": "安全 / 逆向",
-   "repo_count": 4,
-   "share": 0.089,
-   "stars_period_total": 14166,
-   "avg_stars_period": 3542,
-   "languages": [
-    "Python",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "kalil0321/reverse-api-engineer",
-     "stars_period": 7331,
-     "stars_total": 14196,
-     "language": "Python",
-     "periods": [
-      "monthly",
-      "weekly"
-     ],
-     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-    },
-    {
-     "full_name": "openhackai/OpenHack",
-     "stars_period": 3707,
-     "stars_total": 6324,
-     "language": "TypeScript",
-     "periods": [
-      "weekly"
-     ],
-     "description": "The #1 Open Source Pentest Harness"
-    },
-    {
-     "full_name": "NVIDIA/garak",
-     "stars_period": 2921,
-     "stars_total": 13539,
-     "language": "Python",
-     "periods": [
-      "weekly"
-     ],
-     "description": "the LLM vulnerability scanner"
-    },
-    {
-     "full_name": "KeygraphHQ/shannon",
-     "stars_period": 207,
-     "stars_total": 56120,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabi"
-    }
-   ]
-  },
-  {
    "name": "音视频 / 多模态",
    "repo_count": 4,
-   "share": 0.089,
-   "stars_period_total": 7881,
-   "avg_stars_period": 1970,
+   "share": 0.082,
+   "stars_period_total": 7758,
+   "avg_stars_period": 1940,
    "languages": [
     "Python",
     "TypeScript"
@@ -722,23 +763,23 @@
      "description": "High performance self-hosted photo and video management solution."
     },
     {
-     "full_name": "shinyobjectz/raea",
-     "stars_period": 318,
-     "stars_total": 9892,
-     "language": "TypeScript",
+     "full_name": "huggingface/speech-to-speech",
+     "stars_period": 195,
+     "stars_total": 14897,
+     "language": "Python",
      "periods": [
       "daily"
      ],
-     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS"
+     "description": "Build voice agents with open-source models"
     }
    ]
   },
   {
    "name": "学习 / 知识管理",
    "repo_count": 3,
-   "share": 0.067,
-   "stars_period_total": 9397,
-   "avg_stars_period": 3132,
+   "share": 0.061,
+   "stars_period_total": 9117,
+   "avg_stars_period": 3039,
    "languages": [
     "HTML",
     "Shell",
@@ -767,8 +808,8 @@
     },
     {
      "full_name": "firecrawl/firecrawl",
-     "stars_period": 1189,
-     "stars_total": 227618,
+     "stars_period": 909,
+     "stars_total": 228646,
      "language": "TypeScript",
      "periods": [
       "daily"
@@ -778,58 +819,13 @@
    ]
   },
   {
-   "name": "游戏 / 图形",
-   "repo_count": 3,
-   "share": 0.067,
-   "stars_period_total": 7726,
-   "avg_stars_period": 2575,
-   "languages": [
-    "HTML",
-    "Python",
-    "TypeScript"
-   ],
-   "repos": [
-    {
-     "full_name": "MengTo/Skills",
-     "stars_period": 6148,
-     "stars_total": 14879,
-     "language": "HTML",
-     "periods": [
-      "monthly"
-     ],
-     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
-    },
-    {
-     "full_name": "0x0funky/agent-sprite-forge",
-     "stars_period": 1260,
-     "stars_total": 16221,
-     "language": "Python",
-     "periods": [
-      "daily",
-      "monthly"
-     ],
-     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-    },
-    {
-     "full_name": "shinyobjectz/raea",
-     "stars_period": 318,
-     "stars_total": 9892,
-     "language": "TypeScript",
-     "periods": [
-      "daily"
-     ],
-     "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS"
-    }
-   ]
-  },
-  {
    "name": "后端 / 基础设施",
    "repo_count": 2,
-   "share": 0.044,
-   "stars_period_total": 82796,
-   "avg_stars_period": 41398,
+   "share": 0.041,
+   "stars_period_total": 82544,
+   "avg_stars_period": 41272,
    "languages": [
-    "Python",
+    "Go",
     "TypeScript"
    ],
    "repos": [
@@ -844,25 +840,26 @@
      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
-     "full_name": "bytedance/deer-flow",
-     "stars_period": 376,
-     "stars_total": 88431,
-     "language": "Python",
+     "full_name": "t8y2/motty",
+     "stars_period": 124,
+     "stars_total": 7107,
+     "language": "Go",
      "periods": [
       "daily"
      ],
-     "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga"
+     "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
     }
    ]
   },
   {
    "name": "前端 / 设计系统",
-   "repo_count": 1,
-   "share": 0.022,
-   "stars_period_total": 20367,
-   "avg_stars_period": 20367,
+   "repo_count": 2,
+   "share": 0.041,
+   "stars_period_total": 20764,
+   "avg_stars_period": 10382,
    "languages": [
-    "-"
+    "-",
+    "JavaScript"
    ],
    "repos": [
     {
@@ -874,16 +871,60 @@
       "monthly"
      ],
      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+     "full_name": "DavidHDev/react-bits",
+     "stars_period": 397,
+     "stars_total": 56958,
+     "language": "JavaScript",
+     "periods": [
+      "daily"
+     ],
+     "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built "
+    }
+   ]
+  },
+  {
+   "name": "游戏 / 图形",
+   "repo_count": 2,
+   "share": 0.041,
+   "stars_period_total": 15561,
+   "avg_stars_period": 7780,
+   "languages": [
+    "HTML",
+    "Python"
+   ],
+   "repos": [
+    {
+     "full_name": "0x0funky/agent-sprite-forge",
+     "stars_period": 9413,
+     "stars_total": 16221,
+     "language": "Python",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+     "full_name": "MengTo/Skills",
+     "stars_period": 6148,
+     "stars_total": 14879,
+     "language": "HTML",
+     "periods": [
+      "monthly"
+     ],
+     "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps "
     }
    ]
   },
   {
    "name": "数据 / 爬虫",
-   "repo_count": 1,
-   "share": 0.022,
-   "stars_period_total": 3474,
-   "avg_stars_period": 3474,
+   "repo_count": 2,
+   "share": 0.041,
+   "stars_period_total": 3651,
+   "avg_stars_period": 1826,
    "languages": [
+    "Python",
     "Rust"
    ],
    "repos": [
@@ -896,6 +937,16 @@
       "weekly"
      ],
      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+     "full_name": "NVIDIA/SkillEvaluator",
+     "stars_period": 177,
+     "stars_total": 6066,
+     "language": "Python",
+     "periods": [
+      "daily"
+     ],
+     "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection,"
     }
    ]
   }

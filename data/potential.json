@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T15:57:08+08:00",
+ "generated_at": "2027-01-02T15:36:48+08:00",
  "method": "score = 100 × 体量空间 × 新鲜度 × (0.5×涨幅分 + 0.35×增量分 + 0.15×连续在榜分)；排除 star > 150,000 的头部与单期新增 < 200 的噪音",
  "candidate_count": 39,
- "excluded_count": 6,
+ "excluded_count": 10,
  "items": [
   {
    "full_name": "Leonxlnx/cinetic",
@@ -23,25 +23,6 @@
     "体量仅 14,732 star，向上空间大",
     "连续 2 期在榜，热度不是一次性",
     "单期绝对增量超过 2,000，属于爆发型"
-   ]
-  },
-  {
-   "full_name": "physicsdolphin/nv-uefi-unlocker",
-   "score": 96.2,
-   "stars_period": 1774,
-   "stars_total": 8142,
-   "growth": 0.2786,
-   "language": "Rust",
-   "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-   "periods": [
-    "daily"
-   ],
-   "streak": 2,
-   "reasons": [
-    "本期 +1,774 star，相当于存量的 27.9%",
-    "刚进榜单，还没被反复曝光",
-    "体量仅 8,142 star，向上空间大",
-    "连续 2 期在榜，热度不是一次性"
    ]
   },
   {
@@ -155,6 +136,25 @@
     "本期 +3,932 star，相当于存量的 79.0%",
     "刚进榜单，还没被反复曝光",
     "体量仅 8,912 star，向上空间大",
+    "单期绝对增量超过 2,000，属于爆发型"
+   ]
+  },
+  {
+   "full_name": "wondelai/skills",
+   "score": 93.4,
+   "stars_period": 2060,
+   "stars_total": 4994,
+   "growth": 0.7021,
+   "language": "Shell",
+   "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+   "periods": [
+    "monthly"
+   ],
+   "streak": 1,
+   "reasons": [
+    "本期 +2,060 star，相当于存量的 70.2%",
+    "刚进榜单，还没被反复曝光",
+    "体量仅 4,994 star，向上空间大",
     "单期绝对增量超过 2,000，属于爆发型"
    ]
   }
